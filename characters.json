@@ -1,0 +1,586 @@
+{
+  "add": [
+    {
+      "key": "five-ds-pack-misty",
+      "name": "Dark Signer Misty Tredwell",
+      "pack": "FIVE-DS-PACK-MISTY",
+      "sprite": "opponents/five-ds-pack/misty.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-misty-t1",
+          "five-ds-pack-misty-t2",
+          "five-ds-pack-misty-t3"
+        ]
+      },
+      "theme": "Reptilianne / zero-ATK control",
+      "race": "Reptile",
+      "attribute": "DARK",
+      "color": "#ad5cac",
+      "cards": [
+        "Reptilianne Naga",
+        "Reptilianne Viper",
+        "Reptilianne Hydra",
+        "Earthbound Immortal Ccarayhua"
+      ],
+      "starter_core": [
+        "Reptilianne Naga",
+        "Reptilianne Gorgon",
+        "Reptilianne Gorgon",
+        "Reptilianne Gardna",
+        "Reptilianne Gardna",
+        "Reptilianne Viper",
+        "Reptilianne Vaskii",
+        "Reptilianne Scylla",
+        "Reptilianne Medusa",
+        "Reptilianne Spawn",
+        "Reptilianne Spawn",
+        "Reptilianne Rage",
+        "Mausoleum of the Emperor",
+        "Terraforming",
+        "Viper's Rebirth",
+        "Limit Reverse",
+        "Offering to the Snake Deity",
+        "Reptilianne Hydra",
+        "Brionac, Dragon of the Ice Barrier"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-MISTY",
+        "FIVE-DS-PACK-MISTY",
+        "FIVE-DS-PACK-MISTY",
+        "FIVE-DS-PACK-MISTY"
+      ],
+      "starting_relic": "five_ds_pack_misty_a",
+      "loadout_name": "Reptilianne / zero-ATK control",
+      "background_card": "Earthbound Immortal Ccarayhua",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-misty"
+      }
+    },
+    {
+      "key": "five-ds-pack-devack",
+      "name": "Dark Signer Devack",
+      "pack": "FIVE-DS-PACK-DEVACK",
+      "sprite": "opponents/five-ds-pack/devack.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-devack-t1",
+          "five-ds-pack-devack-t2",
+          "five-ds-pack-devack-t3"
+        ]
+      },
+      "theme": "Beast / Closed Forest",
+      "race": "Beast",
+      "attribute": "DARK",
+      "color": "#6944a1",
+      "cards": [
+        "Ape Fighter",
+        "Closed Forest",
+        "Zeman the Ape King",
+        "Earthbound Immortal Cusillu"
+      ],
+      "starter_core": [
+        "Ape Fighter",
+        "Berserk Gorilla",
+        "Berserk Gorilla",
+        "Giant Rat",
+        "Giant Rat",
+        "X-Saber Airbellum",
+        "X-Saber Airbellum",
+        "Dark Resonator",
+        "Dark Resonator",
+        "Super-Nimble Mega Hamster",
+        "Super-Nimble Mega Hamster",
+        "Closed Forest",
+        "Terraforming",
+        "Monster Reborn",
+        "Pot of Avarice",
+        "Beast Soul Swap",
+        "Spiritual Forest",
+        "Black Rose Dragon",
+        "X-Saber Urbellum"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-DEVACK",
+        "FIVE-DS-PACK-DEVACK",
+        "FIVE-DS-PACK-DEVACK",
+        "FIVE-DS-PACK-DEVACK"
+      ],
+      "starting_relic": "five_ds_pack_devack_a",
+      "loadout_name": "Beast / Closed Forest",
+      "background_card": "Earthbound Immortal Cusillu",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-devack"
+      }
+    },
+    {
+      "key": "five-ds-pack-hunter",
+      "name": "Hunter Pace",
+      "pack": "FIVE-DS-PACK-HUNTER",
+      "sprite": "opponents/five-ds-pack/hunter.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-hunter-t1",
+          "five-ds-pack-hunter-t2",
+          "five-ds-pack-hunter-t3"
+        ]
+      },
+      "theme": "Burning Skull / Zombie burn",
+      "race": "Zombie",
+      "attribute": "FIRE",
+      "color": "#ca6438",
+      "cards": [
+        "Burning Skull Head",
+        "Skull Flame",
+        "Supersonic Skull Flame"
+      ],
+      "starter_core": [
+        "Burning Skull Head",
+        "Burning Skull Head",
+        "Skull Flame",
+        "Pyramid Turtle",
+        "Pyramid Turtle",
+        "Goblin Zombie",
+        "Goblin Zombie",
+        "Zombie Master",
+        "Zombie Master",
+        "Plaguespreader Zombie",
+        "Mezuki",
+        "Book of Life",
+        "Monster Reborn",
+        "Foolish Burial",
+        "Call of the Haunted",
+        "Limit Reverse",
+        "Torrential Tribute",
+        "Doomkaiser Dragon",
+        "Revived King Ha Des"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-HUNTER",
+        "FIVE-DS-PACK-HUNTER",
+        "FIVE-DS-PACK-HUNTER",
+        "FIVE-DS-PACK-HUNTER"
+      ],
+      "starting_relic": "five_ds_pack_hunter_a",
+      "loadout_name": "Burning Skull / Zombie burn",
+      "background_card": "Supersonic Skull Flame",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-hunter"
+      }
+    },
+    {
+      "key": "five-ds-pack-rally",
+      "name": "Rally Dawson",
+      "pack": "FIVE-DS-PACK-RALLY",
+      "sprite": "opponents/five-ds-pack/rally.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-rally-t1",
+          "five-ds-pack-rally-t2",
+          "five-ds-pack-rally-t3"
+        ]
+      },
+      "theme": "Turbo Rocket / low-Level Machine Synchro",
+      "race": "Machine",
+      "attribute": "WIND",
+      "color": "#60aed8",
+      "cards": [
+        "Turbo Booster",
+        "Turbo Rocket",
+        "Turbo Cannon"
+      ],
+      "starter_core": [
+        "Turbo Booster",
+        "Turbo Booster",
+        "Turbo Rocket",
+        "Turbo Rocket",
+        "Quillbolt Hedgehog",
+        "Quillbolt Hedgehog",
+        "Tuningware",
+        "Tuningware",
+        "Speed Warrior",
+        "Speed Warrior",
+        "Level Warrior",
+        "Level Warrior",
+        "Junk Synchron",
+        "Machine Duplication",
+        "One for One",
+        "Monster Reborn",
+        "Limit Reverse",
+        "Scrap-Iron Scarecrow",
+        "Turbo Cannon",
+        "Armory Arm",
+        "Junk Warrior"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-RALLY",
+        "FIVE-DS-PACK-RALLY",
+        "FIVE-DS-PACK-RALLY",
+        "FIVE-DS-PACK-RALLY"
+      ],
+      "starting_relic": "five_ds_pack_rally_a",
+      "loadout_name": "Turbo Rocket / low-Level Machine Synchro",
+      "background_card": "Turbo Cannon",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-rally"
+      }
+    },
+    {
+      "key": "five-ds-pack-tanner",
+      "name": "Bolt Tanner",
+      "pack": "FIVE-DS-PACK-TANNER",
+      "sprite": "opponents/five-ds-pack/tanner.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-tanner-t1",
+          "five-ds-pack-tanner-t2",
+          "five-ds-pack-tanner-t3"
+        ]
+      },
+      "theme": "Fiend beatdown / tribute",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "color": "#aa7243",
+      "cards": [
+        "Ushi Oni",
+        "Abare Ushioni",
+        "Cost Down"
+      ],
+      "starter_core": [
+        "Ushi Oni",
+        "Abare Ushioni",
+        "Giant Orc",
+        "Giant Orc",
+        "Goblin Attack Force",
+        "Goblin Attack Force",
+        "Goblin Elite Attack Force",
+        "Goblin Elite Attack Force",
+        "Newdoria",
+        "Newdoria",
+        "Giant Germ",
+        "Giant Germ",
+        "Cost Down",
+        "Smashing Ground",
+        "Rush Recklessly",
+        "Sakuretsu Armor",
+        "Call of the Haunted"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-TANNER",
+        "FIVE-DS-PACK-TANNER",
+        "FIVE-DS-PACK-TANNER",
+        "FIVE-DS-PACK-TANNER"
+      ],
+      "starting_relic": "five_ds_pack_tanner_a",
+      "loadout_name": "Fiend beatdown / tribute",
+      "background_card": "Ushi Oni",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-tanner"
+      }
+    },
+    {
+      "key": "five-ds-pack-andre",
+      "name": "Andre",
+      "pack": "FIVE-DS-PACK-ANDRE",
+      "sprite": "opponents/five-ds-pack/andre.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-andre-t1",
+          "five-ds-pack-andre-t2",
+          "five-ds-pack-andre-t3"
+        ]
+      },
+      "theme": "Beast banish / Thunder Unicorn",
+      "race": "Beast",
+      "attribute": "LIGHT",
+      "color": "#3469ac",
+      "cards": [
+        "Uni-Horned Familiar",
+        "Monoceros",
+        "D.D. Unicorn Knight",
+        "Thunder Unicorn"
+      ],
+      "starter_core": [
+        "Uni-Horned Familiar",
+        "Uni-Horned Familiar",
+        "Monoceros",
+        "D.D. Unicorn Knight",
+        "Unibird",
+        "Unibird",
+        "Mine Mole",
+        "Mine Mole",
+        "X-Saber Airbellum",
+        "X-Saber Airbellum",
+        "Nimble Momonga",
+        "Nimble Momonga",
+        "Unicorn Beacon",
+        "Unicorn Beacon",
+        "Monster Reborn",
+        "Gold Sarcophagus",
+        "Magic Cylinder",
+        "Thunder Unicorn",
+        "Naturia Leodrake",
+        "Voltic Bicorn"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-ANDRE",
+        "FIVE-DS-PACK-ANDRE",
+        "FIVE-DS-PACK-ANDRE",
+        "FIVE-DS-PACK-ANDRE"
+      ],
+      "starting_relic": "five_ds_pack_andre_a",
+      "loadout_name": "Beast banish / Thunder Unicorn",
+      "background_card": "Thunder Unicorn",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-andre"
+      }
+    },
+    {
+      "key": "five-ds-pack-breo",
+      "name": "Breo",
+      "pack": "FIVE-DS-PACK-BREO",
+      "sprite": "opponents/five-ds-pack/breo.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-breo-t1",
+          "five-ds-pack-breo-t2",
+          "five-ds-pack-breo-t3"
+        ]
+      },
+      "theme": "Beast mill / Voltic Bicorn",
+      "race": "Beast",
+      "attribute": "DARK",
+      "color": "#337d56",
+      "cards": [
+        "Bicorn Re'em",
+        "Mine Mole",
+        "Voltic Bicorn"
+      ],
+      "starter_core": [
+        "Bicorn Re'em",
+        "Mine Mole",
+        "Nimble Momonga",
+        "Nimble Momonga",
+        "Nimble Momonga",
+        "X-Saber Airbellum",
+        "X-Saber Airbellum",
+        "Needle Worm",
+        "Needle Worm",
+        "Ryko, Lightsworn Hunter",
+        "Card Trooper",
+        "Pot of Avarice",
+        "Foolish Burial",
+        "Book of Moon",
+        "Needle Ceiling",
+        "Negate Attack",
+        "Blasting the Ruins",
+        "Gravekeeper's Servant",
+        "Voltic Bicorn",
+        "Thunder Unicorn",
+        "Black Rose Dragon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-BREO",
+        "FIVE-DS-PACK-BREO",
+        "FIVE-DS-PACK-BREO",
+        "FIVE-DS-PACK-BREO"
+      ],
+      "starting_relic": "five_ds_pack_breo_a",
+      "loadout_name": "Beast mill / Voltic Bicorn",
+      "background_card": "Voltic Bicorn",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-breo"
+      }
+    },
+    {
+      "key": "five-ds-pack-jean",
+      "name": "Jean",
+      "pack": "FIVE-DS-PACK-JEAN",
+      "sprite": "opponents/five-ds-pack/jean.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-jean-t1",
+          "five-ds-pack-jean-t2",
+          "five-ds-pack-jean-t3"
+        ]
+      },
+      "theme": "Tricorn / backrow-breaking beatdown",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "color": "#b84a43",
+      "cards": [
+        "Delta Flyer",
+        "Hypnocorn",
+        "Rhinotaurus",
+        "Lightning Tricorn"
+      ],
+      "starter_core": [
+        "Delta Flyer",
+        "Trident Warrior",
+        "Trident Warrior",
+        "Hypnocorn",
+        "Rhinotaurus",
+        "Mine Mole",
+        "Mine Mole",
+        "Nimble Momonga",
+        "Nimble Momonga",
+        "X-Saber Airbellum",
+        "Mystical Space Typhoon",
+        "Giant Trunade",
+        "Forbidden Lance",
+        "Monster Reborn",
+        "Chain Whirlwind",
+        "Barrier Wave",
+        "Call of the Haunted",
+        "Thunder Unicorn",
+        "Voltic Bicorn",
+        "Stardust Dragon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-JEAN",
+        "FIVE-DS-PACK-JEAN",
+        "FIVE-DS-PACK-JEAN",
+        "FIVE-DS-PACK-JEAN"
+      ],
+      "starting_relic": "five_ds_pack_jean_a",
+      "loadout_name": "Tricorn / backrow-breaking beatdown",
+      "background_card": "Lightning Tricorn",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-jean"
+      }
+    },
+    {
+      "key": "five-ds-pack-dragan",
+      "name": "Dragan",
+      "pack": "FIVE-DS-PACK-DRAGAN",
+      "sprite": "opponents/five-ds-pack/dragan.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-dragan-t1",
+          "five-ds-pack-dragan-t2",
+          "five-ds-pack-dragan-t3"
+        ]
+      },
+      "theme": "Nordic Beasts / Thor",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "color": "#487da7",
+      "cards": [
+        "Thor, Lord of the Aesir",
+        "Guldfaxe of the Nordic Beasts",
+        "Tanngrisnir of the Nordic Beasts",
+        "Tanngnjostr of the Nordic Beasts"
+      ],
+      "starter_core": [
+        "Guldfaxe of the Nordic Beasts",
+        "Guldfaxe of the Nordic Beasts",
+        "Tanngnjostr of the Nordic Beasts",
+        "Tanngnjostr of the Nordic Beasts",
+        "Tanngrisnir of the Nordic Beasts",
+        "Tanngrisnir of the Nordic Beasts",
+        "Garmr of the Nordic Beasts",
+        "Super-Nimble Mega Hamster",
+        "Ryko, Lightsworn Hunter",
+        "Gleipnir, the Fetters of Fenrir",
+        "Gleipnir, the Fetters of Fenrir",
+        "Monster Reborn",
+        "Book of Moon",
+        "Pot of Avarice",
+        "Nordic Relic Gungnir",
+        "Nordic Relic Brisingamen",
+        "Solemn Judgment",
+        "Thor, Lord of the Aesir",
+        "Black Rose Dragon",
+        "Stardust Dragon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-DRAGAN",
+        "FIVE-DS-PACK-DRAGAN",
+        "FIVE-DS-PACK-DRAGAN",
+        "FIVE-DS-PACK-DRAGAN"
+      ],
+      "starting_relic": "five_ds_pack_dragan_a",
+      "loadout_name": "Nordic Beasts / Thor",
+      "background_card": "Thor, Lord of the Aesir",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-dragan"
+      }
+    },
+    {
+      "key": "five-ds-pack-broder",
+      "name": "Broder",
+      "pack": "FIVE-DS-PACK-BRODER",
+      "sprite": "opponents/five-ds-pack/broder.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-broder-t1",
+          "five-ds-pack-broder-t2",
+          "five-ds-pack-broder-t3"
+        ]
+      },
+      "theme": "Nordic Alfar / Loki",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "color": "#7355a4",
+      "cards": [
+        "Loki, Lord of the Aesir",
+        "Mara of the Nordic Alfar",
+        "Svartalf of the Nordic Alfar",
+        "Ljosalf of the Nordic Alfar"
+      ],
+      "starter_core": [
+        "Svartalf of the Nordic Alfar",
+        "Mara of the Nordic Alfar",
+        "Ljosalf of the Nordic Alfar",
+        "Ljosalf of the Nordic Alfar",
+        "Dverg of the Nordic Alfar",
+        "Dverg of the Nordic Alfar",
+        "Tanngnjostr of the Nordic Beasts",
+        "Tanngnjostr of the Nordic Beasts",
+        "Tanngrisnir of the Nordic Beasts",
+        "Gleipnir, the Fetters of Fenrir",
+        "Gleipnir, the Fetters of Fenrir",
+        "Nordic Relic Gungnir",
+        "Nordic Relic Laevateinn",
+        "Nordic Relic Draupnir",
+        "Monster Reborn",
+        "Call of the Haunted",
+        "Book of Moon",
+        "Loki, Lord of the Aesir",
+        "Brionac, Dragon of the Ice Barrier",
+        "Mist Wurm"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-BRODER",
+        "FIVE-DS-PACK-BRODER",
+        "FIVE-DS-PACK-BRODER",
+        "FIVE-DS-PACK-BRODER"
+      ],
+      "starting_relic": "five_ds_pack_broder_a",
+      "loadout_name": "Nordic Alfar / Loki",
+      "background_card": "Loki, Lord of the Aesir",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-broder"
+      }
+    }
+  ]
+}

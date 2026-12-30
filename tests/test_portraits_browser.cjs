@@ -1,0 +1,15 @@
+const fs=require("node:fs"),path=require("node:path"),os=require("node:os"),{spawnSync}=require("node:child_process"),{pathToFileURL}=require("node:url");
+const root=path.resolve(__dirname,".."),c=JSON.parse(fs.readFileSync(path.join(root,"characters.json"))).add;
+const browsers=[process.env.BROWSER_PATH,process.platform==="win32"&&path.join(process.env["ProgramFiles(x86)"]||"C:/Program Files (x86)","Microsoft/Edge/Application/msedge.exe"),"/usr/bin/chromium","/usr/bin/chromium-browser","/usr/bin/google-chrome","/usr/bin/microsoft-edge"].filter(Boolean);
+const browser=browsers.find(x=>fs.existsSync(x));if(!browser)throw Error("Chromium or Edge required");
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),"5ds-portraits-")),file=path.join(dir,"index.html");
+const urls=c.map(d=>"assets/"+d.sprite);
+for(const u of urls)if(!fs.existsSync(path.join(root,u)))throw Error("Missing native URI "+u);
+const base=pathToFileURL(root+path.sep).href;
+const html='<!doctype html><html><head><meta charset="utf-8"><base href="'+base+'"></head><body><script>const urls='+JSON.stringify(urls)+';Promise.all(urls.map(async src=>{const img=new Image();img.src=src;document.body.append(img);await img.decode();if(img.naturalWidth!==384||img.naturalHeight!==384)throw Error(src+" wrong dimensions")})).then(()=>document.body.dataset.result="PASS").catch(e=>document.body.dataset.result="FAIL: "+e.message)</script></body></html>';
+fs.writeFileSync(file,html);
+const res=spawnSync(browser,["--headless","--disable-gpu","--no-first-run","--no-default-browser-check","--disable-extensions","--disable-background-networking","--no-sandbox","--allow-file-access-from-files","--user-data-dir="+path.join(dir,"profile"),"--virtual-time-budget=15000","--dump-dom",pathToFileURL(file).href],{encoding:"utf8",timeout:45000,maxBuffer:1024*1024,windowsHide:true});
+if(res.error)throw res.error;
+const status=res.stdout?.match(/<body[^>]*data-result="([^"]+)"/)?.[1];
+if(res.status!==0||status!=="PASS")throw Error(status||"Browser portrait test did not complete");
+console.log("PASS all 10 native assets/{sprite} portrait URLs loaded and decoded at 384×384");

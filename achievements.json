@@ -1,0 +1,94 @@
+{
+  "add": [
+    {
+      "id": "recruit-five-ds-pack-misty",
+      "name": "Recruit Dark Signer Misty Tredwell",
+      "description": "Win a run with Akiza Izinski.",
+      "metric": "won_as:rd-5ds-04",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/misty.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-devack",
+      "name": "Recruit Dark Signer Devack",
+      "description": "Win a run with Luna.",
+      "metric": "won_as:rd-5ds-06",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/devack.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-hunter",
+      "name": "Recruit Hunter Pace",
+      "description": "In one duel, inflict effect damage on 3 different opponent turns.",
+      "metric": "rd_recruit_rd-5ds-62",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/hunter.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-rally",
+      "name": "Recruit Rally Dawson",
+      "description": "Win a run with Yusei Fudo.",
+      "metric": "won_as:rd-5ds-01",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/rally.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-tanner",
+      "name": "Recruit Bolt Tanner",
+      "description": "Win a duel with at least 6 Level 5 or higher monsters in your Main Deck.",
+      "metric": "tribute_roster",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/tanner.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-andre",
+      "name": "Recruit Andre",
+      "description": "Win a duel with 5 or more banished cards.",
+      "metric": "five_banished",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/andre.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-breo",
+      "name": "Recruit Breo",
+      "description": "Win a run with Andre.",
+      "metric": "won_as:five-ds-pack-andre",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/breo.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-jean",
+      "name": "Recruit Jean",
+      "description": "Win a run with Breo.",
+      "metric": "won_as:five-ds-pack-breo",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/jean.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-dragan",
+      "name": "Recruit Dragan",
+      "description": "Win a run with Halldor.",
+      "metric": "won_as:rd-5ds-61",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/dragan.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-broder",
+      "name": "Recruit Broder",
+      "description": "Win a run with Dragan.",
+      "metric": "won_as:five-ds-pack-dragan",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/broder.png"
+    }
+  ]
+}

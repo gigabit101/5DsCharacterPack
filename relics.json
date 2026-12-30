@@ -1,0 +1,279 @@
+{
+  "add": [
+    {
+      "key": "five_ds_pack_misty_a",
+      "name": "Serpent's Hunger",
+      "description": "Your face-up Reptilianne monsters from Misty's deck (Naga, Gorgon, Gardna, Viper, Vaskii, Scylla, Medusa and Hydra) gain 300 ATK for each face-up opposing monster with 0 ATK (max. 900).",
+      "art": "five_ds_pack_misty_a.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_misty_b",
+      "name": "Serpent's Shed Skin",
+      "description": "Once per turn, after your Reptilianne Naga or Reptilianne Gorgon is destroyed by an opponent's card effect and sent to your GY, you can return 1 Reptilianne Spawn or Reptilianne Rage from your GY to your hand.",
+      "art": "five_ds_pack_misty_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_misty_f",
+      "name": "Ccarayhua's Covenant",
+      "description": "Your face-up Reptilianne monsters from Misty's deck (Naga, Gorgon, Gardna, Viper, Vaskii, Scylla, Medusa and Hydra) gain 300 ATK for each face-up opposing monster with 0 ATK (max. 900).\nOnce per turn, after your Reptilianne Naga or Reptilianne Gorgon is destroyed by an opponent's card effect and sent to your GY, you can return 1 Reptilianne Spawn or Reptilianne Rage from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Normal Summon or Special Summon Earthbound Immortal Ccarayhua, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_misty_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_misty_a",
+        "five_ds_pack_misty_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_devack_a",
+      "name": "Primal Territory",
+      "description": "While you control a face-up, non-negated Closed Forest, your face-up Ape Fighter and Zeman the Ape King gain 600 ATK.",
+      "art": "five_ds_pack_devack_a.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_devack_b",
+      "name": "Jungle Remnants",
+      "description": "Once per turn, after you Synchro Summon Zeman the Ape King, you can return 1 Closed Forest or Beast Soul Swap from your GY to your hand.",
+      "art": "five_ds_pack_devack_b.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_devack_f",
+      "name": "Law of the Jungle",
+      "description": "While you control a face-up, non-negated Closed Forest, your face-up Ape Fighter and Zeman the Ape King gain 600 ATK.\nOnce per turn, after you Synchro Summon Zeman the Ape King, you can return 1 Closed Forest or Beast Soul Swap from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Normal Summon Ape Fighter while you control a face-up, non-negated Closed Forest, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_devack_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_devack_a",
+        "five_ds_pack_devack_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_hunter_a",
+      "name": "Blazing Fuel",
+      "description": "Once per turn, after your Burning Skull Head or Supersonic Skull Flame inflicts effect damage to the opponent, gain 400 LP.",
+      "art": "five_ds_pack_hunter_a.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_hunter_b",
+      "name": "Flame Pit Crew",
+      "description": "Once per Duel, after you Special Summon Supersonic Skull Flame, you can return 1 of your face-up banished Skull Flame to your GY.",
+      "art": "five_ds_pack_hunter_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_hunter_f",
+      "name": "Supersonic Overdrive",
+      "description": "Once per turn, after your Burning Skull Head or Supersonic Skull Flame inflicts effect damage to the opponent, gain 400 LP.\nOnce per Duel, after you Special Summon Supersonic Skull Flame, you can return 1 of your face-up banished Skull Flame to your GY.\nFusion-exclusive bonus: Once per Duel, after you Special Summon Supersonic Skull Flame, gain 800 LP.",
+      "art": "five_ds_pack_hunter_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_hunter_a",
+        "five_ds_pack_hunter_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_rally_a",
+      "name": "Pocket Workshop",
+      "description": "Once per Duel, after you Normal Summon Turbo Rocket, you can add 1 Turbo Booster from your Deck to your hand.",
+      "art": "five_ds_pack_rally_a.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_rally_b",
+      "name": "Salvaged Trajectory",
+      "description": "Once per turn, after your Turbo Cannon destroys an opposing field card by its card effect, you can return 1 Turbo Rocket from your GY to your hand.",
+      "art": "five_ds_pack_rally_b.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_rally_f",
+      "name": "Satellite Ingenuity",
+      "description": "Once per Duel, after you Normal Summon Turbo Rocket, you can add 1 Turbo Booster from your Deck to your hand.\nOnce per turn, after your Turbo Cannon destroys an opposing field card by its card effect, you can return 1 Turbo Rocket from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon Turbo Cannon, gain 800 LP.",
+      "art": "five_ds_pack_rally_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_rally_a",
+        "five_ds_pack_rally_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_tanner_a",
+      "name": "Horned Brutes",
+      "description": "While you have a Fiend monster in your GY, your face-up Ushi Oni and Abare Ushioni gain 600 ATK.",
+      "art": "five_ds_pack_tanner_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_tanner_b",
+      "name": "Prison Yard Grit",
+      "description": "Once per turn, after your face-up Giant Orc, Goblin Attack Force or Goblin Elite Attack Force changes from Attack Position to face-up Defense Position, gain 500 LP.",
+      "art": "five_ds_pack_tanner_b.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_tanner_f",
+      "name": "Cell Block Champion",
+      "description": "While you have a Fiend monster in your GY, your face-up Ushi Oni and Abare Ushioni gain 600 ATK.\nOnce per turn, after your face-up Giant Orc, Goblin Attack Force or Goblin Elite Attack Force changes from Attack Position to face-up Defense Position, gain 500 LP.\nFusion-exclusive bonus: Once per Duel, after you Tribute Summon Ushi Oni, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_tanner_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_tanner_a",
+        "five_ds_pack_tanner_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_andre_a",
+      "name": "Return Trail",
+      "description": "Once per turn, after you banish your Uni-Horned Familiar, Monoceros or D.D. Unicorn Knight face-up, you can return 1 of your face-up banished Beast monsters to your GY.",
+      "art": "five_ds_pack_andre_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_andre_b",
+      "name": "Thunder Pace",
+      "description": "Once per turn, after your Thunder Unicorn has an activated effect resolve while face-up on your field, you can give one face-up Thunder Unicorn you control 500 ATK until the end of the turn.",
+      "art": "five_ds_pack_andre_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_andre_f",
+      "name": "Unicorn Rally",
+      "description": "Once per turn, after you banish your Uni-Horned Familiar, Monoceros or D.D. Unicorn Knight face-up, you can return 1 of your face-up banished Beast monsters to your GY.\nOnce per turn, after your Thunder Unicorn has an activated effect resolve while face-up on your field, you can give one face-up Thunder Unicorn you control 500 ATK until the end of the turn.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon Thunder Unicorn, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_andre_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_andre_a",
+        "five_ds_pack_andre_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_breo_a",
+      "name": "Bicorn Reserve",
+      "description": "Once per turn, after your Bicorn Re'em or Voltic Bicorn sends at least 1 opposing card from the Deck to the GY by its effect, you can return 1 of your Main Deck monsters from your GY to the bottom of your Deck.",
+      "art": "five_ds_pack_breo_a.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_breo_b",
+      "name": "Horns of Attrition",
+      "description": "Once per Duel, after your Bicorn Re'em is used for a successful Synchro Summon you perform, send the top 2 cards of your opponent's Deck to the GY if they have at least 2 cards left.",
+      "art": "five_ds_pack_breo_b.jpg",
+      "tag": "other",
+      "price": 105
+    },
+    {
+      "key": "five_ds_pack_breo_f",
+      "name": "Bicorn's Last Lap",
+      "description": "Once per turn, after your Bicorn Re'em or Voltic Bicorn sends at least 1 opposing card from the Deck to the GY by its effect, you can return 1 of your Main Deck monsters from your GY to the bottom of your Deck.\nOnce per Duel, after your Bicorn Re'em is used for a successful Synchro Summon you perform, send the top 2 cards of your opponent's Deck to the GY if they have at least 2 cards left.\nFusion-exclusive bonus: Once per Duel, after your opponent destroys your face-up Voltic Bicorn on the field and sends it to your GY, gain 700 LP.",
+      "art": "five_ds_pack_breo_f.jpg",
+      "tag": "other",
+      "price": 200,
+      "fused_from": [
+        "five_ds_pack_breo_a",
+        "five_ds_pack_breo_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_jean_a",
+      "name": "Opening Lance",
+      "description": "Once per turn, after you Normal or Special Summon your Hypnocorn or Rhinotaurus while your opponent controls a Spell/Trap, you can give one face-up Hypnocorn or Rhinotaurus you control 500 ATK until the end of the turn.",
+      "art": "five_ds_pack_jean_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_jean_b",
+      "name": "Tricorn Breach",
+      "description": "Once per turn, after your attacking Lightning Tricorn, Thunder Unicorn or Voltic Bicorn inflicts battle damage to the opponent, you can destroy 1 of their Set Spell/Trap Cards after the Damage Step.",
+      "art": "five_ds_pack_jean_b.jpg",
+      "tag": "other",
+      "price": 115
+    },
+    {
+      "key": "five_ds_pack_jean_f",
+      "name": "Unicorn Teamwork",
+      "description": "Once per turn, after you Normal or Special Summon your Hypnocorn or Rhinotaurus while your opponent controls a Spell/Trap, you can give one face-up Hypnocorn or Rhinotaurus you control 500 ATK until the end of the turn.\nOnce per turn, after your attacking Lightning Tricorn, Thunder Unicorn or Voltic Bicorn inflicts battle damage to the opponent, you can destroy 1 of their Set Spell/Trap Cards after the Damage Step.\nFusion-exclusive bonus: Once per Duel, after your Lightning Tricorn Special Summons a Thunder Unicorn or Voltic Bicorn from your GY, you can give one face-up Thunder Unicorn or Voltic Bicorn you control 700 ATK until the end of the turn.",
+      "art": "five_ds_pack_jean_f.jpg",
+      "tag": "other",
+      "price": 200,
+      "fused_from": [
+        "five_ds_pack_jean_a",
+        "five_ds_pack_jean_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_dragan_a",
+      "name": "Mountain Herd",
+      "description": "Once per turn, after your Guldfaxe, Tanngnjostr, Tanngrisnir or Garmr of the Nordic Beasts is destroyed by battle and sent from your Monster Zone to your GY, you can Special Summon 1 of those named monsters from your hand in face-up Defense Position.",
+      "art": "five_ds_pack_dragan_a.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_dragan_b",
+      "name": "Hammer Charge",
+      "description": "Once per turn, after your Thor, Lord of the Aesir has an activated effect resolve while face-up on your field, you can give one face-up Thor, Lord of the Aesir you control 600 ATK until the end of the turn.",
+      "art": "five_ds_pack_dragan_b.jpg",
+      "tag": "other",
+      "price": 105
+    },
+    {
+      "key": "five_ds_pack_dragan_f",
+      "name": "Mountain Thunder",
+      "description": "Once per turn, after your Guldfaxe, Tanngnjostr, Tanngrisnir or Garmr of the Nordic Beasts is destroyed by battle and sent from your Monster Zone to your GY, you can Special Summon 1 of those named monsters from your hand in face-up Defense Position.\nOnce per turn, after your Thor, Lord of the Aesir has an activated effect resolve while face-up on your field, you can give one face-up Thor, Lord of the Aesir you control 600 ATK until the end of the turn.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon Thor, Lord of the Aesir, inflict 500 effect damage to your opponent.",
+      "art": "five_ds_pack_dragan_f.jpg",
+      "tag": "other",
+      "price": 205,
+      "fused_from": [
+        "five_ds_pack_dragan_a",
+        "five_ds_pack_dragan_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_broder_a",
+      "name": "Alfar Intrigue",
+      "description": "Once per turn, after your Ljosalf, Dverg or Svartalf of the Nordic Alfar has an activated effect resolve, draw 1 card if you have at most 3 cards in hand and at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_broder_a.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_broder_b",
+      "name": "Trickster's Reprieve",
+      "description": "Once per turn, after your Loki, Lord of the Aesir has an activated effect resolve while face-up on your field, gain 600 LP.",
+      "art": "five_ds_pack_broder_b.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_broder_f",
+      "name": "Runes of Deception",
+      "description": "Once per turn, after your Ljosalf, Dverg or Svartalf of the Nordic Alfar has an activated effect resolve, draw 1 card if you have at most 3 cards in hand and at least 2 cards remain in your Deck.\nOnce per turn, after your Loki, Lord of the Aesir has an activated effect resolve while face-up on your field, gain 600 LP.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon Loki, Lord of the Aesir, you can return 1 Nordic Relic Gungnir, Laevateinn or Draupnir from your GY to your hand.",
+      "art": "five_ds_pack_broder_f.jpg",
+      "tag": "other",
+      "price": 195,
+      "fused_from": [
+        "five_ds_pack_broder_a",
+        "five_ds_pack_broder_b"
+      ]
+    }
+  ]
+}

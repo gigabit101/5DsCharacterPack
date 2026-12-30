@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "when": "run_start",
+      "do": {
+        "python": "rules/starter.py"
+      }
+    }
+  ]
+}

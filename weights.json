@@ -1,0 +1,112 @@
+{
+  "categories": {
+    "five_ds_pack_priority": {
+      "name": "5D's Character Pack: deck-relevant archetypes",
+      "multiplier": 250,
+      "relics": [
+        "five_ds_pack_misty_a",
+        "five_ds_pack_misty_b",
+        "five_ds_pack_devack_a",
+        "five_ds_pack_devack_b",
+        "five_ds_pack_hunter_a",
+        "five_ds_pack_hunter_b",
+        "five_ds_pack_rally_a",
+        "five_ds_pack_rally_b",
+        "five_ds_pack_tanner_a",
+        "five_ds_pack_tanner_b",
+        "five_ds_pack_andre_a",
+        "five_ds_pack_andre_b",
+        "five_ds_pack_breo_a",
+        "five_ds_pack_breo_b",
+        "five_ds_pack_jean_a",
+        "five_ds_pack_jean_b",
+        "five_ds_pack_dragan_a",
+        "five_ds_pack_dragan_b",
+        "five_ds_pack_broder_a",
+        "five_ds_pack_broder_b"
+      ]
+    }
+  },
+  "relics": {
+    "five_ds_pack_misty_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_misty_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_devack_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_devack_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hunter_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hunter_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_rally_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_rally_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_tanner_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_tanner_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_andre_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_andre_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_breo_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_breo_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_jean_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_jean_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_dragan_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_dragan_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_broder_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_broder_b": {
+      "weight": 0.6,
+      "deck": false
+    }
+  }
+}

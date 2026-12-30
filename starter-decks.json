@@ -1,0 +1,1339 @@
+{
+  "gameVersion": "0.2.71",
+  "completeCollectionVersion": "3.0.39",
+  "enabledEras": [
+    "DM",
+    "GX",
+    "5Ds"
+  ],
+  "disabledEras": [
+    "ZEXAL",
+    "ARC-V",
+    "VRAINS"
+  ],
+  "deckType": "proposed 20-card starter decks, not exact anime lists",
+  "duelists": [
+    {
+      "name": "Misty Tredwell (Dark Signer)",
+      "theme": "Reptilianne / zero-ATK control",
+      "source": "https://yugipedia.com/wiki/Misty_Tredwell",
+      "ace": "Earthbound Immortal Ccarayhua",
+      "signature": [
+        {
+          "name": "Reptilianne Naga",
+          "id": 79491903
+        },
+        {
+          "name": "Reptilianne Viper",
+          "id": 42303365
+        },
+        {
+          "name": "Reptilianne Hydra",
+          "id": 60634565
+        },
+        {
+          "name": "Earthbound Immortal Ccarayhua",
+          "id": 79798060
+        }
+      ],
+      "note": "Reduce opposing ATK to zero; steal or destroy those monsters, with a Field Spell to sustain Ccarayhua.",
+      "main": [
+        {
+          "name": "Reptilianne Naga",
+          "id": 79491903,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Gorgon",
+          "id": 43426903,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Reptilianne Gardna",
+          "id": 43002864,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Viper",
+          "id": 42303365,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Vaskii",
+          "id": 16886617,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Scylla",
+          "id": 16909657,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Earthbound Immortal Ccarayhua",
+          "id": 79798060,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Reptilianne Medusa",
+          "id": 89810518,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Spawn",
+          "id": 21179143,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Reptilianne Rage",
+          "id": 91580102,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Mausoleum of the Emperor",
+          "id": 80921533,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Terraforming",
+          "id": 73628505,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Viper's Rebirth",
+          "id": 64973456,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Limit Reverse",
+          "id": 27551,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Offering to the Snake Deity",
+          "id": 93217231,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 5
+        }
+      ],
+      "extra": [
+        {
+          "name": "Reptilianne Hydra",
+          "id": 60634565,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Brionac, Dragon of the Ice Barrier",
+          "id": 50321796,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        }
+      ]
+    },
+    {
+      "name": "Devack (Dark Signer)",
+      "theme": "Beast / Closed Forest",
+      "source": "https://yugipedia.com/wiki/Devack",
+      "ace": "Earthbound Immortal Cusillu",
+      "signature": [
+        {
+          "name": "Ape Fighter",
+          "id": 41098335
+        },
+        {
+          "name": "Closed Forest",
+          "id": 78082039
+        },
+        {
+          "name": "Zeman the Ape King",
+          "id": 22858242
+        },
+        {
+          "name": "Earthbound Immortal Cusillu",
+          "id": 33537328
+        }
+      ],
+      "note": "Printed Dark Synchro counterpart Zeman needs a DARK Tuner; Ape Magician is excluded because it is locked behind ZEXAL in Complete Collection.",
+      "main": [
+        {
+          "name": "Ape Fighter",
+          "id": 41098335,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Berserk Gorilla",
+          "id": 39168895,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Giant Rat",
+          "id": 97017120,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "X-Saber Airbellum",
+          "id": 90508760,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Dark Resonator",
+          "id": 97021916,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Super-Nimble Mega Hamster",
+          "id": 5220687,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Earthbound Immortal Cusillu",
+          "id": 33537328,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Closed Forest",
+          "id": 78082039,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Terraforming",
+          "id": 73628505,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Beast Soul Swap",
+          "id": 35149085,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Spiritual Forest",
+          "id": 69112325,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        }
+      ],
+      "extra": [
+        {
+          "name": "Zeman the Ape King",
+          "id": 22858242,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Black Rose Dragon",
+          "id": 73580471,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "X-Saber Urbellum",
+          "id": 80108118,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        }
+      ]
+    },
+    {
+      "name": "Hunter Pace",
+      "theme": "Burning Skull / Zombie burn",
+      "source": "https://yugipedia.com/wiki/Hunter_Pace",
+      "ace": "Supersonic Skull Flame",
+      "signature": [
+        {
+          "name": "Burning Skull Head",
+          "id": 26293219
+        },
+        {
+          "name": "Skull Flame",
+          "id": 99899504
+        },
+        {
+          "name": "Supersonic Skull Flame",
+          "id": 63804806
+        }
+      ],
+      "note": "Summon Skull Flame, recycle Burning Skull Head and use the real-card version of his final form. Zombie support provides recovery.",
+      "main": [
+        {
+          "name": "Burning Skull Head",
+          "id": 26293219,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Skull Flame",
+          "id": 99899504,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Supersonic Skull Flame",
+          "id": 63804806,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Pyramid Turtle",
+          "id": 77044671,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Goblin Zombie",
+          "id": 63665875,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Zombie Master",
+          "id": 17259470,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Plaguespreader Zombie",
+          "id": 33420078,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Mezuki",
+          "id": 92826944,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        },
+        {
+          "name": "Book of Life",
+          "id": 2204140,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Foolish Burial",
+          "id": 81439173,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Limit Reverse",
+          "id": 27551,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Torrential Tribute",
+          "id": 53582587,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Doomkaiser Dragon",
+          "id": 6021033,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Revived King Ha Des",
+          "id": 5309481,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        }
+      ]
+    },
+    {
+      "name": "Rally Dawson",
+      "theme": "Turbo Rocket / low-Level Machine Synchro",
+      "source": "https://yugipedia.com/wiki/Rally_Dawson",
+      "ace": "Turbo Cannon",
+      "signature": [
+        {
+          "name": "Turbo Booster",
+          "id": 60187739
+        },
+        {
+          "name": "Turbo Rocket",
+          "id": 6142213
+        },
+        {
+          "name": "Turbo Cannon",
+          "id": 13574687
+        }
+      ],
+      "note": "Based on his known Turbo cards; the printed Turbo Cannon is the anime Turbo Booster Cannon counterpart. Generic low-Level cards fill the unshown deck.",
+      "main": [
+        {
+          "name": "Turbo Booster",
+          "id": 60187739,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Turbo Rocket",
+          "id": 6142213,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Quillbolt Hedgehog",
+          "id": 23571046,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Tuningware",
+          "id": 92676637,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Speed Warrior",
+          "id": 9365703,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Level Warrior",
+          "id": 97385276,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Junk Synchron",
+          "id": 63977008,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Machine Duplication",
+          "id": 63995093,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "One for One",
+          "id": 2295440,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Limit Reverse",
+          "id": 27551,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Scrap-Iron Scarecrow",
+          "id": 98427577,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        }
+      ],
+      "extra": [
+        {
+          "name": "Turbo Cannon",
+          "id": 13574687,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Armory Arm",
+          "id": 29071332,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Junk Warrior",
+          "id": 60800381,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        }
+      ]
+    },
+    {
+      "name": "Bolt Tanner",
+      "theme": "Fiend beatdown / tribute",
+      "source": "https://yugipedia.com/wiki/Bolt_Tanner",
+      "ace": "Ushi Oni",
+      "signature": [
+        {
+          "name": "Ushi Oni",
+          "id": 48649353
+        },
+        {
+          "name": "Abare Ushioni",
+          "id": 89718302
+        },
+        {
+          "name": "Cost Down",
+          "id": 23265313
+        }
+      ],
+      "note": "His anime ace Giant Ushi Oni is not in the playable card catalogue; Ushi Oni and Abare Ushioni are printed stand-ins, not the exact same card.",
+      "main": [
+        {
+          "name": "Ushi Oni",
+          "id": 48649353,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Abare Ushioni",
+          "id": 89718302,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Giant Orc",
+          "id": 73698349,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Goblin Attack Force",
+          "id": 78658564,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Goblin Elite Attack Force",
+          "id": 85306040,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 13
+        },
+        {
+          "name": "Newdoria",
+          "id": 4335645,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Giant Germ",
+          "id": 95178994,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Cost Down",
+          "id": 23265313,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Smashing Ground",
+          "id": 97169186,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Rush Recklessly",
+          "id": 70046172,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Sakuretsu Armor",
+          "id": 56120475,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Andre",
+      "theme": "Beast banish / Thunder Unicorn",
+      "source": "https://yugipedia.com/wiki/Andre",
+      "ace": "Thunder Unicorn",
+      "signature": [
+        {
+          "name": "Uni-Horned Familiar",
+          "id": 22318971
+        },
+        {
+          "name": "Monoceros",
+          "id": 58807980
+        },
+        {
+          "name": "D.D. Unicorn Knight",
+          "id": 95291684
+        },
+        {
+          "name": "Thunder Unicorn",
+          "id": 77506119
+        }
+      ],
+      "note": "His removal-Synchro strategy uses printed unicorn support plus Beast Synchro materials.",
+      "main": [
+        {
+          "name": "Uni-Horned Familiar",
+          "id": 22318971,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Monoceros",
+          "id": 58807980,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "D.D. Unicorn Knight",
+          "id": 95291684,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Unibird",
+          "id": 21296383,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Mine Mole",
+          "id": 94079037,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "X-Saber Airbellum",
+          "id": 90508760,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Nimble Momonga",
+          "id": 22567609,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Unicorn Beacon",
+          "id": 63595262,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Gold Sarcophagus",
+          "id": 75500286,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Magic Cylinder",
+          "id": 62279055,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Thunder Unicorn",
+          "id": 77506119,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Naturia Leodrake",
+          "id": 16527176,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Voltic Bicorn",
+          "id": 13995824,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        }
+      ]
+    },
+    {
+      "name": "Breo",
+      "theme": "Beast mill / Voltic Bicorn",
+      "source": "https://yugipedia.com/wiki/Breo",
+      "ace": "Voltic Bicorn",
+      "signature": [
+        {
+          "name": "Bicorn Re'em",
+          "id": 58685438
+        },
+        {
+          "name": "Mine Mole",
+          "id": 94079037
+        },
+        {
+          "name": "Voltic Bicorn",
+          "id": 13995824
+        }
+      ],
+      "note": "Bicorn Re'em is a non-Tuner in the printed game, unlike the anime; Airbellum makes the actual Level 7 Synchro work. The 20-card run format makes mutual mill especially risky.",
+      "main": [
+        {
+          "name": "Bicorn Re'em",
+          "id": 58685438,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Mine Mole",
+          "id": 94079037,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Nimble Momonga",
+          "id": 22567609,
+          "count": 3,
+          "source": "base"
+        },
+        {
+          "name": "X-Saber Airbellum",
+          "id": 90508760,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Needle Worm",
+          "id": 81843628,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "Ryko, Lightsworn Hunter",
+          "id": 21502796,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Card Trooper",
+          "id": 85087012,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Foolish Burial",
+          "id": 81439173,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Needle Ceiling",
+          "id": 38411870,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Negate Attack",
+          "id": 14315573,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Blasting the Ruins",
+          "id": 21466326,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Gravekeeper's Servant",
+          "id": 16762927,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Voltic Bicorn",
+          "id": 13995824,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Thunder Unicorn",
+          "id": 77506119,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Black Rose Dragon",
+          "id": 73580471,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        }
+      ]
+    },
+    {
+      "name": "Jean",
+      "theme": "Tricorn / backrow-breaking beatdown",
+      "source": "https://yugipedia.com/wiki/Jean",
+      "ace": "Lightning Tricorn",
+      "signature": [
+        {
+          "name": "Delta Flyer",
+          "id": 57568840
+        },
+        {
+          "name": "Hypnocorn",
+          "id": 20351153
+        },
+        {
+          "name": "Rhinotaurus",
+          "id": 83957459
+        },
+        {
+          "name": "Lightning Tricorn",
+          "id": 49389523
+        }
+      ],
+      "note": "The third Unicorn teammate is built around beatdown, backrow removal and reviving the other two Unicorn Synchros.",
+      "main": [
+        {
+          "name": "Delta Flyer",
+          "id": 57568840,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Trident Warrior",
+          "id": 20474741,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Hypnocorn",
+          "id": 20351153,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Rhinotaurus",
+          "id": 83957459,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Mine Mole",
+          "id": 94079037,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Nimble Momonga",
+          "id": 22567609,
+          "count": 2,
+          "source": "base"
+        },
+        {
+          "name": "X-Saber Airbellum",
+          "id": 90508760,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Mystical Space Typhoon",
+          "id": 5318639,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Giant Trunade",
+          "id": 42703248,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Forbidden Lance",
+          "id": 27243130,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Chain Whirlwind",
+          "id": 22205600,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Barrier Wave",
+          "id": 96700602,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Lightning Tricorn",
+          "id": 49389523,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Thunder Unicorn",
+          "id": 77506119,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Voltic Bicorn",
+          "id": 13995824,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Stardust Dragon",
+          "id": 44508094,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        }
+      ]
+    },
+    {
+      "name": "Dragan",
+      "theme": "Nordic Beasts / Thor",
+      "source": "https://yugipedia.com/wiki/Dragan",
+      "ace": "Thor, Lord of the Aesir",
+      "signature": [
+        {
+          "name": "Thor, Lord of the Aesir",
+          "id": 30604579
+        },
+        {
+          "name": "Guldfaxe of the Nordic Beasts",
+          "id": 41788781
+        },
+        {
+          "name": "Tanngrisnir of the Nordic Beasts",
+          "id": 15394083
+        },
+        {
+          "name": "Tanngnjostr of the Nordic Beasts",
+          "id": 14677495
+        }
+      ],
+      "note": "Completes Team Ragnarok with Halldor and Broder. Halldor already has a Thor alternate loadout, so Dragan is a new character but not an entirely new archetype.",
+      "main": [
+        {
+          "name": "Guldfaxe of the Nordic Beasts",
+          "id": 41788781,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Tanngnjostr of the Nordic Beasts",
+          "id": 14677495,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Tanngrisnir of the Nordic Beasts",
+          "id": 15394083,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Garmr of the Nordic Beasts",
+          "id": 88283496,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Super-Nimble Mega Hamster",
+          "id": 5220687,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Ryko, Lightsworn Hunter",
+          "id": 21502796,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Gleipnir, the Fetters of Fenrir",
+          "id": 14464864,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Nordic Relic Gungnir",
+          "id": 15286412,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Nordic Relic Brisingamen",
+          "id": 42793609,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Solemn Judgment",
+          "id": 41420027,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Thor, Lord of the Aesir",
+          "id": 30604579,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Black Rose Dragon",
+          "id": 73580471,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Stardust Dragon",
+          "id": 44508094,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        }
+      ]
+    },
+    {
+      "name": "Broder",
+      "theme": "Nordic Alfar / Loki",
+      "source": "https://yugipedia.com/wiki/Broder",
+      "ace": "Loki, Lord of the Aesir",
+      "signature": [
+        {
+          "name": "Loki, Lord of the Aesir",
+          "id": 67098114
+        },
+        {
+          "name": "Mara of the Nordic Alfar",
+          "id": 73417207
+        },
+        {
+          "name": "Svartalf of the Nordic Alfar",
+          "id": 77060848
+        },
+        {
+          "name": "Ljosalf of the Nordic Alfar",
+          "id": 40666140
+        }
+      ],
+      "note": "Svartalf (5) + Ljosalf (4) + Dverg (1), or Mara (2) with two Level 4 Nordics in hand, can make Loki with printed rules.",
+      "main": [
+        {
+          "name": "Svartalf of the Nordic Alfar",
+          "id": 77060848,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Mara of the Nordic Alfar",
+          "id": 73417207,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Ljosalf of the Nordic Alfar",
+          "id": 40666140,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Dverg of the Nordic Alfar",
+          "id": 13455953,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Tanngnjostr of the Nordic Beasts",
+          "id": 14677495,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Tanngrisnir of the Nordic Beasts",
+          "id": 15394083,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Gleipnir, the Fetters of Fenrir",
+          "id": 14464864,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Nordic Relic Gungnir",
+          "id": 15286412,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Nordic Relic Laevateinn",
+          "id": 89792713,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Nordic Relic Draupnir",
+          "id": 55154048,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "base"
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "base"
+        }
+      ],
+      "extra": [
+        {
+          "name": "Loki, Lord of the Aesir",
+          "id": 67098114,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Brionac, Dragon of the Ice Barrier",
+          "id": 50321796,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Mist Wurm",
+          "id": 27315304,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        }
+      ]
+    }
+  ]
+}

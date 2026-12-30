@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+native-qa/
+verify-native.cjs
+art-source/
+node_modules/
+.DS_Store
+Thumbs.db
