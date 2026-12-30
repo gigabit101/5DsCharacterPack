@@ -412,6 +412,394 @@
         "five_ds_pack_hans_a",
         "five_ds_pack_hans_b"
       ]
+    },
+    {
+      "key": "five_ds_pack_randsborg_a",
+      "name": "Twin Blade Heritage",
+      "description": "Your face-up Mystic Swordsman LV2, LV4 and LV6 gain 400 ATK while you have a Silent Swordsman LV3, LV5 or LV7 in your GY.",
+      "art": "five_ds_pack_randsborg_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_randsborg_b",
+      "name": "Knightly Requisition",
+      "description": "Once per Duel, after you Special Summon Mystic Swordsman LV4 or LV6, you can return 1 Level Up! from your GY to your hand.",
+      "art": "five_ds_pack_randsborg_b.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_randsborg_f",
+      "name": "Silent and Mystic Order",
+      "description": "Your face-up Mystic Swordsman LV2, LV4 and LV6 gain 400 ATK while you have a Silent Swordsman LV3, LV5 or LV7 in your GY.\nOnce per Duel, after you Special Summon Mystic Swordsman LV4 or LV6, you can return 1 Level Up! from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Special Summon Silent Swordsman LV7, gain 1000 LP.",
+      "art": "five_ds_pack_randsborg_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_randsborg_a",
+        "five_ds_pack_randsborg_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_grady_a",
+      "name": "Frozen Conduit",
+      "description": "Your face-up Frozen Fitzgerald gains 500 ATK while you have Dark Resonator or Krebons in your GY.",
+      "art": "five_ds_pack_grady_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_grady_b",
+      "name": "Blizzard Reclamation",
+      "description": "Once per turn, after your Blizzard Dragon’s activated effect resolves successfully, you can return 1 Dark Resonator from your GY to your hand.",
+      "art": "five_ds_pack_grady_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_grady_f",
+      "name": "Frostbound Engine",
+      "description": "Your face-up Frozen Fitzgerald gains 500 ATK while you have Dark Resonator or Krebons in your GY.\nOnce per turn, after your Blizzard Dragon’s activated effect resolves successfully, you can return 1 Dark Resonator from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon Frozen Fitzgerald, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_grady_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_grady_a",
+        "five_ds_pack_grady_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_frank_a",
+      "name": "Burden Transferred",
+      "description": "Once per turn, when your face-up Ido the Supreme Magical Force changes control from you to your opponent, gain 700 LP.",
+      "art": "five_ds_pack_frank_a.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_frank_b",
+      "name": "Pact of Avarice",
+      "description": "Once per Duel, after your Pot of Avarice resolves successfully, you can return 1 Creature Swap from your GY to your hand.",
+      "art": "five_ds_pack_frank_b.jpg",
+      "tag": "other",
+      "price": 100
+    },
+    {
+      "key": "five_ds_pack_frank_f",
+      "name": "Magical Prison Covenant",
+      "description": "Once per turn, when your face-up Ido the Supreme Magical Force changes control from you to your opponent, gain 700 LP.\nOnce per Duel, after your Pot of Avarice resolves successfully, you can return 1 Creature Swap from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Tribute Summon Ido the Supreme Magical Force, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_frank_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_frank_a",
+        "five_ds_pack_frank_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_koda_a",
+      "name": "Clairvoyant Bulwark",
+      "description": "Your face-up Mind on Air gains 600 DEF while you control a face-up, non-negated Convulsion of Nature you own.",
+      "art": "five_ds_pack_koda_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_koda_b",
+      "name": "Prophetic Recycling",
+      "description": "Once per Duel, after your Reload resolves successfully, you can return 1 Mind Crush from your GY to your hand.",
+      "art": "five_ds_pack_koda_b.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_koda_f",
+      "name": "Open Mind Doctrine",
+      "description": "Your face-up Mind on Air gains 600 DEF while you control a face-up, non-negated Convulsion of Nature you own.\nOnce per Duel, after your Reload resolves successfully, you can return 1 Mind Crush from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Tribute Summon Mind on Air, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_koda_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_koda_a",
+        "five_ds_pack_koda_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_dexter_a",
+      "name": "Duelist's Edge",
+      "description": "Once per turn, after your Armed Samurai - Ben Kei or Mataza the Zapper equipped with at least 1 Equip Card destroys an opposing Defense Position monster by battle while attacking, inflict 300 damage to your opponent.",
+      "art": "five_ds_pack_dexter_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_dexter_b",
+      "name": "Armory Insurance",
+      "description": "Once per turn, after your opponent destroys your Mage Power or United We Stand by card effect and sends it from your Spell & Trap Zone to your GY while you control a face-up Armed Samurai - Ben Kei or Mataza the Zapper, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_dexter_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_dexter_f",
+      "name": "Academy Blademaster",
+      "description": "Once per turn, after your Armed Samurai - Ben Kei or Mataza the Zapper equipped with at least 1 Equip Card destroys an opposing Defense Position monster by battle while attacking, inflict 300 damage to your opponent.\nOnce per turn, after your opponent destroys your Mage Power or United We Stand by card effect and sends it from your Spell & Trap Zone to your GY while you control a face-up Armed Samurai - Ben Kei or Mataza the Zapper, draw 1 card if at least 2 remain in your Deck.\nFusion-exclusive bonus: Once per Duel, after your Armed Samurai - Ben Kei or Mataza the Zapper declares the second attack among those monsters during your turn, gain 800 LP.",
+      "art": "five_ds_pack_dexter_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_dexter_a",
+        "five_ds_pack_dexter_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_blister_a",
+      "name": "Surveyor's Repair Kit",
+      "description": "Once per turn, after an activated effect of your Machina Soldier or Machina Defender resolves, gain 500 LP.",
+      "art": "five_ds_pack_blister_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_blister_b",
+      "name": "Covington Assembly Line",
+      "description": "Once per turn, after your Commander Covington Special Summons your Machina Force, give one face-up Machina Force you control 500 ATK until the end of the turn.",
+      "art": "five_ds_pack_blister_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_blister_f",
+      "name": "Resistance Assault Rig",
+      "description": "Once per turn, after an activated effect of your Machina Soldier or Machina Defender resolves, gain 500 LP.\nOnce per turn, after your Commander Covington Special Summons your Machina Force, give one face-up Machina Force you control 500 ATK until the end of the turn.\nFusion-exclusive bonus: Once per Duel, after you Special Summon your Machina Fortress from your hand, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_blister_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_blister_a",
+        "five_ds_pack_blister_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_heitmann_a",
+      "name": "Headmaster's Workshop",
+      "description": "Once per turn, after your Ancient Gear Golem or Ancient Gear Knight destroys an opposing monster by battle and sends it to the GY, you can add 1 of your Ancient Gear Castle from your GY to your hand.",
+      "art": "five_ds_pack_heitmann_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_heitmann_b",
+      "name": "Geartown Emergency Fund",
+      "description": "Once per turn, after your Geartown has its Special Summon effect resolve, gain 600 LP.",
+      "art": "five_ds_pack_heitmann_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_heitmann_f",
+      "name": "Academy Siege Engine",
+      "description": "Once per turn, after your Ancient Gear Golem or Ancient Gear Knight destroys an opposing monster by battle and sends it to the GY, you can add 1 of your Ancient Gear Castle from your GY to your hand.\nOnce per turn, after your Geartown has its Special Summon effect resolve, gain 600 LP.\nFusion-exclusive bonus: Once per Duel, after your face-up Ancient Gear Golem inflicts battle damage to your opponent, inflict 600 damage to them.",
+      "art": "five_ds_pack_heitmann_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_heitmann_a",
+        "five_ds_pack_heitmann_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_bashford_a",
+      "name": "Scrapyard Watch",
+      "description": "Once per turn, after an activated effect of your Scrap-Iron Scarecrow resolves, gain 500 LP.",
+      "art": "five_ds_pack_bashford_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_bashford_b",
+      "name": "Junk Impact",
+      "description": "Once per turn, after your Junk Barrage inflicts effect damage to your opponent, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_bashford_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_bashford_f",
+      "name": "Scrapyard Reclamation",
+      "description": "Once per turn, after an activated effect of your Scrap-Iron Scarecrow resolves, gain 500 LP.\nOnce per turn, after your Junk Barrage inflicts effect damage to your opponent, draw 1 card if at least 2 cards remain in your Deck.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon your Junk Warrior or Scrap Dragon, you can Set 1 of your Scrap-Iron Scarecrow from your GY, if legal.",
+      "art": "five_ds_pack_bashford_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_bashford_a",
+        "five_ds_pack_bashford_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_blitz_a",
+      "name": "Street Knight’s Crest",
+      "description": "Once per turn, after your attacking Headless Knight inflicts battle damage to your opponent while equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage, gain 500 LP.",
+      "art": "five_ds_pack_blitz_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_blitz_b",
+      "name": "Junk Armory Salvage",
+      "description": "Once per turn, after your Junk Barrage inflicts effect damage to your opponent, you can add 1 of your Amulet of Ambition or Fairy Meteor Crush from your GY to your hand.",
+      "art": "five_ds_pack_blitz_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_blitz_f",
+      "name": "Satellite Knight’s Arsenal",
+      "description": "Once per turn, after your attacking Headless Knight inflicts battle damage to your opponent while equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage, gain 500 LP.\nOnce per turn, after your Junk Barrage inflicts effect damage to your opponent, you can add 1 of your Amulet of Ambition or Fairy Meteor Crush from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, when your Headless Knight equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage declares an attack against an opposing monster, it gains 800 ATK until the End Phase.",
+      "art": "five_ds_pack_blitz_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_blitz_a",
+        "five_ds_pack_blitz_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_nervin_a",
+      "name": "Satellite Debris Trail",
+      "description": "Once per turn, after your Needle Worm or Morphing Jar #2 sends at least 1 card from your opponent’s Deck to their GY by its effect, gain 450 LP.",
+      "art": "five_ds_pack_nervin_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_nervin_b",
+      "name": "Scrapblock Rampart",
+      "description": "Once per turn, after your Stone Statue of the Aztecs or Acrobat Monkey survives being attacked by an opponent’s monster while in Defense Position, inflict 350 damage to your opponent.",
+      "art": "five_ds_pack_nervin_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_nervin_f",
+      "name": "Satellite Wall Citadel",
+      "description": "Once per turn, after your Needle Worm or Morphing Jar #2 sends at least 1 card from your opponent’s Deck to their GY by its effect, gain 450 LP.\nOnce per turn, after your Stone Statue of the Aztecs or Acrobat Monkey survives being attacked by an opponent’s monster while in Defense Position, inflict 350 damage to your opponent.\nFusion-exclusive bonus: Once per Duel, after your defending Stone Statue of the Aztecs inflicts battle damage to your attacking opponent while you control your face-up Gravekeeper’s Servant, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_nervin_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_nervin_a",
+        "five_ds_pack_nervin_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_tank_a",
+      "name": "Quartermaster’s Reserve",
+      "description": "Once per turn, after your Thunder Dragon or Crystal Seer adds a card from your Deck to your hand by its own effect, gain 500 LP if you have at least 4 cards in your hand.",
+      "art": "five_ds_pack_tank_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_tank_b",
+      "name": "Scrap Cache Restock",
+      "description": "Once per turn, after your Reload or Reckless Greed resolves, if you have at least 4 cards in your hand, you can add 1 of your Hane-Hane or Crystal Seer from your GY to your hand.",
+      "art": "five_ds_pack_tank_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_tank_f",
+      "name": "Satellite Supply Convoy",
+      "description": "Once per turn, after your Thunder Dragon or Crystal Seer adds a card from your Deck to your hand by its own effect, gain 500 LP if you have at least 4 cards in your hand.\nOnce per turn, after your Reload or Reckless Greed resolves, if you have at least 4 cards in your hand, you can add 1 of your Hane-Hane or Crystal Seer from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after your attacking Muka Muka inflicts battle damage to your opponent while you have at least 4 cards in your hand, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_tank_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_tank_a",
+        "five_ds_pack_tank_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_lenny_a",
+      "name": "Hatchery Rations",
+      "description": "Once per turn, after your Pinch Hopper, Howling Insect or Insect Imitation actually Special Summons an Insect you own to your field, gain 450 LP.",
+      "art": "five_ds_pack_lenny_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_lenny_b",
+      "name": "Dozer Salvage",
+      "description": "Once per turn, after your Doom Dozer sends an opposing card from their Deck to the GY by its own effect, you can add 1 of your Pinch Hopper, Howling Insect, Insect Knight or Chainsaw Insect from your GY to your hand.",
+      "art": "five_ds_pack_lenny_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_lenny_f",
+      "name": "Satellite Swarm",
+      "description": "Once per turn, after your Pinch Hopper, Howling Insect or Insect Imitation actually Special Summons an Insect you own to your field, gain 450 LP.\nOnce per turn, after your Doom Dozer sends an opposing card from their Deck to the GY by its own effect, you can add 1 of your Pinch Hopper, Howling Insect, Insect Knight or Chainsaw Insect from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after your Chainsaw Insect actually makes your opponent draw a card with its own effect, inflict 500 damage to your opponent.",
+      "art": "five_ds_pack_lenny_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_lenny_a",
+        "five_ds_pack_lenny_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_larry_a",
+      "name": "Offering Memorial",
+      "description": "Once per turn, after you successfully Tribute Summon your The Wicked Dreadroot or Hino-Kagu-Tsuchi using at least 2 monsters as Tributes, you can add your Doomcaliber Knight from your GY to your hand.",
+      "art": "five_ds_pack_larry_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_larry_b",
+      "name": "Caliber Requital",
+      "description": "Once per turn, after your Doomcaliber Knight destroys an opposing monster with its own effect and sends it to the GY, gain 600 LP.",
+      "art": "five_ds_pack_larry_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_larry_f",
+      "name": "Emperor of the Satellite",
+      "description": "Once per turn, after you successfully Tribute Summon your The Wicked Dreadroot or Hino-Kagu-Tsuchi using at least 2 monsters as Tributes, you can add your Doomcaliber Knight from your GY to your hand.\nOnce per turn, after your Doomcaliber Knight destroys an opposing monster with its own effect and sends it to the GY, gain 600 LP.\nFusion-exclusive bonus: Once per Duel, after your The Wicked Dreadroot or Hino-Kagu-Tsuchi inflicts battle damage to your opponent, you can add your Fires of Doomsday or Stray Lambs from your GY to your hand.",
+      "art": "five_ds_pack_larry_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_larry_a",
+        "five_ds_pack_larry_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_lug_a",
+      "name": "Codarus Undertow",
+      "description": "Once per turn, after your Codarus sends an opposing card from their field to the GY by its own effect, gain 400 LP.",
+      "art": "five_ds_pack_lug_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_lug_b",
+      "name": "Frozen Synchrony",
+      "description": "Once per turn, after you successfully Synchro Summon your Sea Dragon Lord Gishilnodon, Gungnir, Dragon of the Ice Barrier, or Dewloren, Tiger King of the Ice Barrier, you can add your Fishborg Blaster or Salvage from your GY to your hand.",
+      "art": "five_ds_pack_lug_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_lug_f",
+      "name": "Forgotten Current",
+      "description": "Once per turn, after your Codarus sends an opposing card from their field to the GY by its own effect, gain 400 LP.\nOnce per turn, after you successfully Synchro Summon your Sea Dragon Lord Gishilnodon, Gungnir, Dragon of the Ice Barrier, or Dewloren, Tiger King of the Ice Barrier, you can add your Fishborg Blaster or Salvage from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after your Forgotten Temple of the Deep Special Summons your Codarus from banishment to your field with its own effect, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_lug_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_lug_a",
+        "five_ds_pack_lug_b"
+      ]
     }
   ]
 }

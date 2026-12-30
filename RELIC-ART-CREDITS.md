@@ -49,3 +49,45 @@ This private fan-mod uses cropped card illustrations distributed by YGOPRODeck. 
 | five_ds_pack_hans_a.jpg | [Black Salvo](https://images.ygoprodeck.com/images/cards_cropped/88671720.jpg) |
 | five_ds_pack_hans_b.jpg | [Blast Sphere](https://images.ygoprodeck.com/images/cards_cropped/26302522.jpg) |
 | five_ds_pack_hans_f.jpg | [KA-2 Des Scissors](https://images.ygoprodeck.com/images/cards_cropped/52768103.jpg) |
+| five_ds_pack_randsborg_a.jpg | [Mystic Swordsman LV2](https://images.ygoprodeck.com/images/cards_cropped/47507260.jpg) |
+| five_ds_pack_randsborg_b.jpg | [Level Up!](https://images.ygoprodeck.com/images/cards_cropped/25290459.jpg) |
+| five_ds_pack_randsborg_f.jpg | [Silent Swordsman LV7](https://images.ygoprodeck.com/images/cards_cropped/37267041.jpg) |
+| five_ds_pack_grady_a.jpg | [Frozen Fitzgerald](https://images.ygoprodeck.com/images/cards_cropped/94515289.jpg) |
+| five_ds_pack_grady_b.jpg | [Blizzard Dragon](https://images.ygoprodeck.com/images/cards_cropped/61802346.jpg) |
+| five_ds_pack_grady_f.jpg | [Frozen Fitzgerald](https://images.ygoprodeck.com/images/cards_cropped/94515289.jpg) |
+| five_ds_pack_frank_a.jpg | [Ido the Supreme Magical Force](https://images.ygoprodeck.com/images/cards_cropped/35984222.jpg) |
+| five_ds_pack_frank_b.jpg | [Pot of Avarice](https://images.ygoprodeck.com/images/cards_cropped/67169062.jpg) |
+| five_ds_pack_frank_f.jpg | [Ido the Supreme Magical Force](https://images.ygoprodeck.com/images/cards_cropped/35984222.jpg) |
+| five_ds_pack_koda_a.jpg | [Mind on Air](https://images.ygoprodeck.com/images/cards_cropped/66690411.jpg) |
+| five_ds_pack_koda_b.jpg | [Reload](https://images.ygoprodeck.com/images/cards_cropped/22589918.jpg) |
+| five_ds_pack_koda_f.jpg | [Convulsion of Nature](https://images.ygoprodeck.com/images/cards_cropped/62966332.jpg) |
+| five_ds_pack_dexter_a.jpg | [Armed Samurai - Ben Kei](https://images.ygoprodeck.com/images/cards_cropped/84430950.jpg) |
+| five_ds_pack_dexter_b.jpg | [Mage Power](https://images.ygoprodeck.com/images/cards_cropped/83746708.jpg) |
+| five_ds_pack_dexter_f.jpg | [Mataza the Zapper](https://images.ygoprodeck.com/images/cards_cropped/22609617.jpg) |
+| five_ds_pack_blister_a.jpg | [Machina Defender](https://images.ygoprodeck.com/images/cards_cropped/96384007.jpg) |
+| five_ds_pack_blister_b.jpg | [Commander Covington](https://images.ygoprodeck.com/images/cards_cropped/22666164.jpg) |
+| five_ds_pack_blister_f.jpg | [Machina Force](https://images.ygoprodeck.com/images/cards_cropped/58054262.jpg) |
+| five_ds_pack_heitmann_a.jpg | [Ancient Gear Knight](https://images.ygoprodeck.com/images/cards_cropped/39303359.jpg) |
+| five_ds_pack_heitmann_b.jpg | [Geartown](https://images.ygoprodeck.com/images/cards_cropped/37694547.jpg) |
+| five_ds_pack_heitmann_f.jpg | [Ancient Gear Golem](https://images.ygoprodeck.com/images/cards_cropped/83104731.jpg) |
+| five_ds_pack_bashford_a.jpg | [Scrap-Iron Scarecrow](https://images.ygoprodeck.com/images/cards_cropped/98427577.jpg) |
+| five_ds_pack_bashford_b.jpg | [Junk Barrage](https://images.ygoprodeck.com/images/cards_cropped/79068663.jpg) |
+| five_ds_pack_bashford_f.jpg | [Scrap Dragon](https://images.ygoprodeck.com/images/cards_cropped/76774528.jpg) |
+| five_ds_pack_blitz_a.jpg | [Headless Knight](https://images.ygoprodeck.com/images/cards_cropped/5434080.jpg) |
+| five_ds_pack_blitz_b.jpg | [Junk Barrage](https://images.ygoprodeck.com/images/cards_cropped/79068663.jpg) |
+| five_ds_pack_blitz_f.jpg | [Amulet of Ambition](https://images.ygoprodeck.com/images/cards_cropped/5183693.jpg) |
+| five_ds_pack_nervin_a.jpg | [Needle Worm](https://images.ygoprodeck.com/images/cards_cropped/81843628.jpg) |
+| five_ds_pack_nervin_b.jpg | [Acrobat Monkey](https://images.ygoprodeck.com/images/cards_cropped/47372349.jpg) |
+| five_ds_pack_nervin_f.jpg | [Stone Statue of the Aztecs](https://images.ygoprodeck.com/images/cards_cropped/31812496.jpg) |
+| five_ds_pack_tank_a.jpg | [Thunder Dragon](https://images.ygoprodeck.com/images/cards_cropped/31786629.jpg) |
+| five_ds_pack_tank_b.jpg | [Reload](https://images.ygoprodeck.com/images/cards_cropped/22589918.jpg) |
+| five_ds_pack_tank_f.jpg | [Muka Muka](https://images.ygoprodeck.com/images/cards_cropped/46657337.jpg) |
+| five_ds_pack_lenny_a.jpg | [Insect Imitation](https://images.ygoprodeck.com/images/cards_cropped/96965364.jpg) |
+| five_ds_pack_lenny_b.jpg | [Doom Dozer](https://images.ygoprodeck.com/images/cards_cropped/76039636.jpg) |
+| five_ds_pack_lenny_f.jpg | [Chainsaw Insect](https://images.ygoprodeck.com/images/cards_cropped/77252217.jpg) |
+| five_ds_pack_larry_a.jpg | [The Wicked Dreadroot](https://images.ygoprodeck.com/images/cards_cropped/62180201.jpg) |
+| five_ds_pack_larry_b.jpg | [Doomcaliber Knight](https://images.ygoprodeck.com/images/cards_cropped/78700060.jpg) |
+| five_ds_pack_larry_f.jpg | [Hino-Kagu-Tsuchi](https://images.ygoprodeck.com/images/cards_cropped/75745607.jpg) |
+| five_ds_pack_lug_a.jpg | [Codarus](https://images.ygoprodeck.com/images/cards_cropped/65496056.jpg) |
+| five_ds_pack_lug_b.jpg | [Gungnir, Dragon of the Ice Barrier](https://images.ygoprodeck.com/images/cards_cropped/65749035.jpg) |
+| five_ds_pack_lug_f.jpg | [Forgotten Temple of the Deep](https://images.ygoprodeck.com/images/cards_cropped/43889633.jpg) |

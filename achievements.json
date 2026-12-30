@@ -134,6 +134,132 @@
       "target": 1,
       "cumulative": false,
       "image": "opponents/five-ds-pack/hans.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-randsborg",
+      "name": "Recruit Gill Randsborg",
+      "description": "Win a run with Akiza Izinski.",
+      "metric": "won_as:rd-5ds-04",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/randsborg.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-grady",
+      "name": "Recruit Grady",
+      "description": "Win a run with Roman Goodwin.",
+      "metric": "won_as:rd-5ds-63",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/grady.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-frank",
+      "name": "Recruit Professor Frank",
+      "description": "Win a run with Luna.",
+      "metric": "won_as:rd-5ds-06",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/frank.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-koda",
+      "name": "Recruit Commander Koda",
+      "description": "Win a run with Professor Frank.",
+      "metric": "won_as:five-ds-pack-frank",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/koda.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-dexter",
+      "name": "Recruit Dexter",
+      "description": "Win a run with Leo.",
+      "metric": "won_as:rd-5ds-05",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/dexter.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-blister",
+      "name": "Recruit Blister",
+      "description": "Win a run with Bolt Tanner.",
+      "metric": "won_as:five-ds-pack-tanner",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/blister.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-heitmann",
+      "name": "Recruit Rudolph Heitmann",
+      "description": "Win a run with Dexter.",
+      "metric": "won_as:five-ds-pack-dexter",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/heitmann.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-bashford",
+      "name": "Recruit Bashford",
+      "description": "Win a run with Crow Hogan.",
+      "metric": "won_as:rd-5ds-03",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/bashford.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-blitz",
+      "name": "Recruit Blitz Boylston",
+      "description": "Win a run with Rally Dawson.",
+      "metric": "won_as:five-ds-pack-rally",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/blitz.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-nervin",
+      "name": "Recruit Nervin",
+      "description": "Win a run with Blitz Boylston.",
+      "metric": "won_as:five-ds-pack-blitz",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/nervin.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-tank",
+      "name": "Recruit Tank",
+      "description": "Win a run with Nervin.",
+      "metric": "won_as:five-ds-pack-nervin",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/tank.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-lenny",
+      "name": "Recruit Lenny",
+      "description": "Win a run with Tank.",
+      "metric": "won_as:five-ds-pack-tank",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/lenny.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-larry",
+      "name": "Recruit Larry",
+      "description": "Win a run with Lenny.",
+      "metric": "won_as:five-ds-pack-lenny",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/larry.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-lug",
+      "name": "Recruit Lug",
+      "description": "Win a run with Larry.",
+      "metric": "won_as:five-ds-pack-larry",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/lug.png"
     }
   ]
 }

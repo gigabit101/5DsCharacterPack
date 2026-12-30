@@ -33,7 +33,35 @@
         "five_ds_pack_nicolas_a",
         "five_ds_pack_nicolas_b",
         "five_ds_pack_hans_a",
-        "five_ds_pack_hans_b"
+        "five_ds_pack_hans_b",
+        "five_ds_pack_randsborg_a",
+        "five_ds_pack_randsborg_b",
+        "five_ds_pack_grady_a",
+        "five_ds_pack_grady_b",
+        "five_ds_pack_frank_a",
+        "five_ds_pack_frank_b",
+        "five_ds_pack_koda_a",
+        "five_ds_pack_koda_b",
+        "five_ds_pack_dexter_a",
+        "five_ds_pack_dexter_b",
+        "five_ds_pack_blister_a",
+        "five_ds_pack_blister_b",
+        "five_ds_pack_heitmann_a",
+        "five_ds_pack_heitmann_b",
+        "five_ds_pack_bashford_a",
+        "five_ds_pack_bashford_b",
+        "five_ds_pack_blitz_a",
+        "five_ds_pack_blitz_b",
+        "five_ds_pack_nervin_a",
+        "five_ds_pack_nervin_b",
+        "five_ds_pack_tank_a",
+        "five_ds_pack_tank_b",
+        "five_ds_pack_lenny_a",
+        "five_ds_pack_lenny_b",
+        "five_ds_pack_larry_a",
+        "five_ds_pack_larry_b",
+        "five_ds_pack_lug_a",
+        "five_ds_pack_lug_b"
       ]
     }
   },
@@ -155,6 +183,118 @@
       "deck": false
     },
     "five_ds_pack_hans_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_randsborg_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_randsborg_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_grady_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_grady_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_frank_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_frank_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_koda_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_koda_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_dexter_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_dexter_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_blister_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_blister_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_heitmann_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_heitmann_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_bashford_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_bashford_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_blitz_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_blitz_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_nervin_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_nervin_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_tank_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_tank_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lenny_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lenny_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_larry_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_larry_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lug_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lug_b": {
       "weight": 0.6,
       "deck": false
     }

@@ -2,9 +2,9 @@
   "format": 1,
   "id": "five-ds-character-pack",
   "name": "5D's Character Pack",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Gigabit101",
-  "description": "Fifteen extra 5D's duelists, 45 themed relics and tiered opponent decks. Requires Rogue Duelist - Complete Collection with 5D's enabled.",
+  "description": "29 extra 5D's duelists, 87 themed relics and tiered opponent decks. Requires Rogue Duelist - Complete Collection with 5D's enabled.",
   "separateSave": true,
   "requires": [
     "rd-complete-collection"
@@ -14,6 +14,14 @@
     "relic-atlas"
   ],
   "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-30",
+      "notes": [
+        "Add Gill Randsborg, Grady, Professor Frank, Commander Koda, Dexter, Blister, Rudolph Heitmann, Bashford, Blitz Boylston, Nervin, Tank, Lenny, Larry and Lug. Includes personalized artwork, starter decks, unlock requirements, boosters and three AI deck tiers each.",
+        "Add 42 deck-themed relics, including 14 automatic fusions. All new cards are available with DM, GX and 5D's enabled; ZEXAL, ARC-V and VRAINS are not needed."
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-30",

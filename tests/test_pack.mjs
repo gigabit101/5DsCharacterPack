@@ -7,18 +7,19 @@ const {add:characters}=read("characters.json"),{add:packs}=read("packs.json"),{a
 const manifest=read("mod.json");
 assert.equal(manifest.id,"five-ds-character-pack");
 assert(manifest.separateSave&&manifest.requires.includes("rd-complete-collection"));
-assert.equal(characters.length,15);assert.equal(packs.length,15);assert.equal(relics.length,45);
-assert.equal(new Set(characters.map(x=>x.key)).size,15);assert.equal(new Set(relics.map(x=>x.key)).size,45);
+assert.equal(characters.length,29);assert.equal(packs.length,29);assert.equal(relics.length,87);
+assert.equal(new Set(characters.map(x=>x.key)).size,29);assert.equal(new Set(relics.map(x=>x.key)).size,87);
 const achievements=read("achievements.json").add, unlockIds=new Set(achievements.map(r=>r.id));
-assert.equal(achievements.length,15);assert.equal(unlockIds.size,15);
+assert.equal(achievements.length,29);assert.equal(unlockIds.size,29);
 for(const c of characters){const a=achievements.find(r=>r.id===c.unlock.achievement);assert(a&&a.description&&a.target===1&&a.image===c.sprite);}
 const ids=new Set(relics.map(x=>x.key)),keys=new Set(packs.map(x=>x.id));
 const recipes=relics.filter(r=>r.fused_from);
 for(const r of relics)assert(r.key.startsWith("five_ds_pack_")&&r.key.length<=40&&r.art&&fs.existsSync(path.join(root,"assets/relics",r.art))&&r.description&&fs.existsSync(path.join(root,"relics",r.key+".lua")));
-assert.equal(recipes.length,15);
+assert.equal(recipes.length,29);
 for(const r of recipes){assert.equal(r.fused_from.length,2);assert(r.fused_from.every(k=>ids.has(k)));}
 for(const c of characters){
  const m=meta[c.key];assert(c.playable&&m&&keys.has(c.pack)&&ids.has(c.starting_relic));
+ assert(Object.values(m.masks).every(mask=>(mask&3)!==0),c.name+' depends on a disabled era');
  assert.deepEqual(c.cards,m.cards);assert.deepEqual(c.starter_core,m.starter_core);
  assert.equal(c.opponent.decks.length,3);assert.equal(c.starting_packs.length,4);
  assert(fs.existsSync(path.join(root,"assets",c.sprite)));
@@ -34,5 +35,5 @@ for(const c of characters){
   assert.equal(text,["#main",...row.main,"#extra",...row.extra,"!side"].join("\n"));
  }
 }
-assert.equal(Object.keys(opponents).length,45);
-console.log("PASS 15 characters, 15 packs, 45 themed relics and 45 opponent decks; exact IDs, recipes, assets and gates");
+assert.equal(Object.keys(opponents).length,87);
+console.log("PASS 29 characters, 29 packs, 87 themed relics and 87 opponent decks; exact IDs, recipes, assets and gates");

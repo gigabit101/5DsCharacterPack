@@ -617,5 +617,622 @@
         "requiresEra": "5ds"
       }
     }
+  },
+  "Randsborg": {
+    "starting": "five_ds_pack_randsborg_a",
+    "base": [
+      "five_ds_pack_randsborg_a",
+      "five_ds_pack_randsborg_b"
+    ],
+    "fusion": "five_ds_pack_randsborg_f",
+    "signatures": [
+      47507260,
+      74591968,
+      60482781,
+      1995985,
+      74388798,
+      37267041,
+      25290459
+    ],
+    "gates": {
+      "five_ds_pack_randsborg_a": {
+        "any": [
+          [
+            47507260,
+            74591968,
+            60482781
+          ],
+          [
+            1995985,
+            74388798,
+            37267041
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_randsborg_b": {
+        "any": [
+          [
+            74591968,
+            60482781
+          ],
+          [
+            25290459
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Grady": {
+    "starting": "five_ds_pack_grady_a",
+    "base": [
+      "five_ds_pack_grady_a",
+      "five_ds_pack_grady_b"
+    ],
+    "fusion": "five_ds_pack_grady_f",
+    "signatures": [
+      94515289,
+      97021916,
+      59575539,
+      61802346,
+      22567609,
+      69579761
+    ],
+    "gates": {
+      "five_ds_pack_grady_a": {
+        "any": [
+          [
+            94515289
+          ],
+          [
+            97021916,
+            59575539
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_grady_b": {
+        "any": [
+          [
+            61802346
+          ],
+          [
+            97021916
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Frank": {
+    "starting": "five_ds_pack_frank_a",
+    "base": [
+      "five_ds_pack_frank_a",
+      "five_ds_pack_frank_b"
+    ],
+    "fusion": "five_ds_pack_frank_f",
+    "signatures": [
+      35984222,
+      31036355,
+      67169062
+    ],
+    "gates": {
+      "five_ds_pack_frank_a": {
+        "any": [
+          [
+            35984222
+          ],
+          [
+            31036355
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_frank_b": {
+        "any": [
+          [
+            67169062
+          ],
+          [
+            31036355
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Koda": {
+    "starting": "five_ds_pack_koda_a",
+    "base": [
+      "five_ds_pack_koda_a",
+      "five_ds_pack_koda_b"
+    ],
+    "fusion": "five_ds_pack_koda_f",
+    "signatures": [
+      66690411,
+      22589918,
+      15800838,
+      62966332
+    ],
+    "gates": {
+      "five_ds_pack_koda_a": {
+        "any": [
+          [
+            66690411
+          ],
+          [
+            62966332
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_koda_b": {
+        "any": [
+          [
+            22589918
+          ],
+          [
+            15800838
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Dexter": {
+    "starting": "five_ds_pack_dexter_a",
+    "base": [
+      "five_ds_pack_dexter_a",
+      "five_ds_pack_dexter_b"
+    ],
+    "fusion": "five_ds_pack_dexter_f",
+    "gates": {
+      "five_ds_pack_dexter_a": {
+        "signature": [
+          84430950,
+          22609617,
+          83746708,
+          56747793
+        ],
+        "source": [
+          84430950,
+          22609617
+        ],
+        "targets": [
+          83746708,
+          56747793
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_dexter_b": {
+        "signature": [
+          84430950,
+          22609617,
+          83746708,
+          56747793
+        ],
+        "source": [
+          83746708,
+          56747793
+        ],
+        "targets": [
+          84430950,
+          22609617
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Blister": {
+    "starting": "five_ds_pack_blister_a",
+    "base": [
+      "five_ds_pack_blister_a",
+      "five_ds_pack_blister_b"
+    ],
+    "fusion": "five_ds_pack_blister_f",
+    "gates": {
+      "five_ds_pack_blister_a": {
+        "signature": [
+          23782705,
+          60999392,
+          96384007,
+          22666164,
+          58054262,
+          5556499
+        ],
+        "source": [
+          60999392,
+          96384007
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_blister_b": {
+        "signature": [
+          23782705,
+          60999392,
+          96384007,
+          22666164,
+          58054262
+        ],
+        "source": [
+          58054262
+        ],
+        "targets": [
+          22666164
+        ],
+        "minimumDistinct": 5,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Heitmann": {
+    "starting": "five_ds_pack_heitmann_a",
+    "base": [
+      "five_ds_pack_heitmann_a",
+      "five_ds_pack_heitmann_b"
+    ],
+    "fusion": "five_ds_pack_heitmann_f",
+    "gates": {
+      "five_ds_pack_heitmann_a": {
+        "signature": [
+          83104731,
+          39303359,
+          37694547,
+          92001300,
+          63995093
+        ],
+        "source": [
+          83104731,
+          39303359
+        ],
+        "targets": [
+          92001300
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_heitmann_b": {
+        "signature": [
+          83104731,
+          39303359,
+          37694547,
+          92001300,
+          63995093
+        ],
+        "source": [
+          37694547
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Bashford": {
+    "starting": "five_ds_pack_bashford_a",
+    "base": [
+      "five_ds_pack_bashford_a",
+      "five_ds_pack_bashford_b"
+    ],
+    "fusion": "five_ds_pack_bashford_f",
+    "gates": {
+      "five_ds_pack_bashford_a": {
+        "signature": [
+          79068663,
+          98427577,
+          60800381,
+          76774528
+        ],
+        "source": [
+          98427577
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_bashford_b": {
+        "signature": [
+          79068663,
+          98427577,
+          60800381,
+          76774528
+        ],
+        "source": [
+          79068663
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Blitz": {
+    "starting": "five_ds_pack_blitz_a",
+    "base": [
+      "five_ds_pack_blitz_a",
+      "five_ds_pack_blitz_b"
+    ],
+    "fusion": "five_ds_pack_blitz_f",
+    "gates": {
+      "five_ds_pack_blitz_a": {
+        "signature": [
+          5434080,
+          5183693,
+          97687912,
+          79068663
+        ],
+        "source": [
+          5434080
+        ],
+        "targets": [
+          5183693,
+          97687912,
+          79068663
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_blitz_b": {
+        "signature": [
+          5434080,
+          5183693,
+          97687912,
+          79068663
+        ],
+        "source": [
+          79068663
+        ],
+        "targets": [
+          5183693,
+          97687912
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Nervin": {
+    "starting": "five_ds_pack_nervin_a",
+    "base": [
+      "five_ds_pack_nervin_a",
+      "five_ds_pack_nervin_b"
+    ],
+    "fusion": "five_ds_pack_nervin_f",
+    "gates": {
+      "five_ds_pack_nervin_a": {
+        "signature": [
+          81843628,
+          31812496,
+          47372349,
+          16762927,
+          79106360
+        ],
+        "source": [
+          81843628,
+          79106360
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_nervin_b": {
+        "signature": [
+          81843628,
+          31812496,
+          47372349,
+          16762927,
+          79106360
+        ],
+        "source": [
+          31812496,
+          47372349
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Tank": {
+    "starting": "five_ds_pack_tank_a",
+    "base": [
+      "five_ds_pack_tank_a",
+      "five_ds_pack_tank_b"
+    ],
+    "fusion": "five_ds_pack_tank_f",
+    "gates": {
+      "five_ds_pack_tank_a": {
+        "signature": [
+          46657337,
+          31786629,
+          7089711,
+          82099401,
+          22589918,
+          73134081,
+          37576645
+        ],
+        "source": [
+          31786629,
+          82099401
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_tank_b": {
+        "signature": [
+          46657337,
+          31786629,
+          7089711,
+          82099401,
+          22589918,
+          73134081,
+          37576645
+        ],
+        "source": [
+          22589918,
+          37576645
+        ],
+        "targets": [
+          7089711,
+          82099401
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Lenny": {
+    "starting": "five_ds_pack_lenny_a",
+    "base": [
+      "five_ds_pack_lenny_a",
+      "five_ds_pack_lenny_b"
+    ],
+    "fusion": "five_ds_pack_lenny_f",
+    "gates": {
+      "five_ds_pack_lenny_a": {
+        "signature": [
+          76039636,
+          77252217,
+          26185991,
+          35052053,
+          93107608,
+          96965364
+        ],
+        "source": [
+          26185991,
+          93107608,
+          96965364
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_lenny_b": {
+        "signature": [
+          76039636,
+          77252217,
+          26185991,
+          35052053,
+          93107608,
+          96965364
+        ],
+        "source": [
+          76039636
+        ],
+        "targets": [
+          26185991,
+          93107608,
+          35052053,
+          77252217
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Larry": {
+    "starting": "five_ds_pack_larry_a",
+    "base": [
+      "five_ds_pack_larry_a",
+      "five_ds_pack_larry_b"
+    ],
+    "fusion": "five_ds_pack_larry_f",
+    "gates": {
+      "five_ds_pack_larry_a": {
+        "signature": [
+          62180201,
+          75745607,
+          78700060,
+          80921533,
+          46173679,
+          60764581
+        ],
+        "source": [
+          62180201,
+          75745607
+        ],
+        "targets": [
+          78700060
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_larry_b": {
+        "signature": [
+          62180201,
+          75745607,
+          78700060,
+          80921533,
+          46173679,
+          60764581
+        ],
+        "source": [
+          78700060
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Lug": {
+    "starting": "five_ds_pack_lug_a",
+    "base": [
+      "five_ds_pack_lug_a",
+      "five_ds_pack_lug_b"
+    ],
+    "fusion": "five_ds_pack_lug_f",
+    "gates": {
+      "five_ds_pack_lug_a": {
+        "signature": [
+          65496056,
+          43889633,
+          76891401,
+          65749035,
+          70583986,
+          22702055,
+          93369354,
+          96947648
+        ],
+        "source": [
+          65496056
+        ],
+        "targets": [
+          22702055,
+          43889633
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_lug_b": {
+        "signature": [
+          65496056,
+          43889633,
+          76891401,
+          65749035,
+          70583986,
+          22702055,
+          93369354,
+          96947648
+        ],
+        "source": [
+          76891401,
+          65749035,
+          70583986
+        ],
+        "targets": [
+          93369354,
+          96947648
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
   }
 }

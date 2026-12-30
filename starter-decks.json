@@ -1983,6 +1983,1707 @@
           "eraMask": 26
         }
       ]
+    },
+    {
+      "name": "Gill Randsborg",
+      "theme": "LV swordsmen / leveling",
+      "source": "https://yugipedia.com/wiki/Gill_Randsborg_(World_Championship)",
+      "ace": "Silent Swordsman LV7",
+      "signature": [
+        {
+          "name": "Silent Swordsman LV3",
+          "id": 1995985
+        },
+        {
+          "name": "Silent Swordsman LV5",
+          "id": 74388798
+        },
+        {
+          "name": "Silent Swordsman LV7",
+          "id": 37267041
+        },
+        {
+          "name": "Level Up!",
+          "id": 25290459
+        }
+      ],
+      "note": "Printed LV swordsmen from his official World Championship deck substitute for the anime-only Masked Knights.",
+      "main": [
+        {
+          "name": "Silent Swordsman LV3",
+          "id": 1995985,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Silent Swordsman LV5",
+          "id": 74388798,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Silent Swordsman LV7",
+          "id": 37267041,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Swordsman LV2",
+          "id": 47507260,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Swordsman LV4",
+          "id": 74591968,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Swordsman LV6",
+          "id": 60482781,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Shining Angel",
+          "id": 95956346,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Honest",
+          "id": 37742478,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        },
+        {
+          "name": "Level Up!",
+          "id": 25290459,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Level Modulation",
+          "id": 61850482,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 1
+        },
+        {
+          "name": "Reinforcement of the Army",
+          "id": 32807846,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "The Warrior Returning Alive",
+          "id": 95281259,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sakuretsu Armor",
+          "id": 56120475,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Grady",
+      "theme": "Ice / Frozen Fitzgerald",
+      "source": "https://yugipedia.com/wiki/Grady",
+      "ace": "Frozen Fitzgerald",
+      "signature": [
+        {
+          "name": "Frozen Fitzgerald",
+          "id": 94515289
+        },
+        {
+          "name": "Dark Resonator",
+          "id": 97021916
+        },
+        {
+          "name": "Blizzard Dragon",
+          "id": 61802346
+        },
+        {
+          "name": "Nimble Momonga",
+          "id": 22567609
+        }
+      ],
+      "note": "Printed Frozen Fitzgerald uses a DARK Tuner and a non-Tuner Beast; the rest recreates his icy swarm with available cards.",
+      "main": [
+        {
+          "name": "Dark Resonator",
+          "id": 97021916,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Krebons",
+          "id": 59575539,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Nimble Momonga",
+          "id": 22567609,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Des Koala",
+          "id": 69579761,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Blizzard Dragon",
+          "id": 61802346,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 15
+        },
+        {
+          "name": "Snowman Eater",
+          "id": 91133740,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Giant Rat",
+          "id": 97017120,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Limit Reverse",
+          "id": 27551,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Enemy Controller",
+          "id": 98045062,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": [
+        {
+          "name": "Frozen Fitzgerald",
+          "id": 94515289,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Brionac, Dragon of the Ice Barrier",
+          "id": 50321796,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Black Rose Dragon",
+          "id": 73580471,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        }
+      ]
+    },
+    {
+      "name": "Professor Frank",
+      "theme": "Ido / disruption",
+      "source": "https://yugipedia.com/wiki/Professor_Frank",
+      "ace": "Ido the Supreme Magical Force",
+      "signature": [
+        {
+          "name": "Ido the Supreme Magical Force",
+          "id": 35984222
+        },
+        {
+          "name": "Creature Swap",
+          "id": 31036355
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062
+        }
+      ],
+      "note": "Ido and Pot of Avarice are printed from his anime deck; swap and disruption effects support Ido’s controller restriction.",
+      "main": [
+        {
+          "name": "Ido the Supreme Magical Force",
+          "id": 35984222,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Mystic Tomato",
+          "id": 83011277,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sangan",
+          "id": 26202165,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Giant Germ",
+          "id": 95178994,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Newdoria",
+          "id": 4335645,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Spirit Reaper",
+          "id": 23205979,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Creature Swap",
+          "id": 31036355,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Foolish Burial",
+          "id": 81439173,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Smashing Ground",
+          "id": 97169186,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Torrential Tribute",
+          "id": 53582587,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Compulsory Evacuation Device",
+          "id": 94192409,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Commander Koda",
+      "theme": "Mind on Air / prediction",
+      "source": "https://yugipedia.com/wiki/Commander_Koda",
+      "ace": "Mind on Air",
+      "signature": [
+        {
+          "name": "Mind on Air",
+          "id": 66690411
+        },
+        {
+          "name": "Reload",
+          "id": 22589918
+        },
+        {
+          "name": "Mind Crush",
+          "id": 15800838
+        },
+        {
+          "name": "Convulsion of Nature",
+          "id": 62966332
+        }
+      ],
+      "note": "Mind on Air and Reload anchor a revealed-hand control and burn deck inspired by his Fortune Cup Duel.",
+      "main": [
+        {
+          "name": "Mind on Air",
+          "id": 66690411,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sangan",
+          "id": 26202165,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Tomato",
+          "id": 83011277,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Des Koala",
+          "id": 69579761,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Stealth Bird",
+          "id": 3510565,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Reload",
+          "id": 22589918,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mind Crush",
+          "id": 15800838,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Convulsion of Nature",
+          "id": 62966332,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "The Eye of Truth",
+          "id": 34694160,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "D.D. Designator",
+          "id": 33423043,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Trap Dustshoot",
+          "id": 64697231,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Magic Cylinder",
+          "id": 62279055,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Secret Barrel",
+          "id": 27053506,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Dexter",
+      "theme": "Ben Kei / equip attacks",
+      "source": "https://yugipedia.com/wiki/Dexter",
+      "ace": "Armed Samurai - Ben Kei",
+      "signature": [
+        {
+          "name": "Armed Samurai - Ben Kei",
+          "id": 84430950
+        },
+        {
+          "name": "Mataza the Zapper",
+          "id": 22609617
+        },
+        {
+          "name": "Mage Power",
+          "id": 83746708
+        },
+        {
+          "name": "United We Stand",
+          "id": 56747793
+        }
+      ],
+      "note": "Inspired by the Ben Kei card Dexter uses in the anime rather than reproducing his World Championship Fairy deck.",
+      "main": [
+        {
+          "name": "Armed Samurai - Ben Kei",
+          "id": 84430950,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mataza the Zapper",
+          "id": 22609617,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Maha Vailo",
+          "id": 93013676,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sangan",
+          "id": 26202165,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Tomato",
+          "id": 83011277,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Reinforcement of the Army",
+          "id": 32807846,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mage Power",
+          "id": 83746708,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "United We Stand",
+          "id": 56747793,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Axe of Despair",
+          "id": 40619825,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Big Bang Shot",
+          "id": 61127349,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Premature Burial",
+          "id": 70828912,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Dust Tornado",
+          "id": 60082869,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Compulsory Evacuation Device",
+          "id": 94192409,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Blister",
+      "theme": "Machina / Covington assembly",
+      "source": "https://yugipedia.com/wiki/Blister_(World_Championship)",
+      "ace": "Machina Force",
+      "signature": [
+        {
+          "name": "Commander Covington",
+          "id": 22666164
+        },
+        {
+          "name": "Machina Force",
+          "id": 58054262
+        },
+        {
+          "name": "Machina Sniper",
+          "id": 23782705
+        },
+        {
+          "name": "Machina Fortress",
+          "id": 5556499
+        }
+      ],
+      "note": "Machina Sniper was seen in the anime; his World Championship deck provides the classic Covington assembly and Fortress engine.",
+      "main": [
+        {
+          "name": "Commander Covington",
+          "id": 22666164,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Force",
+          "id": 58054262,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Soldier",
+          "id": 60999392,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Sniper",
+          "id": 23782705,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Defender",
+          "id": 96384007,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Gearframe",
+          "id": 42940404,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Fortress",
+          "id": 5556499,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Machina Peacekeeper",
+          "id": 78349103,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 18
+        },
+        {
+          "name": "Scrap Recycler",
+          "id": 4334811,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Armored Unit",
+          "id": 31828916,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Limiter Removal",
+          "id": 23171610,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Frontline Base",
+          "id": 46181000,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Rudolph Heitmann",
+      "theme": "Ancient Gear / Golem",
+      "source": "https://yugipedia.com/wiki/Rudolph_Heitmann",
+      "ace": "Ancient Gear Golem",
+      "signature": [
+        {
+          "name": "Ancient Gear Golem",
+          "id": 83104731
+        },
+        {
+          "name": "Ancient Gear Knight",
+          "id": 39303359
+        },
+        {
+          "name": "Ancient Gear Castle",
+          "id": 92001300
+        },
+        {
+          "name": "Geartown",
+          "id": 37694547
+        }
+      ],
+      "note": "Ancient Gear Golem and Machine Duplication come from his Anime deck; the printed Ancient Gear engine replaces unavailable Statue.",
+      "main": [
+        {
+          "name": "Ancient Gear Golem",
+          "id": 83104731,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 29
+        },
+        {
+          "name": "Ancient Gear Knight",
+          "id": 39303359,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 13
+        },
+        {
+          "name": "Ancient Gear Soldier",
+          "id": 56094445,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Ancient Gear Engineer",
+          "id": 1953925,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Ancient Gear Gadjiltron Dragon",
+          "id": 50933533,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Ancient Gear Cannon",
+          "id": 80045583,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 1
+        },
+        {
+          "name": "Ancient Gear Castle",
+          "id": 92001300,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Geartown",
+          "id": 37694547,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Machine Duplication",
+          "id": 63995093,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Ancient Gear Workshop",
+          "id": 59811955,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Terraforming",
+          "id": 73628505,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Heavy Storm",
+          "id": 19613556,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Polymerization",
+          "id": 24094653,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": [
+        {
+          "name": "Ultimate Ancient Gear Golem",
+          "id": 12652643,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 17
+        }
+      ]
+    },
+    {
+      "name": "Bashford",
+      "theme": "Scrap-Iron / Junk recovery",
+      "source": "https://yugipedia.com/wiki/Bashford",
+      "ace": "Junk Warrior",
+      "signature": [
+        {
+          "name": "Junk Warrior",
+          "id": 60800381
+        },
+        {
+          "name": "Scrap Dragon",
+          "id": 76774528
+        },
+        {
+          "name": "Scrap-Iron Scarecrow",
+          "id": 98427577
+        },
+        {
+          "name": "Junk Barrage",
+          "id": 79068663
+        }
+      ],
+      "note": "The anime Scrap-Iron Family contains unavailable cards; printed Junk and Scrap-Iron cards recreate the scrapyard recycling theme.",
+      "main": [
+        {
+          "name": "Junk Synchron",
+          "id": 63977008,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Quillbolt Hedgehog",
+          "id": 23571046,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Speed Warrior",
+          "id": 9365703,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Scrap Beast",
+          "id": 19139516,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Scrap Chimera",
+          "id": 56746202,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Scrap Goblin",
+          "id": 83135907,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Junk Barrage",
+          "id": 79068663,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Scrap-Iron Scarecrow",
+          "id": 98427577,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 26
+        },
+        {
+          "name": "Scrapyard",
+          "id": 1050684,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Scrapstorm",
+          "id": 48445393,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": [
+        {
+          "name": "Junk Warrior",
+          "id": 60800381,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Scrap Dragon",
+          "id": 76774528,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 18
+        },
+        {
+          "name": "Junk Destroyer",
+          "id": 74860293,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        }
+      ]
+    },
+    {
+      "name": "Blitz Boylston",
+      "theme": "Normal monsters / Equip",
+      "source": "https://yugipedia.com/wiki/Nervin_(World_Championship)",
+      "ace": "Headless Knight",
+      "signature": [
+        {
+          "name": "Headless Knight",
+          "id": 5434080
+        },
+        {
+          "name": "Amulet of Ambition",
+          "id": 5183693
+        },
+        {
+          "name": "Fairy Meteor Crush",
+          "id": 97687912
+        },
+        {
+          "name": "Junk Barrage",
+          "id": 79068663
+        }
+      ],
+      "note": "The anime Blitz Boylston is Nerve (Nervin) in WC09; his Total Equip deck is the source, not the swapped English name.",
+      "main": [
+        {
+          "name": "Headless Knight",
+          "id": 5434080,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Battle Ox",
+          "id": 5053103,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Alligator's Sword",
+          "id": 64428736,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Armored Lizard",
+          "id": 15480588,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Robotic Knight",
+          "id": 44203504,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Tiger Axe",
+          "id": 49791927,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Amulet of Ambition",
+          "id": 5183693,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 1
+        },
+        {
+          "name": "Fairy Meteor Crush",
+          "id": 97687912,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Junk Barrage",
+          "id": 79068663,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Big Bang Shot",
+          "id": 61127349,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Lucky Iron Axe",
+          "id": 34664411,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 13
+        },
+        {
+          "name": "Share the Pain",
+          "id": 56830749,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Nervin",
+      "theme": "Satellite Wall / deck-out",
+      "source": "https://yugipedia.com/wiki/Blitz_(World_Championship)",
+      "ace": "Needle Worm",
+      "signature": [
+        {
+          "name": "Needle Worm",
+          "id": 81843628
+        },
+        {
+          "name": "Stone Statue of the Aztecs",
+          "id": 31812496
+        },
+        {
+          "name": "Acrobat Monkey",
+          "id": 47372349
+        },
+        {
+          "name": "Gravekeeper's Servant",
+          "id": 16762927
+        }
+      ],
+      "note": "The anime Nervin is Blitz in WC09; the Satellite Wall deck combines defenders and milling.",
+      "main": [
+        {
+          "name": "Needle Worm",
+          "id": 81843628,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Stone Statue of the Aztecs",
+          "id": 31812496,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Acrobat Monkey",
+          "id": 47372349,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Giant Soldier of Stone",
+          "id": 13039848,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Gravekeeper's Spy",
+          "id": 24317029,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Morphing Jar",
+          "id": 33508719,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Morphing Jar #2",
+          "id": 79106360,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Hiro's Shadow Scout",
+          "id": 81863068,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Gravekeeper's Servant",
+          "id": 16762927,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Card Destruction",
+          "id": 72892473,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Shield & Sword",
+          "id": 52097679,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Castle Walls",
+          "id": 44209392,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Tank",
+      "theme": "Muka Muka / hand size",
+      "source": "https://yugipedia.com/wiki/Tank_(World_Championship)",
+      "ace": "Muka Muka",
+      "signature": [
+        {
+          "name": "Muka Muka",
+          "id": 46657337
+        },
+        {
+          "name": "Thunder Dragon",
+          "id": 31786629
+        },
+        {
+          "name": "Hane-Hane",
+          "id": 7089711
+        },
+        {
+          "name": "Reload",
+          "id": 22589918
+        }
+      ],
+      "note": "His WC09 deck uses hand size, early Flip monsters, drawing and inexpensive burn.",
+      "main": [
+        {
+          "name": "Muka Muka",
+          "id": 46657337,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Thunder Dragon",
+          "id": 31786629,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Hane-Hane",
+          "id": 7089711,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Crystal Seer",
+          "id": 82099401,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 19
+        },
+        {
+          "name": "Man-Eater Bug",
+          "id": 54652250,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Time Wizard",
+          "id": 71625222,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Kuriboh",
+          "id": 40640057,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Reload",
+          "id": 22589918,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Reckless Greed",
+          "id": 37576645,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Final Flame",
+          "id": 73134081,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Pot of Avarice",
+          "id": 67169062,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 23
+        },
+        {
+          "name": "Nightmare's Steelcage",
+          "id": 58775978,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Lenny",
+      "theme": "Insect swarm / Doom Dozer",
+      "source": "https://yugipedia.com/wiki/Lenny_(World_Championship)",
+      "ace": "Doom Dozer",
+      "signature": [
+        {
+          "name": "Doom Dozer",
+          "id": 76039636
+        },
+        {
+          "name": "Chainsaw Insect",
+          "id": 77252217
+        },
+        {
+          "name": "Pinch Hopper",
+          "id": 26185991
+        },
+        {
+          "name": "Insect Knight",
+          "id": 35052053
+        }
+      ],
+      "note": "Insect Knight, Metal Armored Bug, Chainsaw Insect, Doom Dozer and Pinch Hopper come directly from his anime deck.",
+      "main": [
+        {
+          "name": "Doom Dozer",
+          "id": 76039636,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 1
+        },
+        {
+          "name": "Chainsaw Insect",
+          "id": 77252217,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Pinch Hopper",
+          "id": 26185991,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Insect Knight",
+          "id": 35052053,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Howling Insect",
+          "id": 93107608,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Metal Armored Bug",
+          "id": 65957473,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Aztekipede, the Worm Warrior",
+          "id": 75081613,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 9
+        },
+        {
+          "name": "Insect Imitation",
+          "id": 96965364,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Multiplication of Ants",
+          "id": 22493811,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Creature Swap",
+          "id": 31036355,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Dimensional Prison",
+          "id": 70342110,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Larry",
+      "theme": "Tribute / Wicked Dreadroot",
+      "source": "https://yugipedia.com/wiki/Larry_(World_Championship)",
+      "ace": "The Wicked Dreadroot",
+      "signature": [
+        {
+          "name": "The Wicked Dreadroot",
+          "id": 62180201
+        },
+        {
+          "name": "Hino-Kagu-Tsuchi",
+          "id": 75745607
+        },
+        {
+          "name": "Doomcaliber Knight",
+          "id": 78700060
+        },
+        {
+          "name": "Mausoleum of the Emperor",
+          "id": 80921533
+        }
+      ],
+      "note": "His WC09 deck contains high-Level bosses, token generators and tribute shortcuts.",
+      "main": [
+        {
+          "name": "The Wicked Dreadroot",
+          "id": 62180201,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Hino-Kagu-Tsuchi",
+          "id": 75745607,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Doomcaliber Knight",
+          "id": 78700060,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Giant Germ",
+          "id": 95178994,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Evil HERO Malicious Edge",
+          "id": 58554959,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 21
+        },
+        {
+          "name": "Goblin Elite Attack Force",
+          "id": 85306040,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 13
+        },
+        {
+          "name": "Mausoleum of the Emperor",
+          "id": 80921533,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Fires of Doomsday",
+          "id": 46173679,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 25
+        },
+        {
+          "name": "Stray Lambs",
+          "id": 60764581,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Terraforming",
+          "id": 73628505,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Monster Reincarnation",
+          "id": 74848038,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Royal Decree",
+          "id": 51452091,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Lug",
+      "theme": "Codarus / WATER Synchro",
+      "source": "https://yugipedia.com/wiki/Lug_(World_Championship)",
+      "ace": "Sea Dragon Lord Gishilnodon",
+      "signature": [
+        {
+          "name": "Codarus",
+          "id": 65496056
+        },
+        {
+          "name": "Forgotten Temple of the Deep",
+          "id": 43889633
+        },
+        {
+          "name": "Sea Dragon Lord Gishilnodon",
+          "id": 76891401
+        },
+        {
+          "name": "Gungnir, Dragon of the Ice Barrier",
+          "id": 65749035
+        }
+      ],
+      "note": "Based on WC11 The Sea's Torment, with Codarus, Forgotten Temple and WATER Synchros, distinct from Mako's Daedalus theme.",
+      "main": [
+        {
+          "name": "Codarus",
+          "id": 65496056,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Fishborg Blaster",
+          "id": 93369354,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Reese the Ice Mistress",
+          "id": 30276969,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 6
+        },
+        {
+          "name": "Mother Grizzly",
+          "id": 57839750,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Deep Diver",
+          "id": 17559367,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 5
+        },
+        {
+          "name": "Umi",
+          "id": 22702055,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Forgotten Temple of the Deep",
+          "id": 43889633,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Salvage",
+          "id": 96947648,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Moray of Greed",
+          "id": 22123627,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Monster Reborn",
+          "id": 83764718,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": [
+        {
+          "name": "Sea Dragon Lord Gishilnodon",
+          "id": 76891401,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Gungnir, Dragon of the Ice Barrier",
+          "id": 65749035,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Dewloren, Tiger King of the Ice Barrier",
+          "id": 70583986,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        }
+      ]
     }
   ]
 }

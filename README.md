@@ -1,6 +1,6 @@
 # 5D's Character Pack
 
-Adds **15 playable duelists**, 15 themed booster packs, 45 CPU decks and **45 relics (including 15 fusions)** to Yu-Gi-Oh! Rogue Duelist. Supports Solo and Tag Duels.
+Adds **29 playable duelists**, 29 themed booster packs, 87 CPU decks and **87 relics (including 29 fusions)** to Yu-Gi-Oh! Rogue Duelist. Supports Solo and Tag Duels.
 
 ## Installation
 
@@ -29,6 +29,20 @@ Adds **15 playable duelists**, 15 themed booster packs, 45 CPU decks and **45 re
 | Hermann | Win a run with Crow Hogan. |
 | Nicolas | Win a run with Hermann. |
 | Hans | Win a run with Nicolas. |
+| Gill Randsborg | Win a run with Akiza Izinski. |
+| Grady | Win a run with Roman Goodwin. |
+| Professor Frank | Win a run with Luna. |
+| Commander Koda | Win a run with Professor Frank. |
+| Dexter | Win a run with Leo. |
+| Blister | Win a run with Bolt Tanner. |
+| Rudolph Heitmann | Win a run with Dexter. |
+| Bashford | Win a run with Crow Hogan. |
+| Blitz Boylston | Win a run with Rally Dawson. |
+| Nervin | Win a run with Blitz Boylston. |
+| Tank | Win a run with Nervin. |
+| Lenny | Win a run with Tank. |
+| Larry | Win a run with Lenny. |
+| Lug | Win a run with Larry. |
 
 [Full deck lists and relic effects](https://github.com/gigabit101/5DsCharacterPack/blob/main/docs/CHARACTERS.md)
 
@@ -36,4 +50,4 @@ Adds **15 playable duelists**, 15 themed booster packs, 45 CPU decks and **45 re
 
 Run `pwsh ./build.ps1` to build the ZIP; matching version tags trigger GitHub Actions.
 
-Artwork credits: [portraits and pack covers](PORTRAIT-CREDITS.md) · [relic artwork](RELIC-ART-CREDITS.md). Third-party artwork belongs to its respective rights holders; redistribution permission is not established.
+Artwork credits: [portraits and pack covers](PORTRAIT-CREDITS.md) | [relic artwork](RELIC-ART-CREDITS.md). Third-party artwork belongs to its respective rights holders; redistribution permission is not established.

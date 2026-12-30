@@ -862,6 +862,788 @@
       "starting_relic": "five_ds_pack_hans_a",
       "loadout_name": "Stealth Blaster / explosive Machine burn",
       "background_card": "Black Salvo"
+    },
+    {
+      "key": "five-ds-pack-randsborg",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-randsborg"
+      },
+      "name": "Gill Randsborg",
+      "pack": "FIVE-DS-PACK-RANDSBORG",
+      "sprite": "opponents/five-ds-pack/randsborg.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-randsborg-t1",
+          "five-ds-pack-randsborg-t2",
+          "five-ds-pack-randsborg-t3"
+        ]
+      },
+      "theme": "LV swordsmen / leveling",
+      "race": "Warrior",
+      "attribute": "LIGHT",
+      "color": "#7d98ae",
+      "cards": [
+        "Silent Swordsman LV3",
+        "Silent Swordsman LV5",
+        "Silent Swordsman LV7",
+        "Level Up!"
+      ],
+      "starter_core": [
+        "Silent Swordsman LV3",
+        "Silent Swordsman LV5",
+        "Mystic Swordsman LV2",
+        "Mystic Swordsman LV2",
+        "Mystic Swordsman LV4",
+        "Mystic Swordsman LV6",
+        "Shining Angel",
+        "Shining Angel",
+        "Honest",
+        "Level Up!",
+        "Level Modulation",
+        "Reinforcement of the Army",
+        "The Warrior Returning Alive",
+        "Sakuretsu Armor",
+        "Book of Moon",
+        "Call of the Haunted"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-RANDSBORG",
+        "FIVE-DS-PACK-RANDSBORG",
+        "FIVE-DS-PACK-RANDSBORG",
+        "FIVE-DS-PACK-RANDSBORG"
+      ],
+      "starting_relic": "five_ds_pack_randsborg_a",
+      "loadout_name": "LV swordsmen / leveling",
+      "background_card": "Silent Swordsman LV7"
+    },
+    {
+      "key": "five-ds-pack-grady",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-grady"
+      },
+      "name": "Grady",
+      "pack": "FIVE-DS-PACK-GRADY",
+      "sprite": "opponents/five-ds-pack/grady.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-grady-t1",
+          "five-ds-pack-grady-t2",
+          "five-ds-pack-grady-t3"
+        ]
+      },
+      "theme": "Ice / Frozen Fitzgerald",
+      "race": "Beast",
+      "attribute": "DARK",
+      "color": "#569aa9",
+      "cards": [
+        "Frozen Fitzgerald",
+        "Dark Resonator",
+        "Blizzard Dragon",
+        "Nimble Momonga"
+      ],
+      "starter_core": [
+        "Dark Resonator",
+        "Krebons",
+        "Krebons",
+        "Nimble Momonga",
+        "Nimble Momonga",
+        "Des Koala",
+        "Des Koala",
+        "Blizzard Dragon",
+        "Snowman Eater",
+        "Snowman Eater",
+        "Giant Rat",
+        "Giant Rat",
+        "Monster Reborn",
+        "Call of the Haunted",
+        "Book of Moon",
+        "Limit Reverse",
+        "Enemy Controller",
+        "Frozen Fitzgerald",
+        "Brionac, Dragon of the Ice Barrier",
+        "Black Rose Dragon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-GRADY",
+        "FIVE-DS-PACK-GRADY",
+        "FIVE-DS-PACK-GRADY",
+        "FIVE-DS-PACK-GRADY"
+      ],
+      "starting_relic": "five_ds_pack_grady_a",
+      "loadout_name": "Ice / Frozen Fitzgerald",
+      "background_card": "Frozen Fitzgerald"
+    },
+    {
+      "key": "five-ds-pack-frank",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-frank"
+      },
+      "name": "Professor Frank",
+      "pack": "FIVE-DS-PACK-FRANK",
+      "sprite": "opponents/five-ds-pack/frank.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-frank-t1",
+          "five-ds-pack-frank-t2",
+          "five-ds-pack-frank-t3"
+        ]
+      },
+      "theme": "Ido / disruption",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "color": "#7c519a",
+      "cards": [
+        "Ido the Supreme Magical Force",
+        "Creature Swap",
+        "Pot of Avarice"
+      ],
+      "starter_core": [
+        "Ido the Supreme Magical Force",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Sangan",
+        "Giant Germ",
+        "Giant Germ",
+        "Newdoria",
+        "Newdoria",
+        "Spirit Reaper",
+        "Creature Swap",
+        "Foolish Burial",
+        "Book of Moon",
+        "Smashing Ground",
+        "Call of the Haunted",
+        "Torrential Tribute",
+        "Compulsory Evacuation Device"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-FRANK",
+        "FIVE-DS-PACK-FRANK",
+        "FIVE-DS-PACK-FRANK",
+        "FIVE-DS-PACK-FRANK"
+      ],
+      "starting_relic": "five_ds_pack_frank_a",
+      "loadout_name": "Ido / disruption",
+      "background_card": "Ido the Supreme Magical Force"
+    },
+    {
+      "key": "five-ds-pack-koda",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-koda"
+      },
+      "name": "Commander Koda",
+      "pack": "FIVE-DS-PACK-KODA",
+      "sprite": "opponents/five-ds-pack/koda.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-koda-t1",
+          "five-ds-pack-koda-t2",
+          "five-ds-pack-koda-t3"
+        ]
+      },
+      "theme": "Mind on Air / prediction",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "color": "#4a6a8e",
+      "cards": [
+        "Mind on Air",
+        "Reload",
+        "Mind Crush",
+        "Convulsion of Nature"
+      ],
+      "starter_core": [
+        "Mind on Air",
+        "Sangan",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Des Koala",
+        "Des Koala",
+        "Stealth Bird",
+        "Stealth Bird",
+        "Reload",
+        "Mind Crush",
+        "The Eye of Truth",
+        "D.D. Designator",
+        "Trap Dustshoot",
+        "Magic Cylinder",
+        "Secret Barrel"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-KODA",
+        "FIVE-DS-PACK-KODA",
+        "FIVE-DS-PACK-KODA",
+        "FIVE-DS-PACK-KODA"
+      ],
+      "starting_relic": "five_ds_pack_koda_a",
+      "loadout_name": "Mind on Air / prediction",
+      "background_card": "Mind on Air"
+    },
+    {
+      "key": "five-ds-pack-dexter",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-dexter"
+      },
+      "name": "Dexter",
+      "pack": "FIVE-DS-PACK-DEXTER",
+      "sprite": "opponents/five-ds-pack/dexter.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-dexter-t1",
+          "five-ds-pack-dexter-t2",
+          "five-ds-pack-dexter-t3"
+        ]
+      },
+      "theme": "Ben Kei / equip attacks",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "color": "#4e80a6",
+      "cards": [
+        "Armed Samurai - Ben Kei",
+        "Mataza the Zapper",
+        "Mage Power",
+        "United We Stand"
+      ],
+      "starter_core": [
+        "Armed Samurai - Ben Kei",
+        "Armed Samurai - Ben Kei",
+        "Mataza the Zapper",
+        "Maha Vailo",
+        "Maha Vailo",
+        "Sangan",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Reinforcement of the Army",
+        "Mage Power",
+        "Axe of Despair",
+        "Axe of Despair",
+        "Big Bang Shot",
+        "Premature Burial",
+        "Dust Tornado",
+        "Compulsory Evacuation Device"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-DEXTER",
+        "FIVE-DS-PACK-DEXTER",
+        "FIVE-DS-PACK-DEXTER",
+        "FIVE-DS-PACK-DEXTER"
+      ],
+      "starting_relic": "five_ds_pack_dexter_a",
+      "loadout_name": "Ben Kei / equip attacks",
+      "background_card": "Armed Samurai - Ben Kei"
+    },
+    {
+      "key": "five-ds-pack-blister",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-blister"
+      },
+      "name": "Blister",
+      "pack": "FIVE-DS-PACK-BLISTER",
+      "sprite": "opponents/five-ds-pack/blister.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-blister-t1",
+          "five-ds-pack-blister-t2",
+          "five-ds-pack-blister-t3"
+        ]
+      },
+      "theme": "Machina / Covington assembly",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "color": "#856e51",
+      "cards": [
+        "Commander Covington",
+        "Machina Force",
+        "Machina Sniper",
+        "Machina Fortress"
+      ],
+      "starter_core": [
+        "Commander Covington",
+        "Machina Soldier",
+        "Machina Soldier",
+        "Machina Sniper",
+        "Machina Defender",
+        "Machina Defender",
+        "Machina Gearframe",
+        "Machina Gearframe",
+        "Machina Fortress",
+        "Machina Peacekeeper",
+        "Scrap Recycler",
+        "Machina Armored Unit",
+        "Limiter Removal",
+        "Frontline Base",
+        "Monster Reborn",
+        "Call of the Haunted"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-BLISTER",
+        "FIVE-DS-PACK-BLISTER",
+        "FIVE-DS-PACK-BLISTER",
+        "FIVE-DS-PACK-BLISTER"
+      ],
+      "starting_relic": "five_ds_pack_blister_a",
+      "loadout_name": "Machina / Covington assembly",
+      "background_card": "Machina Force"
+    },
+    {
+      "key": "five-ds-pack-heitmann",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-heitmann"
+      },
+      "name": "Rudolph Heitmann",
+      "pack": "FIVE-DS-PACK-HEITMANN",
+      "sprite": "opponents/five-ds-pack/heitmann.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-heitmann-t1",
+          "five-ds-pack-heitmann-t2",
+          "five-ds-pack-heitmann-t3"
+        ]
+      },
+      "theme": "Ancient Gear / Golem",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "color": "#8b7762",
+      "cards": [
+        "Ancient Gear Golem",
+        "Ancient Gear Knight",
+        "Ancient Gear Castle",
+        "Geartown"
+      ],
+      "starter_core": [
+        "Ancient Gear Golem",
+        "Ancient Gear Knight",
+        "Ancient Gear Knight",
+        "Ancient Gear Soldier",
+        "Ancient Gear Soldier",
+        "Ancient Gear Engineer",
+        "Ancient Gear Gadjiltron Dragon",
+        "Ancient Gear Cannon",
+        "Ancient Gear Cannon",
+        "Ancient Gear Castle",
+        "Geartown",
+        "Machine Duplication",
+        "Ancient Gear Workshop",
+        "Terraforming",
+        "Heavy Storm",
+        "Polymerization",
+        "Ultimate Ancient Gear Golem"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-HEITMANN",
+        "FIVE-DS-PACK-HEITMANN",
+        "FIVE-DS-PACK-HEITMANN",
+        "FIVE-DS-PACK-HEITMANN"
+      ],
+      "starting_relic": "five_ds_pack_heitmann_a",
+      "loadout_name": "Ancient Gear / Golem",
+      "background_card": "Ancient Gear Golem"
+    },
+    {
+      "key": "five-ds-pack-bashford",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-bashford"
+      },
+      "name": "Bashford",
+      "pack": "FIVE-DS-PACK-BASHFORD",
+      "sprite": "opponents/five-ds-pack/bashford.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-bashford-t1",
+          "five-ds-pack-bashford-t2",
+          "five-ds-pack-bashford-t3"
+        ]
+      },
+      "theme": "Scrap-Iron / Junk recovery",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "color": "#a28555",
+      "cards": [
+        "Junk Warrior",
+        "Scrap Dragon",
+        "Scrap-Iron Scarecrow",
+        "Junk Barrage"
+      ],
+      "starter_core": [
+        "Junk Synchron",
+        "Junk Synchron",
+        "Junk Synchron",
+        "Quillbolt Hedgehog",
+        "Quillbolt Hedgehog",
+        "Speed Warrior",
+        "Speed Warrior",
+        "Scrap Beast",
+        "Scrap Beast",
+        "Scrap Chimera",
+        "Scrap Chimera",
+        "Scrap Goblin",
+        "Junk Barrage",
+        "Scrap-Iron Scarecrow",
+        "Scrapyard",
+        "Scrapstorm",
+        "Monster Reborn",
+        "Call of the Haunted",
+        "Junk Warrior",
+        "Junk Destroyer"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-BASHFORD",
+        "FIVE-DS-PACK-BASHFORD",
+        "FIVE-DS-PACK-BASHFORD",
+        "FIVE-DS-PACK-BASHFORD"
+      ],
+      "starting_relic": "five_ds_pack_bashford_a",
+      "loadout_name": "Scrap-Iron / Junk recovery",
+      "background_card": "Junk Warrior"
+    },
+    {
+      "key": "five-ds-pack-blitz",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-blitz"
+      },
+      "name": "Blitz Boylston",
+      "pack": "FIVE-DS-PACK-BLITZ",
+      "sprite": "opponents/five-ds-pack/blitz.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-blitz-t1",
+          "five-ds-pack-blitz-t2",
+          "five-ds-pack-blitz-t3"
+        ]
+      },
+      "theme": "Normal monsters / Equip",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "color": "#8a674b",
+      "cards": [
+        "Headless Knight",
+        "Amulet of Ambition",
+        "Fairy Meteor Crush",
+        "Junk Barrage"
+      ],
+      "starter_core": [
+        "Headless Knight",
+        "Headless Knight",
+        "Battle Ox",
+        "Battle Ox",
+        "Alligator's Sword",
+        "Alligator's Sword",
+        "Armored Lizard",
+        "Armored Lizard",
+        "Robotic Knight",
+        "Robotic Knight",
+        "Tiger Axe",
+        "Amulet of Ambition",
+        "Fairy Meteor Crush",
+        "Big Bang Shot",
+        "Lucky Iron Axe",
+        "Share the Pain"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-BLITZ",
+        "FIVE-DS-PACK-BLITZ",
+        "FIVE-DS-PACK-BLITZ",
+        "FIVE-DS-PACK-BLITZ"
+      ],
+      "starting_relic": "five_ds_pack_blitz_a",
+      "loadout_name": "Normal monsters / Equip",
+      "background_card": "Headless Knight"
+    },
+    {
+      "key": "five-ds-pack-nervin",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-nervin"
+      },
+      "name": "Nervin",
+      "pack": "FIVE-DS-PACK-NERVIN",
+      "sprite": "opponents/five-ds-pack/nervin.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-nervin-t1",
+          "five-ds-pack-nervin-t2",
+          "five-ds-pack-nervin-t3"
+        ]
+      },
+      "theme": "Satellite Wall / deck-out",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "color": "#6c8771",
+      "cards": [
+        "Needle Worm",
+        "Stone Statue of the Aztecs",
+        "Acrobat Monkey",
+        "Gravekeeper's Servant"
+      ],
+      "starter_core": [
+        "Needle Worm",
+        "Needle Worm",
+        "Stone Statue of the Aztecs",
+        "Acrobat Monkey",
+        "Giant Soldier of Stone",
+        "Giant Soldier of Stone",
+        "Gravekeeper's Spy",
+        "Gravekeeper's Spy",
+        "Morphing Jar",
+        "Morphing Jar #2",
+        "Hiro's Shadow Scout",
+        "Gravekeeper's Servant",
+        "Card Destruction",
+        "Shield & Sword",
+        "Castle Walls",
+        "Book of Moon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-NERVIN",
+        "FIVE-DS-PACK-NERVIN",
+        "FIVE-DS-PACK-NERVIN",
+        "FIVE-DS-PACK-NERVIN"
+      ],
+      "starting_relic": "five_ds_pack_nervin_a",
+      "loadout_name": "Satellite Wall / deck-out",
+      "background_card": "Needle Worm"
+    },
+    {
+      "key": "five-ds-pack-tank",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-tank"
+      },
+      "name": "Tank",
+      "pack": "FIVE-DS-PACK-TANK",
+      "sprite": "opponents/five-ds-pack/tank.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-tank-t1",
+          "five-ds-pack-tank-t2",
+          "five-ds-pack-tank-t3"
+        ]
+      },
+      "theme": "Muka Muka / hand size",
+      "race": "Rock",
+      "attribute": "EARTH",
+      "color": "#a2885f",
+      "cards": [
+        "Muka Muka",
+        "Thunder Dragon",
+        "Hane-Hane",
+        "Reload"
+      ],
+      "starter_core": [
+        "Muka Muka",
+        "Muka Muka",
+        "Thunder Dragon",
+        "Thunder Dragon",
+        "Hane-Hane",
+        "Crystal Seer",
+        "Crystal Seer",
+        "Man-Eater Bug",
+        "Time Wizard",
+        "Kuriboh",
+        "Reload",
+        "Reckless Greed",
+        "Reckless Greed",
+        "Final Flame",
+        "Pot of Avarice",
+        "Nightmare's Steelcage"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-TANK",
+        "FIVE-DS-PACK-TANK",
+        "FIVE-DS-PACK-TANK",
+        "FIVE-DS-PACK-TANK"
+      ],
+      "starting_relic": "five_ds_pack_tank_a",
+      "loadout_name": "Muka Muka / hand size",
+      "background_card": "Muka Muka"
+    },
+    {
+      "key": "five-ds-pack-lenny",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-lenny"
+      },
+      "name": "Lenny",
+      "pack": "FIVE-DS-PACK-LENNY",
+      "sprite": "opponents/five-ds-pack/lenny.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-lenny-t1",
+          "five-ds-pack-lenny-t2",
+          "five-ds-pack-lenny-t3"
+        ]
+      },
+      "theme": "Insect swarm / Doom Dozer",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "color": "#788744",
+      "cards": [
+        "Doom Dozer",
+        "Chainsaw Insect",
+        "Pinch Hopper",
+        "Insect Knight"
+      ],
+      "starter_core": [
+        "Doom Dozer",
+        "Chainsaw Insect",
+        "Pinch Hopper",
+        "Insect Knight",
+        "Howling Insect",
+        "Howling Insect",
+        "Howling Insect",
+        "Metal Armored Bug",
+        "Aztekipede, the Worm Warrior",
+        "Aztekipede, the Worm Warrior",
+        "Insect Imitation",
+        "Insect Imitation",
+        "Multiplication of Ants",
+        "Creature Swap",
+        "Monster Reborn",
+        "Dimensional Prison"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-LENNY",
+        "FIVE-DS-PACK-LENNY",
+        "FIVE-DS-PACK-LENNY",
+        "FIVE-DS-PACK-LENNY"
+      ],
+      "starting_relic": "five_ds_pack_lenny_a",
+      "loadout_name": "Insect swarm / Doom Dozer",
+      "background_card": "Doom Dozer"
+    },
+    {
+      "key": "five-ds-pack-larry",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-larry"
+      },
+      "name": "Larry",
+      "pack": "FIVE-DS-PACK-LARRY",
+      "sprite": "opponents/five-ds-pack/larry.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-larry-t1",
+          "five-ds-pack-larry-t2",
+          "five-ds-pack-larry-t3"
+        ]
+      },
+      "theme": "Tribute / Wicked Dreadroot",
+      "race": "Fiend",
+      "attribute": "DARK",
+      "color": "#9a5561",
+      "cards": [
+        "The Wicked Dreadroot",
+        "Hino-Kagu-Tsuchi",
+        "Doomcaliber Knight",
+        "Mausoleum of the Emperor"
+      ],
+      "starter_core": [
+        "Hino-Kagu-Tsuchi",
+        "Doomcaliber Knight",
+        "Giant Germ",
+        "Giant Germ",
+        "Giant Germ",
+        "Evil HERO Malicious Edge",
+        "Evil HERO Malicious Edge",
+        "Goblin Elite Attack Force",
+        "Goblin Elite Attack Force",
+        "Mausoleum of the Emperor",
+        "Fires of Doomsday",
+        "Fires of Doomsday",
+        "Stray Lambs",
+        "Terraforming",
+        "Monster Reincarnation",
+        "Royal Decree"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-LARRY",
+        "FIVE-DS-PACK-LARRY",
+        "FIVE-DS-PACK-LARRY",
+        "FIVE-DS-PACK-LARRY"
+      ],
+      "starting_relic": "five_ds_pack_larry_a",
+      "loadout_name": "Tribute / Wicked Dreadroot",
+      "background_card": "The Wicked Dreadroot"
+    },
+    {
+      "key": "five-ds-pack-lug",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-lug"
+      },
+      "name": "Lug",
+      "pack": "FIVE-DS-PACK-LUG",
+      "sprite": "opponents/five-ds-pack/lug.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-lug-t1",
+          "five-ds-pack-lug-t2",
+          "five-ds-pack-lug-t3"
+        ]
+      },
+      "theme": "Codarus / WATER Synchro",
+      "race": "Sea Serpent",
+      "attribute": "WATER",
+      "color": "#407da0",
+      "cards": [
+        "Codarus",
+        "Forgotten Temple of the Deep",
+        "Sea Dragon Lord Gishilnodon",
+        "Gungnir, Dragon of the Ice Barrier"
+      ],
+      "starter_core": [
+        "Codarus",
+        "Codarus",
+        "Fishborg Blaster",
+        "Fishborg Blaster",
+        "Reese the Ice Mistress",
+        "Reese the Ice Mistress",
+        "Mother Grizzly",
+        "Mother Grizzly",
+        "Mother Grizzly",
+        "Deep Diver",
+        "Deep Diver",
+        "Umi",
+        "Umi",
+        "Forgotten Temple of the Deep",
+        "Salvage",
+        "Salvage",
+        "Moray of Greed",
+        "Monster Reborn",
+        "Dewloren, Tiger King of the Ice Barrier"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-LUG",
+        "FIVE-DS-PACK-LUG",
+        "FIVE-DS-PACK-LUG",
+        "FIVE-DS-PACK-LUG"
+      ],
+      "starting_relic": "five_ds_pack_lug_a",
+      "loadout_name": "Codarus / WATER Synchro",
+      "background_card": "Sea Dragon Lord Gishilnodon"
     }
   ]
 }

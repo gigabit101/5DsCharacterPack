@@ -1,4 +1,5 @@
 $ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $root = $PSScriptRoot
 $manifest = Get-Content -LiteralPath (Join-Path $root "mod.json") -Raw | ConvertFrom-Json

@@ -271,3 +271,255 @@ Each duelist has an editable 20-card starter Main Deck, signature cards, three A
 **Catastrophe Detonator (fusion)** — Once per turn, after your Black Salvo's activated effect resolves, gain 450 LP. Once per turn, after your Blast Sphere or KA-2 Des Scissors inflicts effect damage to your opponent, or your Adhesive Explosive destroys an opposing monster by effect and sends it to the GY, inflict 300 damage to your opponent. Fusion-exclusive bonus: Once per Duel, after your Black Salvo is used in a successful Machine Synchro Summon you perform, draw 1 card if at least 2 remain in your Deck.
 
 [Character inspiration](https://yugipedia.com/wiki/Hans_(World_Championship)). WC11 Stealth Blaster adaptation, using Blast Sphere and KA-2 Des Scissors to burn opponents and Black Salvo for Level 7 Synchro plays.
+
+### Gill Randsborg — LV swordsmen / leveling
+
+**Unlock:** Win a run with Akiza Izinski.
+
+**Signature cards:** Silent Swordsman LV3, Silent Swordsman LV5, Silent Swordsman LV7, Level Up!.
+
+**Main Deck:** 2× Silent Swordsman LV3, 2× Silent Swordsman LV5, 1× Silent Swordsman LV7, 2× Mystic Swordsman LV2, 1× Mystic Swordsman LV4, 1× Mystic Swordsman LV6, 2× Shining Angel, 1× Honest, 2× Level Up!, 1× Level Modulation, 1× Reinforcement of the Army, 1× The Warrior Returning Alive, 1× Sakuretsu Armor, 1× Book of Moon, 1× Call of the Haunted.
+
+**Extra Deck:** None.
+
+**Twin Blade Heritage (starting relic)** — Your face-up Mystic Swordsman LV2, LV4 and LV6 gain 400 ATK while you have a Silent Swordsman LV3, LV5 or LV7 in your GY.
+
+**Knightly Requisition** — Once per Duel, after you Special Summon Mystic Swordsman LV4 or LV6, you can return 1 Level Up! from your GY to your hand.
+
+**Silent and Mystic Order (fusion)** — Your face-up Mystic Swordsman LV2, LV4 and LV6 gain 400 ATK while you have a Silent Swordsman LV3, LV5 or LV7 in your GY. Once per Duel, after you Special Summon Mystic Swordsman LV4 or LV6, you can return 1 Level Up! from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after you Special Summon Silent Swordsman LV7, gain 1000 LP.
+
+[Character inspiration](https://yugipedia.com/wiki/Gill_Randsborg_(World_Championship)). Printed LV swordsmen from his official World Championship deck substitute for the anime-only Masked Knights.
+
+### Grady — Ice / Frozen Fitzgerald
+
+**Unlock:** Win a run with Roman Goodwin.
+
+**Signature cards:** Frozen Fitzgerald, Dark Resonator, Blizzard Dragon, Nimble Momonga.
+
+**Main Deck:** 2× Dark Resonator, 2× Krebons, 3× Nimble Momonga, 2× Des Koala, 2× Blizzard Dragon, 2× Snowman Eater, 2× Giant Rat, 1× Monster Reborn, 1× Call of the Haunted, 1× Book of Moon, 1× Limit Reverse, 1× Enemy Controller.
+
+**Extra Deck:** 2× Frozen Fitzgerald, 1× Brionac, Dragon of the Ice Barrier, 1× Black Rose Dragon.
+
+**Frozen Conduit (starting relic)** — Your face-up Frozen Fitzgerald gains 500 ATK while you have Dark Resonator or Krebons in your GY.
+
+**Blizzard Reclamation** — Once per turn, after your Blizzard Dragon’s activated effect resolves successfully, you can return 1 Dark Resonator from your GY to your hand.
+
+**Frostbound Engine (fusion)** — Your face-up Frozen Fitzgerald gains 500 ATK while you have Dark Resonator or Krebons in your GY. Once per turn, after your Blizzard Dragon’s activated effect resolves successfully, you can return 1 Dark Resonator from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after you Synchro Summon Frozen Fitzgerald, draw 1 card if at least 2 cards remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Grady). Printed Frozen Fitzgerald uses a DARK Tuner and a non-Tuner Beast; the rest recreates his icy swarm with available cards.
+
+### Professor Frank — Ido / disruption
+
+**Unlock:** Win a run with Luna.
+
+**Signature cards:** Ido the Supreme Magical Force, Creature Swap, Pot of Avarice.
+
+**Main Deck:** 2× Ido the Supreme Magical Force, 3× Mystic Tomato, 1× Sangan, 2× Giant Germ, 2× Newdoria, 1× Spirit Reaper, 2× Creature Swap, 1× Pot of Avarice, 1× Foolish Burial, 1× Book of Moon, 1× Smashing Ground, 1× Call of the Haunted, 1× Torrential Tribute, 1× Compulsory Evacuation Device.
+
+**Extra Deck:** None.
+
+**Burden Transferred (starting relic)** — Once per turn, when your face-up Ido the Supreme Magical Force changes control from you to your opponent, gain 700 LP.
+
+**Pact of Avarice** — Once per Duel, after your Pot of Avarice resolves successfully, you can return 1 Creature Swap from your GY to your hand.
+
+**Magical Prison Covenant (fusion)** — Once per turn, when your face-up Ido the Supreme Magical Force changes control from you to your opponent, gain 700 LP. Once per Duel, after your Pot of Avarice resolves successfully, you can return 1 Creature Swap from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after you Tribute Summon Ido the Supreme Magical Force, draw 1 card if at least 2 cards remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Professor_Frank). Ido and Pot of Avarice are printed from his anime deck; swap and disruption effects support Ido’s controller restriction.
+
+### Commander Koda — Mind on Air / prediction
+
+**Unlock:** Win a run with Professor Frank.
+
+**Signature cards:** Mind on Air, Reload, Mind Crush, Convulsion of Nature.
+
+**Main Deck:** 2× Mind on Air, 1× Sangan, 3× Mystic Tomato, 2× Des Koala, 2× Stealth Bird, 2× Reload, 2× Mind Crush, 1× Convulsion of Nature, 1× The Eye of Truth, 1× D.D. Designator, 1× Trap Dustshoot, 1× Magic Cylinder, 1× Secret Barrel.
+
+**Extra Deck:** None.
+
+**Clairvoyant Bulwark (starting relic)** — Your face-up Mind on Air gains 600 DEF while you control a face-up, non-negated Convulsion of Nature you own.
+
+**Prophetic Recycling** — Once per Duel, after your Reload resolves successfully, you can return 1 Mind Crush from your GY to your hand.
+
+**Open Mind Doctrine (fusion)** — Your face-up Mind on Air gains 600 DEF while you control a face-up, non-negated Convulsion of Nature you own. Once per Duel, after your Reload resolves successfully, you can return 1 Mind Crush from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after you Tribute Summon Mind on Air, draw 1 card if at least 2 cards remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Commander_Koda). Mind on Air and Reload anchor a revealed-hand control and burn deck inspired by his Fortune Cup Duel.
+
+### Dexter — Ben Kei / equip attacks
+
+**Unlock:** Win a run with Leo.
+
+**Signature cards:** Armed Samurai - Ben Kei, Mataza the Zapper, Mage Power, United We Stand.
+
+**Main Deck:** 3× Armed Samurai - Ben Kei, 2× Mataza the Zapper, 2× Maha Vailo, 1× Sangan, 2× Mystic Tomato, 1× Reinforcement of the Army, 2× Mage Power, 1× United We Stand, 2× Axe of Despair, 1× Big Bang Shot, 1× Premature Burial, 1× Dust Tornado, 1× Compulsory Evacuation Device.
+
+**Extra Deck:** None.
+
+**Duelist's Edge (starting relic)** — Once per turn, after your Armed Samurai - Ben Kei or Mataza the Zapper equipped with at least 1 Equip Card destroys an opposing Defense Position monster by battle while attacking, inflict 300 damage to your opponent.
+
+**Armory Insurance** — Once per turn, after your opponent destroys your Mage Power or United We Stand by card effect and sends it from your Spell & Trap Zone to your GY while you control a face-up Armed Samurai - Ben Kei or Mataza the Zapper, draw 1 card if at least 2 remain in your Deck.
+
+**Academy Blademaster (fusion)** — Once per turn, after your Armed Samurai - Ben Kei or Mataza the Zapper equipped with at least 1 Equip Card destroys an opposing Defense Position monster by battle while attacking, inflict 300 damage to your opponent. Once per turn, after your opponent destroys your Mage Power or United We Stand by card effect and sends it from your Spell & Trap Zone to your GY while you control a face-up Armed Samurai - Ben Kei or Mataza the Zapper, draw 1 card if at least 2 remain in your Deck. Fusion-exclusive bonus: Once per Duel, after your Armed Samurai - Ben Kei or Mataza the Zapper declares the second attack among those monsters during your turn, gain 800 LP.
+
+[Character inspiration](https://yugipedia.com/wiki/Dexter). Inspired by the Ben Kei card Dexter uses in the anime rather than reproducing his World Championship Fairy deck.
+
+### Blister — Machina / Covington assembly
+
+**Unlock:** Win a run with Bolt Tanner.
+
+**Signature cards:** Commander Covington, Machina Force, Machina Sniper, Machina Fortress.
+
+**Main Deck:** 2× Commander Covington, 1× Machina Force, 2× Machina Soldier, 2× Machina Sniper, 2× Machina Defender, 2× Machina Gearframe, 2× Machina Fortress, 1× Machina Peacekeeper, 1× Scrap Recycler, 1× Machina Armored Unit, 1× Limiter Removal, 1× Frontline Base, 1× Monster Reborn, 1× Call of the Haunted.
+
+**Extra Deck:** None.
+
+**Surveyor's Repair Kit (starting relic)** — Once per turn, after an activated effect of your Machina Soldier or Machina Defender resolves, gain 500 LP.
+
+**Covington Assembly Line** — Once per turn, after your Commander Covington Special Summons your Machina Force, give one face-up Machina Force you control 500 ATK until the end of the turn.
+
+**Resistance Assault Rig (fusion)** — Once per turn, after an activated effect of your Machina Soldier or Machina Defender resolves, gain 500 LP. Once per turn, after your Commander Covington Special Summons your Machina Force, give one face-up Machina Force you control 500 ATK until the end of the turn. Fusion-exclusive bonus: Once per Duel, after you Special Summon your Machina Fortress from your hand, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Blister_(World_Championship)). Machina Sniper was seen in the anime; his World Championship deck provides the classic Covington assembly and Fortress engine.
+
+### Rudolph Heitmann — Ancient Gear / Golem
+
+**Unlock:** Win a run with Dexter.
+
+**Signature cards:** Ancient Gear Golem, Ancient Gear Knight, Ancient Gear Castle, Geartown.
+
+**Main Deck:** 2× Ancient Gear Golem, 3× Ancient Gear Knight, 2× Ancient Gear Soldier, 1× Ancient Gear Engineer, 1× Ancient Gear Gadjiltron Dragon, 2× Ancient Gear Cannon, 2× Ancient Gear Castle, 2× Geartown, 1× Machine Duplication, 1× Ancient Gear Workshop, 1× Terraforming, 1× Heavy Storm, 1× Polymerization.
+
+**Extra Deck:** 1× Ultimate Ancient Gear Golem.
+
+**Headmaster's Workshop (starting relic)** — Once per turn, after your Ancient Gear Golem or Ancient Gear Knight destroys an opposing monster by battle and sends it to the GY, you can add 1 of your Ancient Gear Castle from your GY to your hand.
+
+**Geartown Emergency Fund** — Once per turn, after your Geartown has its Special Summon effect resolve, gain 600 LP.
+
+**Academy Siege Engine (fusion)** — Once per turn, after your Ancient Gear Golem or Ancient Gear Knight destroys an opposing monster by battle and sends it to the GY, you can add 1 of your Ancient Gear Castle from your GY to your hand. Once per turn, after your Geartown has its Special Summon effect resolve, gain 600 LP. Fusion-exclusive bonus: Once per Duel, after your face-up Ancient Gear Golem inflicts battle damage to your opponent, inflict 600 damage to them.
+
+[Character inspiration](https://yugipedia.com/wiki/Rudolph_Heitmann). Ancient Gear Golem and Machine Duplication come from his Anime deck; the printed Ancient Gear engine replaces unavailable Statue.
+
+### Bashford — Scrap-Iron / Junk recovery
+
+**Unlock:** Win a run with Crow Hogan.
+
+**Signature cards:** Junk Warrior, Scrap Dragon, Scrap-Iron Scarecrow, Junk Barrage.
+
+**Main Deck:** 3× Junk Synchron, 2× Quillbolt Hedgehog, 2× Speed Warrior, 2× Scrap Beast, 2× Scrap Chimera, 1× Scrap Goblin, 2× Junk Barrage, 2× Scrap-Iron Scarecrow, 1× Scrapyard, 1× Scrapstorm, 1× Monster Reborn, 1× Call of the Haunted.
+
+**Extra Deck:** 2× Junk Warrior, 1× Scrap Dragon, 1× Junk Destroyer.
+
+**Scrapyard Watch (starting relic)** — Once per turn, after an activated effect of your Scrap-Iron Scarecrow resolves, gain 500 LP.
+
+**Junk Impact** — Once per turn, after your Junk Barrage inflicts effect damage to your opponent, draw 1 card if at least 2 cards remain in your Deck.
+
+**Scrapyard Reclamation (fusion)** — Once per turn, after an activated effect of your Scrap-Iron Scarecrow resolves, gain 500 LP. Once per turn, after your Junk Barrage inflicts effect damage to your opponent, draw 1 card if at least 2 cards remain in your Deck. Fusion-exclusive bonus: Once per Duel, after you Synchro Summon your Junk Warrior or Scrap Dragon, you can Set 1 of your Scrap-Iron Scarecrow from your GY, if legal.
+
+[Character inspiration](https://yugipedia.com/wiki/Bashford). The anime Scrap-Iron Family contains unavailable cards; printed Junk and Scrap-Iron cards recreate the scrapyard recycling theme.
+
+### Blitz Boylston — Normal monsters / Equip
+
+**Unlock:** Win a run with Rally Dawson.
+
+**Signature cards:** Headless Knight, Amulet of Ambition, Fairy Meteor Crush, Junk Barrage.
+
+**Main Deck:** 3× Headless Knight, 2× Battle Ox, 2× Alligator's Sword, 2× Armored Lizard, 2× Robotic Knight, 1× Tiger Axe, 2× Amulet of Ambition, 2× Fairy Meteor Crush, 1× Junk Barrage, 1× Big Bang Shot, 1× Lucky Iron Axe, 1× Share the Pain.
+
+**Extra Deck:** None.
+
+**Street Knight’s Crest (starting relic)** — Once per turn, after your attacking Headless Knight inflicts battle damage to your opponent while equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage, gain 500 LP.
+
+**Junk Armory Salvage** — Once per turn, after your Junk Barrage inflicts effect damage to your opponent, you can add 1 of your Amulet of Ambition or Fairy Meteor Crush from your GY to your hand.
+
+**Satellite Knight’s Arsenal (fusion)** — Once per turn, after your attacking Headless Knight inflicts battle damage to your opponent while equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage, gain 500 LP. Once per turn, after your Junk Barrage inflicts effect damage to your opponent, you can add 1 of your Amulet of Ambition or Fairy Meteor Crush from your GY to your hand. Fusion-exclusive bonus: Once per Duel, when your Headless Knight equipped with your Amulet of Ambition, Fairy Meteor Crush or Junk Barrage declares an attack against an opposing monster, it gains 800 ATK until the End Phase.
+
+[Character inspiration](https://yugipedia.com/wiki/Nervin_(World_Championship)). The anime Blitz Boylston is Nerve (Nervin) in WC09; his Total Equip deck is the source, not the swapped English name.
+
+### Nervin — Satellite Wall / deck-out
+
+**Unlock:** Win a run with Blitz Boylston.
+
+**Signature cards:** Needle Worm, Stone Statue of the Aztecs, Acrobat Monkey, Gravekeeper's Servant.
+
+**Main Deck:** 3× Needle Worm, 2× Stone Statue of the Aztecs, 2× Acrobat Monkey, 2× Giant Soldier of Stone, 2× Gravekeeper's Spy, 1× Morphing Jar, 1× Morphing Jar #2, 1× Hiro's Shadow Scout, 2× Gravekeeper's Servant, 1× Card Destruction, 1× Shield & Sword, 1× Castle Walls, 1× Book of Moon.
+
+**Extra Deck:** None.
+
+**Satellite Debris Trail (starting relic)** — Once per turn, after your Needle Worm or Morphing Jar #2 sends at least 1 card from your opponent’s Deck to their GY by its effect, gain 450 LP.
+
+**Scrapblock Rampart** — Once per turn, after your Stone Statue of the Aztecs or Acrobat Monkey survives being attacked by an opponent’s monster while in Defense Position, inflict 350 damage to your opponent.
+
+**Satellite Wall Citadel (fusion)** — Once per turn, after your Needle Worm or Morphing Jar #2 sends at least 1 card from your opponent’s Deck to their GY by its effect, gain 450 LP. Once per turn, after your Stone Statue of the Aztecs or Acrobat Monkey survives being attacked by an opponent’s monster while in Defense Position, inflict 350 damage to your opponent. Fusion-exclusive bonus: Once per Duel, after your defending Stone Statue of the Aztecs inflicts battle damage to your attacking opponent while you control your face-up Gravekeeper’s Servant, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Blitz_(World_Championship)). The anime Nervin is Blitz in WC09; the Satellite Wall deck combines defenders and milling.
+
+### Tank — Muka Muka / hand size
+
+**Unlock:** Win a run with Nervin.
+
+**Signature cards:** Muka Muka, Thunder Dragon, Hane-Hane, Reload.
+
+**Main Deck:** 3× Muka Muka, 3× Thunder Dragon, 2× Hane-Hane, 2× Crystal Seer, 1× Man-Eater Bug, 1× Time Wizard, 1× Kuriboh, 2× Reload, 2× Reckless Greed, 1× Final Flame, 1× Pot of Avarice, 1× Nightmare's Steelcage.
+
+**Extra Deck:** None.
+
+**Quartermaster’s Reserve (starting relic)** — Once per turn, after your Thunder Dragon or Crystal Seer adds a card from your Deck to your hand by its own effect, gain 500 LP if you have at least 4 cards in your hand.
+
+**Scrap Cache Restock** — Once per turn, after your Reload or Reckless Greed resolves, if you have at least 4 cards in your hand, you can add 1 of your Hane-Hane or Crystal Seer from your GY to your hand.
+
+**Satellite Supply Convoy (fusion)** — Once per turn, after your Thunder Dragon or Crystal Seer adds a card from your Deck to your hand by its own effect, gain 500 LP if you have at least 4 cards in your hand. Once per turn, after your Reload or Reckless Greed resolves, if you have at least 4 cards in your hand, you can add 1 of your Hane-Hane or Crystal Seer from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after your attacking Muka Muka inflicts battle damage to your opponent while you have at least 4 cards in your hand, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Tank_(World_Championship)). His WC09 deck uses hand size, early Flip monsters, drawing and inexpensive burn.
+
+### Lenny — Insect swarm / Doom Dozer
+
+**Unlock:** Win a run with Tank.
+
+**Signature cards:** Doom Dozer, Chainsaw Insect, Pinch Hopper, Insect Knight.
+
+**Main Deck:** 2× Doom Dozer, 2× Chainsaw Insect, 2× Pinch Hopper, 2× Insect Knight, 3× Howling Insect, 1× Metal Armored Bug, 2× Aztekipede, the Worm Warrior, 2× Insect Imitation, 1× Multiplication of Ants, 1× Creature Swap, 1× Monster Reborn, 1× Dimensional Prison.
+
+**Extra Deck:** None.
+
+**Hatchery Rations (starting relic)** — Once per turn, after your Pinch Hopper, Howling Insect or Insect Imitation actually Special Summons an Insect you own to your field, gain 450 LP.
+
+**Dozer Salvage** — Once per turn, after your Doom Dozer sends an opposing card from their Deck to the GY by its own effect, you can add 1 of your Pinch Hopper, Howling Insect, Insect Knight or Chainsaw Insect from your GY to your hand.
+
+**Satellite Swarm (fusion)** — Once per turn, after your Pinch Hopper, Howling Insect or Insect Imitation actually Special Summons an Insect you own to your field, gain 450 LP. Once per turn, after your Doom Dozer sends an opposing card from their Deck to the GY by its own effect, you can add 1 of your Pinch Hopper, Howling Insect, Insect Knight or Chainsaw Insect from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after your Chainsaw Insect actually makes your opponent draw a card with its own effect, inflict 500 damage to your opponent.
+
+[Character inspiration](https://yugipedia.com/wiki/Lenny_(World_Championship)). Insect Knight, Metal Armored Bug, Chainsaw Insect, Doom Dozer and Pinch Hopper come directly from his anime deck.
+
+### Larry — Tribute / Wicked Dreadroot
+
+**Unlock:** Win a run with Lenny.
+
+**Signature cards:** The Wicked Dreadroot, Hino-Kagu-Tsuchi, Doomcaliber Knight, Mausoleum of the Emperor.
+
+**Main Deck:** 1× The Wicked Dreadroot, 2× Hino-Kagu-Tsuchi, 2× Doomcaliber Knight, 3× Giant Germ, 2× Evil HERO Malicious Edge, 2× Goblin Elite Attack Force, 2× Mausoleum of the Emperor, 2× Fires of Doomsday, 1× Stray Lambs, 1× Terraforming, 1× Monster Reincarnation, 1× Royal Decree.
+
+**Extra Deck:** None.
+
+**Offering Memorial (starting relic)** — Once per turn, after you successfully Tribute Summon your The Wicked Dreadroot or Hino-Kagu-Tsuchi using at least 2 monsters as Tributes, you can add your Doomcaliber Knight from your GY to your hand.
+
+**Caliber Requital** — Once per turn, after your Doomcaliber Knight destroys an opposing monster with its own effect and sends it to the GY, gain 600 LP.
+
+**Emperor of the Satellite (fusion)** — Once per turn, after you successfully Tribute Summon your The Wicked Dreadroot or Hino-Kagu-Tsuchi using at least 2 monsters as Tributes, you can add your Doomcaliber Knight from your GY to your hand. Once per turn, after your Doomcaliber Knight destroys an opposing monster with its own effect and sends it to the GY, gain 600 LP. Fusion-exclusive bonus: Once per Duel, after your The Wicked Dreadroot or Hino-Kagu-Tsuchi inflicts battle damage to your opponent, you can add your Fires of Doomsday or Stray Lambs from your GY to your hand.
+
+[Character inspiration](https://yugipedia.com/wiki/Larry_(World_Championship)). His WC09 deck contains high-Level bosses, token generators and tribute shortcuts.
+
+### Lug — Codarus / WATER Synchro
+
+**Unlock:** Win a run with Larry.
+
+**Signature cards:** Codarus, Forgotten Temple of the Deep, Sea Dragon Lord Gishilnodon, Gungnir, Dragon of the Ice Barrier.
+
+**Main Deck:** 3× Codarus, 2× Fishborg Blaster, 2× Reese the Ice Mistress, 3× Mother Grizzly, 2× Deep Diver, 2× Umi, 2× Forgotten Temple of the Deep, 2× Salvage, 1× Moray of Greed, 1× Monster Reborn.
+
+**Extra Deck:** 1× Sea Dragon Lord Gishilnodon, 1× Gungnir, Dragon of the Ice Barrier, 1× Dewloren, Tiger King of the Ice Barrier.
+
+**Codarus Undertow (starting relic)** — Once per turn, after your Codarus sends an opposing card from their field to the GY by its own effect, gain 400 LP.
+
+**Frozen Synchrony** — Once per turn, after you successfully Synchro Summon your Sea Dragon Lord Gishilnodon, Gungnir, Dragon of the Ice Barrier, or Dewloren, Tiger King of the Ice Barrier, you can add your Fishborg Blaster or Salvage from your GY to your hand.
+
+**Forgotten Current (fusion)** — Once per turn, after your Codarus sends an opposing card from their field to the GY by its own effect, gain 400 LP. Once per turn, after you successfully Synchro Summon your Sea Dragon Lord Gishilnodon, Gungnir, Dragon of the Ice Barrier, or Dewloren, Tiger King of the Ice Barrier, you can add your Fishborg Blaster or Salvage from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after your Forgotten Temple of the Deep Special Summons your Codarus from banishment to your field with its own effect, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Lug_(World_Championship)). Based on WC11 The Sea's Torment, with Codarus, Forgotten Temple and WATER Synchros, distinct from Mako's Daedalus theme.
