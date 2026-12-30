@@ -414,5 +414,208 @@
         "requiresEra": "5ds"
       }
     }
+  },
+  "Lester": {
+    "starting": "five_ds_pack_lester_a",
+    "base": [
+      "five_ds_pack_lester_a",
+      "five_ds_pack_lester_b"
+    ],
+    "fusion": "five_ds_pack_lester_f",
+    "signatures": [
+      31930787,
+      75733063,
+      67328336
+    ],
+    "gates": {
+      "five_ds_pack_lester_a": {
+        "any": [
+          [
+            75733063
+          ],
+          [
+            31930787,
+            67328336
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_lester_b": {
+        "any": [
+          [
+            31930787
+          ],
+          [
+            75733063,
+            67328336
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Jakob": {
+    "starting": "five_ds_pack_jakob_a",
+    "base": [
+      "five_ds_pack_jakob_a",
+      "five_ds_pack_jakob_b"
+    ],
+    "fusion": "five_ds_pack_jakob_f",
+    "signatures": [
+      4545683,
+      2137678,
+      67328336
+    ],
+    "gates": {
+      "five_ds_pack_jakob_a": {
+        "any": [
+          [
+            2137678
+          ],
+          [
+            67328336
+          ]
+        ],
+        "minDistinct": 2
+      },
+      "five_ds_pack_jakob_b": {
+        "any": [
+          [
+            67328336
+          ],
+          [
+            4545683,
+            2137678
+          ]
+        ],
+        "minDistinct": 2
+      }
+    }
+  },
+  "Hermann": {
+    "starting": "five_ds_pack_hermann_a",
+    "base": [
+      "five_ds_pack_hermann_a",
+      "five_ds_pack_hermann_b"
+    ],
+    "fusion": "five_ds_pack_hermann_f",
+    "gates": {
+      "five_ds_pack_hermann_a": {
+        "signature": [
+          13215230,
+          58268433,
+          66526672,
+          83133491
+        ],
+        "source": [
+          13215230,
+          58268433
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_hermann_b": {
+        "signature": [
+          13215230,
+          58268433,
+          66526672,
+          83133491
+        ],
+        "source": [
+          66526672,
+          83133491
+        ],
+        "targets": [
+          13215230,
+          58268433
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Nicolas": {
+    "starting": "five_ds_pack_nicolas_a",
+    "base": [
+      "five_ds_pack_nicolas_a",
+      "five_ds_pack_nicolas_b"
+    ],
+    "fusion": "five_ds_pack_nicolas_f",
+    "gates": {
+      "five_ds_pack_nicolas_a": {
+        "signature": [
+          3846170,
+          66625883,
+          23874409,
+          66976526
+        ],
+        "source": [
+          3846170,
+          66625883
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_nicolas_b": {
+        "signature": [
+          3846170,
+          66625883,
+          23874409,
+          66976526
+        ],
+        "source": [
+          23874409,
+          66976526
+        ],
+        "targets": [
+          3846170,
+          66625883
+        ],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
+  },
+  "Hans": {
+    "starting": "five_ds_pack_hans_a",
+    "base": [
+      "five_ds_pack_hans_a",
+      "five_ds_pack_hans_b"
+    ],
+    "fusion": "five_ds_pack_hans_f",
+    "gates": {
+      "five_ds_pack_hans_a": {
+        "signature": [
+          88671720,
+          26302522,
+          52768103,
+          53828396
+        ],
+        "source": [
+          88671720
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      },
+      "five_ds_pack_hans_b": {
+        "signature": [
+          88671720,
+          26302522,
+          52768103,
+          53828396
+        ],
+        "source": [
+          26302522,
+          52768103,
+          53828396
+        ],
+        "targets": [],
+        "minimumDistinct": 2,
+        "requiresEra": "5ds"
+      }
+    }
   }
 }

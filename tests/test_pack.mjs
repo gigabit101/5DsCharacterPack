@@ -7,15 +7,15 @@ const {add:characters}=read("characters.json"),{add:packs}=read("packs.json"),{a
 const manifest=read("mod.json");
 assert.equal(manifest.id,"five-ds-character-pack");
 assert(manifest.separateSave&&manifest.requires.includes("rd-complete-collection"));
-assert.equal(characters.length,10);assert.equal(packs.length,10);assert.equal(relics.length,30);
-assert.equal(new Set(characters.map(x=>x.key)).size,10);assert.equal(new Set(relics.map(x=>x.key)).size,30);
+assert.equal(characters.length,15);assert.equal(packs.length,15);assert.equal(relics.length,45);
+assert.equal(new Set(characters.map(x=>x.key)).size,15);assert.equal(new Set(relics.map(x=>x.key)).size,45);
 const achievements=read("achievements.json").add, unlockIds=new Set(achievements.map(r=>r.id));
-assert.equal(achievements.length,10);assert.equal(unlockIds.size,10);
+assert.equal(achievements.length,15);assert.equal(unlockIds.size,15);
 for(const c of characters){const a=achievements.find(r=>r.id===c.unlock.achievement);assert(a&&a.description&&a.target===1&&a.image===c.sprite);}
 const ids=new Set(relics.map(x=>x.key)),keys=new Set(packs.map(x=>x.id));
 const recipes=relics.filter(r=>r.fused_from);
 for(const r of relics)assert(r.key.startsWith("five_ds_pack_")&&r.key.length<=40&&r.art&&fs.existsSync(path.join(root,"assets/relics",r.art))&&r.description&&fs.existsSync(path.join(root,"relics",r.key+".lua")));
-assert.equal(recipes.length,10);
+assert.equal(recipes.length,15);
 for(const r of recipes){assert.equal(r.fused_from.length,2);assert(r.fused_from.every(k=>ids.has(k)));}
 for(const c of characters){
  const m=meta[c.key];assert(c.playable&&m&&keys.has(c.pack)&&ids.has(c.starting_relic));
@@ -34,5 +34,5 @@ for(const c of characters){
   assert.equal(text,["#main",...row.main,"#extra",...row.extra,"!side"].join("\n"));
  }
 }
-assert.equal(Object.keys(opponents).length,30);
-console.log("PASS 10 characters, 10 packs, 30 themed relics and 30 opponent decks; exact IDs, recipes, assets and gates");
+assert.equal(Object.keys(opponents).length,45);
+console.log("PASS 15 characters, 15 packs, 45 themed relics and 45 opponent decks; exact IDs, recipes, assets and gates");

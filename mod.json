@@ -2,9 +2,9 @@
   "format": 1,
   "id": "five-ds-character-pack",
   "name": "5D's Character Pack",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "author": "Gigabit101",
-  "description": "Ten extra 5D's duelists, 30 themed relics and tiered opponent decks. Requires Rogue Duelist - Complete Collection with 5D's enabled.",
+  "description": "Fifteen extra 5D's duelists, 45 themed relics and tiered opponent decks. Requires Rogue Duelist - Complete Collection with 5D's enabled.",
   "separateSave": true,
   "requires": [
     "rd-complete-collection"
@@ -14,6 +14,14 @@
     "relic-atlas"
   ],
   "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-30",
+      "notes": [
+        "Add Lester and Jakob (Team New World), Hermann, Nicolas and Hans (Team Catastrophe), with their starter decks, signatures, illustrated boosters and three AI deck tiers each.",
+        "Add 15 deck-themed relics, including five automatic fusions and five recruitment achievements. All require only the enabled DM/GX/5D's card pool."
+      ]
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-30",

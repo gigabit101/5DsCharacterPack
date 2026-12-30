@@ -1,6 +1,6 @@
 # 5D's Character Pack
 
-Adds **10 playable duelists**, 10 themed booster packs, 30 CPU decks and **30 relics (including 10 fusions)** to Yu-Gi-Oh! Rogue Duelist. Supports Solo and Tag Duels.
+Adds **15 playable duelists**, 15 themed booster packs, 45 CPU decks and **45 relics (including 15 fusions)** to Yu-Gi-Oh! Rogue Duelist. Supports Solo and Tag Duels.
 
 ## Installation
 
@@ -24,6 +24,11 @@ Adds **10 playable duelists**, 10 themed booster packs, 30 CPU decks and **30 re
 | Jean | Win a run with Breo. |
 | Dragan | Win a run with Halldor. |
 | Broder | Win a run with Dragan. |
+| Lester | Win a run with Primo. |
+| Jakob | Win a run with Lester. |
+| Hermann | Win a run with Crow Hogan. |
+| Nicolas | Win a run with Hermann. |
+| Hans | Win a run with Nicolas. |
 
 [Full deck lists and relic effects](https://github.com/gigabit101/5DsCharacterPack/blob/main/docs/CHARACTERS.md)
 

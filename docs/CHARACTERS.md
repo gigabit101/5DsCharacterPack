@@ -181,3 +181,93 @@ Each duelist has an editable 20-card starter Main Deck, signature cards, three A
 **Runes of Deception (fusion)** — Once per turn, after your Ljosalf, Dverg or Svartalf of the Nordic Alfar has an activated effect resolve, draw 1 card if you have at most 3 cards in hand and at least 2 cards remain in your Deck. Once per turn, after your Loki, Lord of the Aesir has an activated effect resolve while face-up on your field, gain 600 LP. Fusion-exclusive bonus: Once per Duel, after you Synchro Summon Loki, Lord of the Aesir, you can return 1 Nordic Relic Gungnir, Laevateinn or Draupnir from your GY to your hand.
 
 [Character inspiration](https://yugipedia.com/wiki/Broder). Svartalf (5) + Ljosalf (4) + Dverg (1), or Mara (2) with two Level 4 Nordics in hand, can make Loki with printed rules.
+
+### Lester — Meklord Skiel / aerial assimilation
+
+**Unlock:** Win a run with Primo.
+
+**Signature cards:** Meklord Emperor Skiel, Meklord Army of Skiel, Meklord Fortress.
+
+**Main Deck:** 2× Meklord Emperor Skiel, 3× Meklord Army of Skiel, 2× Meklord Army of Wisel, 1× Meklord Army of Granel, 2× Scrap Recycler, 2× Machina Gearframe, 1× Machina Fortress, 2× Meklord Fortress, 1× Boon of the Meklord Emperor, 1× Dark Hole, 1× Limiter Removal, 1× Torrential Tribute, 1× Meklord Factory.
+
+**Extra Deck:** None.
+
+**Skiel Rearguard (starting relic)** — Once per turn, after your Meklord Army of Skiel is destroyed by battle and sent to your GY, gain 600 LP.
+
+**Aerial Assimilation** — Your face-up Meklord Emperor Skiel gains 500 ATK while a Synchro Monster is equipped to it.
+
+**Sky Emperor Ascendant (fusion)** — Once per turn, after your Meklord Army of Skiel is destroyed by battle and sent to your GY, gain 600 LP. Your face-up Meklord Emperor Skiel gains 500 ATK while a Synchro Monster is equipped to it. Fusion-exclusive bonus: Once per Duel, after you Special Summon Meklord Emperor Skiel, you can return 1 Meklord Army of Skiel from your GY to your hand.
+
+[Character inspiration](https://yugipedia.com/wiki/Lester_(World_Championship)). Printed Skiel and its Army lead a destruction-triggered anti-Synchro Machine deck; no anime-only parts.
+
+### Jakob — Meklord Granel / fortress sustain
+
+**Unlock:** Win a run with Lester.
+
+**Signature cards:** Meklord Emperor Granel, Meklord Army of Granel, Meklord Fortress, Destruct Potion.
+
+**Main Deck:** 2× Meklord Emperor Granel, 3× Meklord Army of Granel, 2× Meklord Army of Wisel, 1× Meklord Army of Skiel, 2× Machina Gearframe, 1× Machina Fortress, 1× Card Trooper, 2× Meklord Fortress, 1× Boon of the Meklord Emperor, 1× Dark Hole, 1× Emergency Provisions, 1× Torrential Tribute, 1× Destruct Potion, 1× Draining Shield.
+
+**Extra Deck:** None.
+
+**Fortress Vanguard (starting relic)** — Your face-up Meklord Army of Granel gains 500 ATK while you control a face-up, non-negated Meklord Fortress you own.
+
+**Fortress Contingency** — Once per Duel, after your Meklord Fortress is destroyed by an opponent’s card effect and sent to your GY, draw 1 card if at least 2 cards remain in your Deck.
+
+**Granel Ascendant (fusion)** — Your face-up Meklord Army of Granel gains 500 ATK while you control a face-up, non-negated Meklord Fortress you own. Once per Duel, after your Meklord Fortress is destroyed by an opponent’s card effect and sent to your GY, draw 1 card if at least 2 cards remain in your Deck. Fusion-exclusive bonus: Once per Duel, after you Special Summon Meklord Emperor Granel, gain 1000 LP.
+
+[Character inspiration](https://yugipedia.com/wiki/Jakob_(World_Championship)). Printed Granel, whose attack scales with Life Points, turns destruction and defensive recovery into a win condition.
+
+### Hermann — Nightmare Clown / battle-position control
+
+**Unlock:** Win a run with Crow Hogan.
+
+**Signature cards:** Dream Clown, Blade Rabbit, Labyrinth of Nightmare, Zero Gravity.
+
+**Main Deck:** 3× Dream Clown, 2× Blade Rabbit, 2× Crass Clown, 2× Mystic Tomato, 1× Sangan, 1× Mask of Darkness, 1× Giant Rat, 2× Labyrinth of Nightmare, 2× Zero Gravity, 1× No Entry!!, 1× Enemy Controller, 1× Book of Moon, 1× Call of the Haunted.
+
+**Extra Deck:** None.
+
+**Dancing Spotlight (starting relic)** — Once per turn, after your face-up Dream Clown or Blade Rabbit you control changes between face-up Attack and Defense Position, gain 450 LP.
+
+**Nightmare Rehearsal** — Once per turn, after your Zero Gravity or the position-changing effect of your Labyrinth of Nightmare resolves, you can add 1 of your Dream Clown or Blade Rabbit from your GY to your hand.
+
+**Catastrophe Circus (fusion)** — Once per turn, after your face-up Dream Clown or Blade Rabbit you control changes between face-up Attack and Defense Position, gain 450 LP. Once per turn, after your Zero Gravity or the position-changing effect of your Labyrinth of Nightmare resolves, you can add 1 of your Dream Clown or Blade Rabbit from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after your Dream Clown or Blade Rabbit destroys an opponent's monster by effect and sends it to the GY, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Hermann_(World_Championship)). Adapted from his WC11 Nightmare Clown theme with printed position-changing cards rather than anime-only Hidden Knights or Speed Spells.
+
+### Nicolas — Karakuri / position-changing Synchro
+
+**Unlock:** Win a run with Hermann.
+
+**Signature cards:** Karakuri Soldier mdl 236 "Nisamu", Karakuri Strategist mdl 248 "Nishipachi", Karakuri Shogun mdl 00 "Burei", Karakuri Steel Shogun mdl 00X "Bureido".
+
+**Main Deck:** 2× Karakuri Soldier mdl 236 "Nisamu", 2× Karakuri Strategist mdl 248 "Nishipachi", 2× Karakuri Ninja mdl 919 "Kuick", 2× Karakuri Merchant mdl 177 "Inashichi", 2× Karakuri Komachi mdl 224 "Ninishi", 1× Karakuri Watchdog mdl 313 "Saizan", 1× Karakuri Bushi mdl 6318 "Muzanichiha", 2× Karakuri Anatomy, 1× Karakuri Cash Cache, 1× Karakuri Showdown Castle, 1× Karakuri Gold Dust, 1× Karakuri Trick House, 1× Karakuri Cash Shed, 1× Zero Gravity.
+
+**Extra Deck:** 2× Karakuri Shogun mdl 00 "Burei", 1× Karakuri Steel Shogun mdl 00X "Bureido".
+
+**Gearwork Pivot (starting relic)** — Once per turn, after your face-up Nisamu or Nishipachi you control changes between face-up Attack and Defense Position, gain 350 LP.
+
+**Mechanized Logistics** — Once per turn, after an activated effect of your Burei or Bureido resolves, you can add 1 of your Nisamu or Nishipachi from your GY to your hand.
+
+**Catastrophe Clockwork (fusion)** — Once per turn, after your face-up Nisamu or Nishipachi you control changes between face-up Attack and Defense Position, gain 350 LP. Once per turn, after an activated effect of your Burei or Bureido resolves, you can add 1 of your Nisamu or Nishipachi from your GY to your hand. Fusion-exclusive bonus: Once per Duel, after you Synchro Summon your Bureido, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Nicolas_(World_Championship)). WC11 Karakuri deck adaptation: Burei and Bureido summon more Karakuri and exploit battle position changes.
+
+### Hans — Stealth Blaster / explosive Machine burn
+
+**Unlock:** Win a run with Nicolas.
+
+**Signature cards:** Black Salvo, Blast Sphere, KA-2 Des Scissors, Adhesive Explosive.
+
+**Main Deck:** 3× Adhesive Explosive, 2× Blast Sphere, 2× KA-2 Des Scissors, 2× Black Salvo, 2× Mechanicalchaser, 1× Sangan, 1× Mystic Tomato, 1× Limiter Removal, 1× Shrink, 1× Book of Moon, 1× Limit Reverse, 1× Call of the Haunted, 1× Fairy Box, 1× Dimensional Prison.
+
+**Extra Deck:** 1× Karakuri Shogun mdl 00 "Burei", 1× Dark Strike Fighter, 1× Black Rose Dragon.
+
+**Salvage Sparks (starting relic)** — Once per turn, after your Black Salvo's activated effect resolves, gain 450 LP.
+
+**Shrapnel Trap** — Once per turn, after your Blast Sphere or KA-2 Des Scissors inflicts effect damage to your opponent, or your Adhesive Explosive destroys an opposing monster by effect and sends it to the GY, inflict 300 damage to your opponent.
+
+**Catastrophe Detonator (fusion)** — Once per turn, after your Black Salvo's activated effect resolves, gain 450 LP. Once per turn, after your Blast Sphere or KA-2 Des Scissors inflicts effect damage to your opponent, or your Adhesive Explosive destroys an opposing monster by effect and sends it to the GY, inflict 300 damage to your opponent. Fusion-exclusive bonus: Once per Duel, after your Black Salvo is used in a successful Machine Synchro Summon you perform, draw 1 card if at least 2 remain in your Deck.
+
+[Character inspiration](https://yugipedia.com/wiki/Hans_(World_Championship)). WC11 Stealth Blaster adaptation, using Blast Sphere and KA-2 Des Scissors to burn opponents and Black Salvo for Level 7 Synchro plays.

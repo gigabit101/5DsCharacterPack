@@ -34,3 +34,18 @@ This private fan-mod uses cropped card illustrations distributed by YGOPRODeck. 
 | five_ds_pack_broder_a.jpg | [Ljosalf of the Nordic Alfar](https://images.ygoprodeck.com/images/cards_cropped/40666140.jpg) |
 | five_ds_pack_broder_b.jpg | [Loki, Lord of the Aesir](https://images.ygoprodeck.com/images/cards_cropped/67098114.jpg) |
 | five_ds_pack_broder_f.jpg | [Mara of the Nordic Alfar](https://images.ygoprodeck.com/images/cards_cropped/73417207.jpg) |
+| five_ds_pack_lester_a.jpg | [Meklord Army of Skiel](https://images.ygoprodeck.com/images/cards_cropped/75733063.jpg) |
+| five_ds_pack_lester_b.jpg | [Meklord Emperor Skiel](https://images.ygoprodeck.com/images/cards_cropped/31930787.jpg) |
+| five_ds_pack_lester_f.jpg | [Meklord Emperor Skiel](https://images.ygoprodeck.com/images/cards_cropped/31930787.jpg) |
+| five_ds_pack_jakob_a.jpg | [Meklord Army of Granel](https://images.ygoprodeck.com/images/cards_cropped/2137678.jpg) |
+| five_ds_pack_jakob_b.jpg | [Meklord Fortress](https://images.ygoprodeck.com/images/cards_cropped/67328336.jpg) |
+| five_ds_pack_jakob_f.jpg | [Meklord Emperor Granel](https://images.ygoprodeck.com/images/cards_cropped/4545683.jpg) |
+| five_ds_pack_hermann_a.jpg | [Dream Clown](https://images.ygoprodeck.com/images/cards_cropped/13215230.jpg) |
+| five_ds_pack_hermann_b.jpg | [Labyrinth of Nightmare](https://images.ygoprodeck.com/images/cards_cropped/66526672.jpg) |
+| five_ds_pack_hermann_f.jpg | [Blade Rabbit](https://images.ygoprodeck.com/images/cards_cropped/58268433.jpg) |
+| five_ds_pack_nicolas_a.jpg | [Karakuri Soldier mdl 236 "Nisamu"](https://images.ygoprodeck.com/images/cards_cropped/3846170.jpg) |
+| five_ds_pack_nicolas_b.jpg | [Karakuri Strategist mdl 248 "Nishipachi"](https://images.ygoprodeck.com/images/cards_cropped/66625883.jpg) |
+| five_ds_pack_nicolas_f.jpg | [Karakuri Steel Shogun mdl 00X "Bureido"](https://images.ygoprodeck.com/images/cards_cropped/66976526.jpg) |
+| five_ds_pack_hans_a.jpg | [Black Salvo](https://images.ygoprodeck.com/images/cards_cropped/88671720.jpg) |
+| five_ds_pack_hans_b.jpg | [Blast Sphere](https://images.ygoprodeck.com/images/cards_cropped/26302522.jpg) |
+| five_ds_pack_hans_f.jpg | [KA-2 Des Scissors](https://images.ygoprodeck.com/images/cards_cropped/52768103.jpg) |

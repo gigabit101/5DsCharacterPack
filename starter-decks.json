@@ -1334,6 +1334,655 @@
           "eraMask": 10
         }
       ]
+    },
+    {
+      "name": "Lester",
+      "theme": "Meklord Skiel / aerial assimilation",
+      "source": "https://yugipedia.com/wiki/Lester_(World_Championship)",
+      "ace": "Meklord Emperor Skiel",
+      "signature": [
+        {
+          "name": "Meklord Emperor Skiel",
+          "id": 31930787
+        },
+        {
+          "name": "Meklord Army of Skiel",
+          "id": 75733063
+        },
+        {
+          "name": "Meklord Fortress",
+          "id": 67328336
+        }
+      ],
+      "note": "Printed Skiel and its Army lead a destruction-triggered anti-Synchro Machine deck; no anime-only parts.",
+      "main": [
+        {
+          "name": "Meklord Emperor Skiel",
+          "id": 31930787,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Meklord Army of Skiel",
+          "id": 75733063,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Meklord Army of Wisel",
+          "id": 39648965,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Meklord Army of Granel",
+          "id": 2137678,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Scrap Recycler",
+          "id": 4334811,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Gearframe",
+          "id": 42940404,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Fortress",
+          "id": 5556499,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Meklord Fortress",
+          "id": 67328336,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Boon of the Meklord Emperor",
+          "id": 12986778,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Dark Hole",
+          "id": 53129443,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Limiter Removal",
+          "id": 23171610,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Torrential Tribute",
+          "id": 53582587,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Meklord Factory",
+          "id": 77864539,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Jakob",
+      "theme": "Meklord Granel / fortress sustain",
+      "source": "https://yugipedia.com/wiki/Jakob_(World_Championship)",
+      "ace": "Meklord Emperor Granel",
+      "signature": [
+        {
+          "name": "Meklord Emperor Granel",
+          "id": 4545683
+        },
+        {
+          "name": "Meklord Army of Granel",
+          "id": 2137678
+        },
+        {
+          "name": "Meklord Fortress",
+          "id": 67328336
+        },
+        {
+          "name": "Destruct Potion",
+          "id": 18739764
+        }
+      ],
+      "note": "Printed Granel, whose attack scales with Life Points, turns destruction and defensive recovery into a win condition.",
+      "main": [
+        {
+          "name": "Meklord Emperor Granel",
+          "id": 4545683,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Meklord Army of Granel",
+          "id": 2137678,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 14
+        },
+        {
+          "name": "Meklord Army of Wisel",
+          "id": 39648965,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Meklord Army of Skiel",
+          "id": 75733063,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Machina Gearframe",
+          "id": 42940404,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 22
+        },
+        {
+          "name": "Machina Fortress",
+          "id": 5556499,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 30
+        },
+        {
+          "name": "Card Trooper",
+          "id": 85087012,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        },
+        {
+          "name": "Meklord Fortress",
+          "id": 67328336,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Boon of the Meklord Emperor",
+          "id": 12986778,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Dark Hole",
+          "id": 53129443,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Emergency Provisions",
+          "id": 53046408,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Torrential Tribute",
+          "id": 53582587,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Destruct Potion",
+          "id": 18739764,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Draining Shield",
+          "id": 43250041,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Hermann",
+      "theme": "Nightmare Clown / battle-position control",
+      "source": "https://yugipedia.com/wiki/Hermann_(World_Championship)",
+      "ace": "Dream Clown",
+      "signature": [
+        {
+          "name": "Dream Clown",
+          "id": 13215230
+        },
+        {
+          "name": "Blade Rabbit",
+          "id": 58268433
+        },
+        {
+          "name": "Labyrinth of Nightmare",
+          "id": 66526672
+        },
+        {
+          "name": "Zero Gravity",
+          "id": 83133491
+        }
+      ],
+      "note": "Adapted from his WC11 Nightmare Clown theme with printed position-changing cards rather than anime-only Hidden Knights or Speed Spells.",
+      "main": [
+        {
+          "name": "Dream Clown",
+          "id": 13215230,
+          "count": 3,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Blade Rabbit",
+          "id": 58268433,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Crass Clown",
+          "id": 93889755,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Tomato",
+          "id": 83011277,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sangan",
+          "id": 26202165,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mask of Darkness",
+          "id": 28933734,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Giant Rat",
+          "id": 97017120,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Labyrinth of Nightmare",
+          "id": 66526672,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Zero Gravity",
+          "id": 83133491,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "No Entry!!",
+          "id": 60306104,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 13
+        },
+        {
+          "name": "Enemy Controller",
+          "id": 98045062,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": []
+    },
+    {
+      "name": "Nicolas",
+      "theme": "Karakuri / position-changing Synchro",
+      "source": "https://yugipedia.com/wiki/Nicolas_(World_Championship)",
+      "ace": "Karakuri Steel Shogun mdl 00X \"Bureido\"",
+      "signature": [
+        {
+          "name": "Karakuri Soldier mdl 236 \"Nisamu\"",
+          "id": 3846170
+        },
+        {
+          "name": "Karakuri Strategist mdl 248 \"Nishipachi\"",
+          "id": 66625883
+        },
+        {
+          "name": "Karakuri Shogun mdl 00 \"Burei\"",
+          "id": 23874409
+        },
+        {
+          "name": "Karakuri Steel Shogun mdl 00X \"Bureido\"",
+          "id": 66976526
+        }
+      ],
+      "note": "WC11 Karakuri deck adaptation: Burei and Bureido summon more Karakuri and exploit battle position changes.",
+      "main": [
+        {
+          "name": "Karakuri Soldier mdl 236 \"Nisamu\"",
+          "id": 3846170,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Strategist mdl 248 \"Nishipachi\"",
+          "id": 66625883,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Ninja mdl 919 \"Kuick\"",
+          "id": 6276588,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Merchant mdl 177 \"Inashichi\"",
+          "id": 30230789,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Komachi mdl 224 \"Ninishi\"",
+          "id": 24621460,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Watchdog mdl 313 \"Saizan\"",
+          "id": 70271583,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Bushi mdl 6318 \"Muzanichiha\"",
+          "id": 39118197,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Anatomy",
+          "id": 85541675,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Cash Cache",
+          "id": 80204957,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Showdown Castle",
+          "id": 22751868,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Gold Dust",
+          "id": 16708652,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Trick House",
+          "id": 33184236,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Cash Shed",
+          "id": 2924048,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Zero Gravity",
+          "id": 83133491,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        }
+      ],
+      "extra": [
+        {
+          "name": "Karakuri Shogun mdl 00 \"Burei\"",
+          "id": 23874409,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Karakuri Steel Shogun mdl 00X \"Bureido\"",
+          "id": 66976526,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 6
+        }
+      ]
+    },
+    {
+      "name": "Hans",
+      "theme": "Stealth Blaster / explosive Machine burn",
+      "source": "https://yugipedia.com/wiki/Hans_(World_Championship)",
+      "ace": "Black Salvo",
+      "signature": [
+        {
+          "name": "Black Salvo",
+          "id": 88671720
+        },
+        {
+          "name": "Blast Sphere",
+          "id": 26302522
+        },
+        {
+          "name": "KA-2 Des Scissors",
+          "id": 52768103
+        },
+        {
+          "name": "Adhesive Explosive",
+          "id": 53828396
+        }
+      ],
+      "note": "WC11 Stealth Blaster adaptation, using Blast Sphere and KA-2 Des Scissors to burn opponents and Black Salvo for Level 7 Synchro plays.",
+      "main": [
+        {
+          "name": "Adhesive Explosive",
+          "id": 53828396,
+          "count": 3,
+          "source": "Complete Collection",
+          "eraMask": 5
+        },
+        {
+          "name": "Blast Sphere",
+          "id": 26302522,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "KA-2 Des Scissors",
+          "id": 52768103,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Black Salvo",
+          "id": 88671720,
+          "count": 2,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Mechanicalchaser",
+          "id": 7359741,
+          "count": 2,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Sangan",
+          "id": 26202165,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Mystic Tomato",
+          "id": 83011277,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Limiter Removal",
+          "id": 23171610,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Shrink",
+          "id": 55713623,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Book of Moon",
+          "id": 14087893,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Limit Reverse",
+          "id": 27551,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 7
+        },
+        {
+          "name": "Call of the Haunted",
+          "id": 97077563,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Fairy Box",
+          "id": 21598948,
+          "count": 1,
+          "source": "Base game",
+          "eraMask": 0
+        },
+        {
+          "name": "Dimensional Prison",
+          "id": 70342110,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 31
+        }
+      ],
+      "extra": [
+        {
+          "name": "Karakuri Shogun mdl 00 \"Burei\"",
+          "id": 23874409,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 2
+        },
+        {
+          "name": "Dark Strike Fighter",
+          "id": 32646477,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 10
+        },
+        {
+          "name": "Black Rose Dragon",
+          "id": 73580471,
+          "count": 1,
+          "source": "Complete Collection",
+          "eraMask": 26
+        }
+      ]
     }
   ]
 }

@@ -581,6 +581,287 @@
       "unlock": {
         "achievement": "recruit-five-ds-pack-broder"
       }
+    },
+    {
+      "key": "five-ds-pack-lester",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-lester"
+      },
+      "name": "Lester",
+      "pack": "FIVE-DS-PACK-LESTER",
+      "sprite": "opponents/five-ds-pack/lester.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-lester-t1",
+          "five-ds-pack-lester-t2",
+          "five-ds-pack-lester-t3"
+        ]
+      },
+      "theme": "Meklord Skiel / aerial assimilation",
+      "race": "Machine",
+      "attribute": "WIND",
+      "color": "#377dbb",
+      "cards": [
+        "Meklord Emperor Skiel",
+        "Meklord Army of Skiel",
+        "Meklord Fortress"
+      ],
+      "starter_core": [
+        "Meklord Emperor Skiel",
+        "Meklord Army of Skiel",
+        "Meklord Army of Skiel",
+        "Meklord Army of Wisel",
+        "Meklord Army of Wisel",
+        "Meklord Army of Granel",
+        "Scrap Recycler",
+        "Scrap Recycler",
+        "Machina Gearframe",
+        "Machina Gearframe",
+        "Machina Fortress",
+        "Meklord Fortress",
+        "Boon of the Meklord Emperor",
+        "Dark Hole",
+        "Limiter Removal",
+        "Torrential Tribute",
+        "Meklord Factory"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-LESTER",
+        "FIVE-DS-PACK-LESTER",
+        "FIVE-DS-PACK-LESTER",
+        "FIVE-DS-PACK-LESTER"
+      ],
+      "starting_relic": "five_ds_pack_lester_a",
+      "loadout_name": "Meklord Skiel / aerial assimilation",
+      "background_card": "Meklord Emperor Skiel"
+    },
+    {
+      "key": "five-ds-pack-jakob",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-jakob"
+      },
+      "name": "Jakob",
+      "pack": "FIVE-DS-PACK-JAKOB",
+      "sprite": "opponents/five-ds-pack/jakob.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-jakob-t1",
+          "five-ds-pack-jakob-t2",
+          "five-ds-pack-jakob-t3"
+        ]
+      },
+      "theme": "Meklord Granel / fortress sustain",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "color": "#c88a39",
+      "cards": [
+        "Meklord Emperor Granel",
+        "Meklord Army of Granel",
+        "Meklord Fortress",
+        "Destruct Potion"
+      ],
+      "starter_core": [
+        "Meklord Emperor Granel",
+        "Meklord Army of Granel",
+        "Meklord Army of Granel",
+        "Meklord Army of Wisel",
+        "Meklord Army of Wisel",
+        "Meklord Army of Skiel",
+        "Machina Gearframe",
+        "Machina Gearframe",
+        "Machina Fortress",
+        "Card Trooper",
+        "Meklord Fortress",
+        "Boon of the Meklord Emperor",
+        "Dark Hole",
+        "Emergency Provisions",
+        "Torrential Tribute",
+        "Draining Shield"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-JAKOB",
+        "FIVE-DS-PACK-JAKOB",
+        "FIVE-DS-PACK-JAKOB",
+        "FIVE-DS-PACK-JAKOB"
+      ],
+      "starting_relic": "five_ds_pack_jakob_a",
+      "loadout_name": "Meklord Granel / fortress sustain",
+      "background_card": "Meklord Emperor Granel"
+    },
+    {
+      "key": "five-ds-pack-hermann",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-hermann"
+      },
+      "name": "Hermann",
+      "pack": "FIVE-DS-PACK-HERMANN",
+      "sprite": "opponents/five-ds-pack/hermann.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-hermann-t1",
+          "five-ds-pack-hermann-t2",
+          "five-ds-pack-hermann-t3"
+        ]
+      },
+      "theme": "Nightmare Clown / battle-position control",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "color": "#8c6079",
+      "cards": [
+        "Dream Clown",
+        "Blade Rabbit",
+        "Labyrinth of Nightmare",
+        "Zero Gravity"
+      ],
+      "starter_core": [
+        "Dream Clown",
+        "Dream Clown",
+        "Blade Rabbit",
+        "Crass Clown",
+        "Crass Clown",
+        "Mystic Tomato",
+        "Mystic Tomato",
+        "Sangan",
+        "Mask of Darkness",
+        "Giant Rat",
+        "Labyrinth of Nightmare",
+        "Zero Gravity",
+        "No Entry!!",
+        "Enemy Controller",
+        "Book of Moon",
+        "Call of the Haunted"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-HERMANN",
+        "FIVE-DS-PACK-HERMANN",
+        "FIVE-DS-PACK-HERMANN",
+        "FIVE-DS-PACK-HERMANN"
+      ],
+      "starting_relic": "five_ds_pack_hermann_a",
+      "loadout_name": "Nightmare Clown / battle-position control",
+      "background_card": "Dream Clown"
+    },
+    {
+      "key": "five-ds-pack-nicolas",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-nicolas"
+      },
+      "name": "Nicolas",
+      "pack": "FIVE-DS-PACK-NICOLAS",
+      "sprite": "opponents/five-ds-pack/nicolas.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-nicolas-t1",
+          "five-ds-pack-nicolas-t2",
+          "five-ds-pack-nicolas-t3"
+        ]
+      },
+      "theme": "Karakuri / position-changing Synchro",
+      "race": "Machine",
+      "attribute": "EARTH",
+      "color": "#528a72",
+      "cards": [
+        "Karakuri Soldier mdl 236 \"Nisamu\"",
+        "Karakuri Strategist mdl 248 \"Nishipachi\"",
+        "Karakuri Shogun mdl 00 \"Burei\"",
+        "Karakuri Steel Shogun mdl 00X \"Bureido\""
+      ],
+      "starter_core": [
+        "Karakuri Soldier mdl 236 \"Nisamu\"",
+        "Karakuri Strategist mdl 248 \"Nishipachi\"",
+        "Karakuri Ninja mdl 919 \"Kuick\"",
+        "Karakuri Ninja mdl 919 \"Kuick\"",
+        "Karakuri Merchant mdl 177 \"Inashichi\"",
+        "Karakuri Merchant mdl 177 \"Inashichi\"",
+        "Karakuri Komachi mdl 224 \"Ninishi\"",
+        "Karakuri Komachi mdl 224 \"Ninishi\"",
+        "Karakuri Watchdog mdl 313 \"Saizan\"",
+        "Karakuri Bushi mdl 6318 \"Muzanichiha\"",
+        "Karakuri Anatomy",
+        "Karakuri Anatomy",
+        "Karakuri Cash Cache",
+        "Karakuri Showdown Castle",
+        "Karakuri Gold Dust",
+        "Karakuri Trick House",
+        "Karakuri Cash Shed",
+        "Zero Gravity",
+        "Karakuri Shogun mdl 00 \"Burei\""
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-NICOLAS",
+        "FIVE-DS-PACK-NICOLAS",
+        "FIVE-DS-PACK-NICOLAS",
+        "FIVE-DS-PACK-NICOLAS"
+      ],
+      "starting_relic": "five_ds_pack_nicolas_a",
+      "loadout_name": "Karakuri / position-changing Synchro",
+      "background_card": "Karakuri Steel Shogun mdl 00X \"Bureido\""
+    },
+    {
+      "key": "five-ds-pack-hans",
+      "unlock": {
+        "achievement": "recruit-five-ds-pack-hans"
+      },
+      "name": "Hans",
+      "pack": "FIVE-DS-PACK-HANS",
+      "sprite": "opponents/five-ds-pack/hans.png",
+      "playable": true,
+      "opponent_only": false,
+      "opponent": {
+        "decks": [
+          "five-ds-pack-hans-t1",
+          "five-ds-pack-hans-t2",
+          "five-ds-pack-hans-t3"
+        ]
+      },
+      "theme": "Stealth Blaster / explosive Machine burn",
+      "race": "Machine",
+      "attribute": "DARK",
+      "color": "#b0603f",
+      "cards": [
+        "Black Salvo",
+        "Blast Sphere",
+        "KA-2 Des Scissors",
+        "Adhesive Explosive"
+      ],
+      "starter_core": [
+        "Adhesive Explosive",
+        "Adhesive Explosive",
+        "Blast Sphere",
+        "KA-2 Des Scissors",
+        "Black Salvo",
+        "Mechanicalchaser",
+        "Mechanicalchaser",
+        "Sangan",
+        "Mystic Tomato",
+        "Limiter Removal",
+        "Shrink",
+        "Book of Moon",
+        "Limit Reverse",
+        "Call of the Haunted",
+        "Fairy Box",
+        "Dimensional Prison",
+        "Karakuri Shogun mdl 00 \"Burei\"",
+        "Dark Strike Fighter",
+        "Black Rose Dragon"
+      ],
+      "starting_packs": [
+        "FIVE-DS-PACK-HANS",
+        "FIVE-DS-PACK-HANS",
+        "FIVE-DS-PACK-HANS",
+        "FIVE-DS-PACK-HANS"
+      ],
+      "starting_relic": "five_ds_pack_hans_a",
+      "loadout_name": "Stealth Blaster / explosive Machine burn",
+      "background_card": "Black Salvo"
     }
   ]
 }

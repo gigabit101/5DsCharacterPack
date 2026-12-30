@@ -23,7 +23,17 @@
         "five_ds_pack_dragan_a",
         "five_ds_pack_dragan_b",
         "five_ds_pack_broder_a",
-        "five_ds_pack_broder_b"
+        "five_ds_pack_broder_b",
+        "five_ds_pack_lester_a",
+        "five_ds_pack_lester_b",
+        "five_ds_pack_jakob_a",
+        "five_ds_pack_jakob_b",
+        "five_ds_pack_hermann_a",
+        "five_ds_pack_hermann_b",
+        "five_ds_pack_nicolas_a",
+        "five_ds_pack_nicolas_b",
+        "five_ds_pack_hans_a",
+        "five_ds_pack_hans_b"
       ]
     }
   },
@@ -105,6 +115,46 @@
       "deck": false
     },
     "five_ds_pack_broder_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lester_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_lester_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_jakob_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_jakob_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hermann_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hermann_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_nicolas_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_nicolas_b": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hans_a": {
+      "weight": 0.6,
+      "deck": false
+    },
+    "five_ds_pack_hans_b": {
       "weight": 0.6,
       "deck": false
     }

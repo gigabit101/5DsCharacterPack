@@ -45,7 +45,7 @@ async function run(A,source,goals) {
  const roster=goals.map(g=>({mod_key:g.id.slice("recruit-".length)}));
  roster.push({name:"Yugi"},{mod_key:"rd-5ds-62"});
  const profile={mod_locks:Object.fromEntries(goals.map((g,i)=>["duelist:"+i,{id:"mod:5D's Character Pack:"+g.id,text:g.description,done:false}]))};
- profile.mod_locks["duelist:11"]={id:"mod:Rogue Duelist - Complete Collection:recruit-rd-5ds-62",text:"AIO native text",done:false};
+ profile.mod_locks["duelist:"+(goals.length+1)]={id:"mod:Rogue Duelist - Complete Collection:recruit-rd-5ds-62",text:"AIO native text",done:false};
  const a={mod:{name:"5D's Character Pack"},state:()=>({profile}),content:()=>({characters:roster})};
  const mount=(i,native=false,enabled=false)=>{host.innerHTML='<div class="char-layout"><div class="roster">'+roster.map((_,j)=>'<button class="portrait '+(i===j?'selected':'')+'" data-character="'+j+'"></button>').join("")+'</div>'+hero().replace("</aside></div>",'</aside><button class="start-run'+(native?' start-run-unlock':'')+'" data-do="new" '+(enabled?'':'disabled')+'>'+(native?'AIO native text':enabled?'START RUN':'LOCKED')+'</button></div>')+'</div>'};
  const start=()=>host.querySelector("button.start-run");
@@ -57,9 +57,9 @@ async function run(A,source,goals) {
    ok(start().disabled&&start().classList.contains("start-run-unlock"),"lock state/style changed");
  }
  // Reuse a button while changing selection to ensure a stale label is never shown.
- host.querySelectorAll(".portrait").forEach((r,j)=>r.classList.toggle("selected",j===10));await pause();
+ host.querySelectorAll(".portrait").forEach((r,j)=>r.classList.toggle("selected",j===goals.length));await pause();
  ok(start().textContent==="LOCKED"&&!start().classList.contains("start-run-unlock"),"stale native character label");
- mount(11,true);await pause();ok(start().textContent==="AIO native text"&&start().classList.contains("start-run-unlock"),"AIO label overwritten");
+ mount(goals.length+1,true);await pause();ok(start().textContent==="AIO native text"&&start().classList.contains("start-run-unlock"),"AIO label overwritten");
  mount(0,false,true);await pause();ok(start().textContent==="START RUN"&&!start().disabled,"unlocked start changed");
  profile.mod_locks["duelist:0"].done=true;mount(0);await pause();ok(start().textContent==="LOCKED","completed stale lock used");
  profile.mod_locks["duelist:0"].done=false;mount(0);await pause();ok(start().textContent===goals[0].description,"lock label not restored");
@@ -71,4 +71,4 @@ const html='<!doctype html><html><head><meta charset="utf-8"><style>'+css+'</sty
 fs.writeFileSync(file,html);
 const res=spawnSync(browser,["--headless","--disable-gpu","--no-first-run","--no-default-browser-check","--disable-extensions","--disable-background-networking","--no-sandbox","--user-data-dir="+path.join(dir,"profile"),"--virtual-time-budget=15000","--dump-dom",pathToFileURL(file).href],{encoding:"utf8",timeout:45000,maxBuffer:16*1024*1024,windowsHide:true});
 if(res.error)throw res.error;const status=res.stdout?.match(/<body[^>]*data-result="([^"]+)"/)?.[1];if(res.status!==0||status!=="PASS")throw Error(status||"Browser test did not complete");
-console.log("PASS character source metadata, Solo/Tag selection, native/base separation, panel replacement, narrow layout, all 10 locked start buttons, enabled/vanilla/AIO isolation and cleanup");
+console.log("PASS character source metadata, Solo/Tag selection, native/base separation, panel replacement, narrow layout, all locked start buttons, enabled/vanilla/AIO isolation and cleanup");

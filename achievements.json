@@ -89,6 +89,51 @@
       "target": 1,
       "cumulative": false,
       "image": "opponents/five-ds-pack/broder.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-lester",
+      "name": "Recruit Lester",
+      "description": "Win a run with Primo.",
+      "metric": "won_as:rd-5ds-15",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/lester.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-jakob",
+      "name": "Recruit Jakob",
+      "description": "Win a run with Lester.",
+      "metric": "won_as:five-ds-pack-lester",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/jakob.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-hermann",
+      "name": "Recruit Hermann",
+      "description": "Win a run with Crow Hogan.",
+      "metric": "won_as:rd-5ds-03",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/hermann.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-nicolas",
+      "name": "Recruit Nicolas",
+      "description": "Win a run with Hermann.",
+      "metric": "won_as:five-ds-pack-hermann",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/nicolas.png"
+    },
+    {
+      "id": "recruit-five-ds-pack-hans",
+      "name": "Recruit Hans",
+      "description": "Win a run with Nicolas.",
+      "metric": "won_as:five-ds-pack-nicolas",
+      "target": 1,
+      "cumulative": false,
+      "image": "opponents/five-ds-pack/hans.png"
     }
   ]
 }

@@ -22,9 +22,9 @@ fs.writeFileSync(file,html);
   let state;
   for(let i=0;i<80;i++){
    const m=await call("Runtime.evaluate",{expression:'({url:location.href,count:document.images.length,ready:[...document.images].filter(x=>x.complete&&x.naturalWidth===+x.dataset.width&&x.naturalHeight===+x.dataset.height).length})',returnByValue:true});
-   state=m.result?.result?.value;if(state?.count===50&&state.ready===50)break;await wait(200);
+   state=m.result?.result?.value;if(state?.count===urls.length&&state.ready===urls.length)break;await wait(200);
   }
-  if(state?.count!==50||state.ready!==50)throw Error("Images did not decode: "+JSON.stringify(state));
-  console.log("PASS 50/50 native portrait, pack and relic art paths load in headless browser");
+  if(state?.count!==urls.length||state.ready!==urls.length)throw Error("Images did not decode: "+JSON.stringify(state));
+  console.log("PASS "+urls.length+"/"+urls.length+" native portrait, pack and relic art paths load in headless browser");
  }finally{socket?.close();proc.kill();}
 })().catch(e=>{console.error(e);process.exitCode=1});

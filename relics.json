@@ -274,6 +274,144 @@
         "five_ds_pack_broder_a",
         "five_ds_pack_broder_b"
       ]
+    },
+    {
+      "key": "five_ds_pack_lester_a",
+      "name": "Skiel Rearguard",
+      "description": "Once per turn, after your Meklord Army of Skiel is destroyed by battle and sent to your GY, gain 600 LP.",
+      "art": "five_ds_pack_lester_a.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_lester_b",
+      "name": "Aerial Assimilation",
+      "description": "Your face-up Meklord Emperor Skiel gains 500 ATK while a Synchro Monster is equipped to it.",
+      "art": "five_ds_pack_lester_b.jpg",
+      "tag": "other",
+      "price": 90
+    },
+    {
+      "key": "five_ds_pack_lester_f",
+      "name": "Sky Emperor Ascendant",
+      "description": "Once per turn, after your Meklord Army of Skiel is destroyed by battle and sent to your GY, gain 600 LP.\nYour face-up Meklord Emperor Skiel gains 500 ATK while a Synchro Monster is equipped to it.\nFusion-exclusive bonus: Once per Duel, after you Special Summon Meklord Emperor Skiel, you can return 1 Meklord Army of Skiel from your GY to your hand.",
+      "art": "five_ds_pack_lester_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_lester_a",
+        "five_ds_pack_lester_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_jakob_a",
+      "name": "Fortress Vanguard",
+      "description": "Your face-up Meklord Army of Granel gains 500 ATK while you control a face-up, non-negated Meklord Fortress you own.",
+      "art": "five_ds_pack_jakob_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_jakob_b",
+      "name": "Fortress Contingency",
+      "description": "Once per Duel, after your Meklord Fortress is destroyed by an opponent’s card effect and sent to your GY, draw 1 card if at least 2 cards remain in your Deck.",
+      "art": "five_ds_pack_jakob_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_jakob_f",
+      "name": "Granel Ascendant",
+      "description": "Your face-up Meklord Army of Granel gains 500 ATK while you control a face-up, non-negated Meklord Fortress you own.\nOnce per Duel, after your Meklord Fortress is destroyed by an opponent’s card effect and sent to your GY, draw 1 card if at least 2 cards remain in your Deck.\nFusion-exclusive bonus: Once per Duel, after you Special Summon Meklord Emperor Granel, gain 1000 LP.",
+      "art": "five_ds_pack_jakob_f.jpg",
+      "tag": "other",
+      "fused_from": [
+        "five_ds_pack_jakob_a",
+        "five_ds_pack_jakob_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_hermann_a",
+      "name": "Dancing Spotlight",
+      "description": "Once per turn, after your face-up Dream Clown or Blade Rabbit you control changes between face-up Attack and Defense Position, gain 450 LP.",
+      "art": "five_ds_pack_hermann_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_hermann_b",
+      "name": "Nightmare Rehearsal",
+      "description": "Once per turn, after your Zero Gravity or the position-changing effect of your Labyrinth of Nightmare resolves, you can add 1 of your Dream Clown or Blade Rabbit from your GY to your hand.",
+      "art": "five_ds_pack_hermann_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_hermann_f",
+      "name": "Catastrophe Circus",
+      "description": "Once per turn, after your face-up Dream Clown or Blade Rabbit you control changes between face-up Attack and Defense Position, gain 450 LP.\nOnce per turn, after your Zero Gravity or the position-changing effect of your Labyrinth of Nightmare resolves, you can add 1 of your Dream Clown or Blade Rabbit from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after your Dream Clown or Blade Rabbit destroys an opponent's monster by effect and sends it to the GY, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_hermann_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_hermann_a",
+        "five_ds_pack_hermann_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_nicolas_a",
+      "name": "Gearwork Pivot",
+      "description": "Once per turn, after your face-up Nisamu or Nishipachi you control changes between face-up Attack and Defense Position, gain 350 LP.",
+      "art": "five_ds_pack_nicolas_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_nicolas_b",
+      "name": "Mechanized Logistics",
+      "description": "Once per turn, after an activated effect of your Burei or Bureido resolves, you can add 1 of your Nisamu or Nishipachi from your GY to your hand.",
+      "art": "five_ds_pack_nicolas_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_nicolas_f",
+      "name": "Catastrophe Clockwork",
+      "description": "Once per turn, after your face-up Nisamu or Nishipachi you control changes between face-up Attack and Defense Position, gain 350 LP.\nOnce per turn, after an activated effect of your Burei or Bureido resolves, you can add 1 of your Nisamu or Nishipachi from your GY to your hand.\nFusion-exclusive bonus: Once per Duel, after you Synchro Summon your Bureido, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_nicolas_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_nicolas_a",
+        "five_ds_pack_nicolas_b"
+      ]
+    },
+    {
+      "key": "five_ds_pack_hans_a",
+      "name": "Salvage Sparks",
+      "description": "Once per turn, after your Black Salvo's activated effect resolves, gain 450 LP.",
+      "art": "five_ds_pack_hans_a.jpg",
+      "tag": "other",
+      "price": 85
+    },
+    {
+      "key": "five_ds_pack_hans_b",
+      "name": "Shrapnel Trap",
+      "description": "Once per turn, after your Blast Sphere or KA-2 Des Scissors inflicts effect damage to your opponent, or your Adhesive Explosive destroys an opposing monster by effect and sends it to the GY, inflict 300 damage to your opponent.",
+      "art": "five_ds_pack_hans_b.jpg",
+      "tag": "other",
+      "price": 95
+    },
+    {
+      "key": "five_ds_pack_hans_f",
+      "name": "Catastrophe Detonator",
+      "description": "Once per turn, after your Black Salvo's activated effect resolves, gain 450 LP.\nOnce per turn, after your Blast Sphere or KA-2 Des Scissors inflicts effect damage to your opponent, or your Adhesive Explosive destroys an opposing monster by effect and sends it to the GY, inflict 300 damage to your opponent.\nFusion-exclusive bonus: Once per Duel, after your Black Salvo is used in a successful Machine Synchro Summon you perform, draw 1 card if at least 2 remain in your Deck.",
+      "art": "five_ds_pack_hans_f.jpg",
+      "tag": "other",
+      "price": 180,
+      "fused_from": [
+        "five_ds_pack_hans_a",
+        "five_ds_pack_hans_b"
+      ]
     }
   ]
 }
