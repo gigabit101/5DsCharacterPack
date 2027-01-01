@@ -51,3 +51,5 @@ Adds **29 playable duelists**, 29 themed booster packs, 87 CPU decks and **87 re
 Run `pwsh ./build.ps1` to build the ZIP; matching version tags trigger GitHub Actions.
 
 Artwork credits: [portraits and pack covers](PORTRAIT-CREDITS.md) | [relic artwork](RELIC-ART-CREDITS.md). Third-party artwork belongs to its respective rights holders; redistribution permission is not established.
+
+In the Mods menu, **Copy GitHub link** copies this mod’s latest GitHub release URL. If the clipboard is unavailable, select and copy the displayed link manually.

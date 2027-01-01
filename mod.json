@@ -2,7 +2,7 @@
   "format": 1,
   "id": "five-ds-character-pack",
   "name": "5D's Character Pack",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Gigabit101",
   "description": "29 extra 5D's duelists, 87 themed relics and tiered opponent decks. Requires Rogue Duelist - Complete Collection with 5D's enabled.",
   "separateSave": true,
@@ -14,6 +14,13 @@
     "relic-atlas"
   ],
   "changelog": [
+    {
+      "version": "1.2.1",
+      "date": "2027-01-01",
+      "notes": [
+        "Add a Copy GitHub link button to the Mods menu, with a selectable URL fallback if clipboard access is unavailable. UI only; no gameplay or save changes."
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-30",

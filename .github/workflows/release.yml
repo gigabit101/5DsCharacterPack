@@ -59,6 +59,8 @@ jobs:
           for script in relics/*.lua; do luac5.4 -p "$script"; done
 
 
+          node tests/test_release_link_browser.cjs
+
       - name: Build installable mod
         shell: pwsh
         run: ./build.ps1
